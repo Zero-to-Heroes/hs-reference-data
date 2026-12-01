@@ -922569,7 +922569,8 @@
 		"health": 5,
 		"text": "<b>亡语：</b>使一个不同的友方亡灵获得“<b>亡语：</b>召唤一个再生梦魇”。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsPremiumDbfId": 101255
@@ -922595,7 +922596,8 @@
 		"health": 10,
 		"text": "<b>亡语：</b>使一个不同的友方亡灵获得“<b>亡语：</b>召唤一个金色的再生梦魇”。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsNormalDbfId": 101254,
@@ -969253,7 +969255,8 @@
 		"text": "<b>塑造法术：</b>直到下个回合，使一个随从获得“<b>亡语：</b>召唤一只3/2的螃蟹”。",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103675,
@@ -969310,7 +969313,8 @@
 		"text": "<b>塑造法术：</b>直到下个回合，使一个随从获得“<b>亡语：</b>召唤一只6/4的螃蟹”。",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103674,
@@ -1100399,6 +1100403,7 @@
 		"health": 2,
 		"text": "<b>使命：</b>一旦本随从在战斗中存活，获取一份三连奖励。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1100447,6 +1100452,7 @@
 		"health": 4,
 		"text": "<b>使命：</b>一旦本随从在战斗中存活，获取2份三连奖励。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350071,6 +1350077,7 @@
 		"text": "2回合后，获得+5/+6和<b>嘲讽</b>。<i>（还剩{0}回合）</i>",
 		"flavor": "由于言辞粗鄙惨遭禁闭。",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350443,6 +1350450,7 @@
 		"text": "2回合后，获得+10/+12和<b>嘲讽</b>。<i>（还剩{0}回合）</i>",
 		"flavor": "由于言辞粗鄙惨遭禁闭。",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350671,6 +1350679,7 @@
 		"health": 3,
 		"text": "<b>使命：</b>一旦本随从的攻击力达到{0}点，永久获得<b>圣盾</b>。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350726,6 +1350735,7 @@
 		"health": 6,
 		"text": "<b>使命：</b>一旦本随从的攻击力达到{0}点，永久获得<b>圣盾</b>。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1351897,8 +1351907,7 @@
 			"TARGETS_MINION"
 		],
 		"relatedCardDbfIds": [
-			69503,
-			395
+			69503
 		]
 	},
 	{
@@ -1376953,6 +1376962,9 @@
 		"referencedTags": [
 			"DEATHRATTLE",
 			"TAUNT"
+		],
+		"relatedCardDbfIds": [
+			132534
 		]
 	},
 	{
@@ -1393384,6 +1393396,7 @@
 		"health": 5,
 		"text": "<b>使命：</b>一旦本随从造成{1}点伤害，获取一张点金之触。<i>（还剩{0}点！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1393436,6 +1393449,7 @@
 		"health": 10,
 		"text": "<b>使命：</b>一旦本随从造成{1}点伤害，获取两张点金之触。<i>（还剩{0}点！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403953,6 +1403967,7 @@
 		"health": 4,
 		"text": "<b>使命：</b>购买{1}张牌，即可<b>发现</b>一个等级4的随从。<i>（还剩{0}张！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403981,6 +1403996,7 @@
 		"health": 8,
 		"text": "<b>使命：</b>购买{1}张牌，即可<b>发现</b>两个等级4的随从。<i>（还剩{0}张！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1404014,6 +1404030,9 @@
 		"attack": 1,
 		"health": 4,
 		"text": "<b>坚韧</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsPremiumDbfId": 134522
 	},
 	{
@@ -1404036,6 +1404055,9 @@
 		"attack": 2,
 		"health": 8,
 		"text": "<b>坚韧</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsNormalDbfId": 134521,
 		"premium": true
 	},
@@ -1404061,6 +1404083,7 @@
 		"health": 5,
 		"text": "<b>坚韧</b>。每当本随从被攻击时，随机获取一张酒馆法术牌。",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404088,6 +1404111,7 @@
 		"health": 10,
 		"text": "<b>坚韧</b>。每当本随从被攻击时，随机获取2张酒馆法术牌。",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404177,6 +1404201,8 @@
 		"health": 6,
 		"text": "<b><b>嘲讽</b>。</b><b>坚韧</b>。<b>使命：</b>一旦本随从被攻击{1}次，随机获取一张金色恶魔牌。<i>（还剩{0}次！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404207,6 +1404233,8 @@
 		"health": 12,
 		"text": "<b><b>嘲讽</b>。</b><b>坚韧</b>。<b>使命：</b>一旦本随从被攻击{1}次，随机获取两张金色恶魔牌。<i>（还剩{0}次！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404430,7 +1404458,10 @@
 		"attack": 5,
 		"health": 5,
 		"text": "当你出售本随从时，获取一张号令元素。",
-		"battlegroundsPremiumDbfId": 134538
+		"battlegroundsPremiumDbfId": 134538,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134538,
@@ -1404453,7 +1404484,10 @@
 		"health": 10,
 		"text": "当你出售本随从时，获取2张号令元素。",
 		"battlegroundsNormalDbfId": 134537,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134539,
@@ -1404540,7 +1404574,10 @@
 			"END_OF_TURN_TRIGGER",
 			"END_OF_TURN"
 		],
-		"battlegroundsPremiumDbfId": 134542
+		"battlegroundsPremiumDbfId": 134542,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134542,
@@ -1404567,7 +1404604,10 @@
 			"END_OF_TURN"
 		],
 		"battlegroundsNormalDbfId": 134541,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134543,
@@ -1404594,7 +1404634,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 134544
+		"battlegroundsPremiumDbfId": 134544,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134544,
@@ -1404621,7 +1404664,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 134543,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134547,
@@ -1405147,6 +1405193,7 @@
 		"health": 3,
 		"text": "<b>使命：</b>一旦对本随从施放{1}个法术，你的<b>鲜血宝石</b>在本局对战中使随从额外获得+{2}/+{3}。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405181,6 +1405228,7 @@
 		"health": 6,
 		"text": "<b>使命：</b>一旦对本随从施放{1}个法术，你的<b>鲜血宝石</b>在本局对战中使随从额外获得+{2}/+{3}。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405395,6 +1405443,7 @@
 		"health": 6,
 		"text": "<b>使命：</b>一旦{2}个友方随从死亡，在本局对战中你的亡灵拥有+{1}攻击力，无论它们在哪。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405425,6 +1405474,7 @@
 		"health": 12,
 		"text": "<b>使命：</b>一旦{2}个友方随从死亡，在本局对战中你的亡灵拥有+{1}攻击力，无论它们在哪。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1409608,6 +1409658,7 @@
 		"health": 4,
 		"text": "<b>使命：</b>对本随从<b>磁力吸附</b>{1}个机械即可使本随从属性值翻倍。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1409641,6 +1409692,7 @@
 		"health": 8,
 		"text": "<b>使命：</b>对本随从<b>磁力吸附</b>{1}个机械即可使本随从属性值变为三倍。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1410176,7 +1410228,10 @@
 		"techLevel": 5,
 		"isBaconPool": true,
 		"text": "获取全部4张<b>元素祈咒</b>。",
-		"artist": "L. Lullabi & A. Zemskov"
+		"artist": "L. Lullabi & A. Zemskov",
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135238,
@@ -1410363,6 +1410418,7 @@
 		"health": 6,
 		"text": "<b>使命：</b>一旦本随从受到{1}点伤害，获取一张布莱恩的好戏。<i>（还剩{0}点！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410392,6 +1410448,7 @@
 		"health": 12,
 		"text": "<b>使命：</b>一旦本随从受到{1}点伤害，获取两张布莱恩的好戏。<i>（还剩{0}点！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410576,6 +1410633,7 @@
 		"health": 1,
 		"text": "<b><b>圣盾</b>。使命：</b>一旦{1}个友方随从失去<b>圣盾</b>，随机获取两张<b>磁力</b>机械牌。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410609,6 +1410667,7 @@
 		"health": 2,
 		"text": "<b><b>圣盾</b>。使命：</b>一旦{1}个友方随从失去<b>圣盾</b>，随机获取四张<b>磁力</b>机械牌。<i>（还剩{0}个！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410826,6 +1410885,7 @@
 		"health": 7,
 		"text": "<b>使命：</b>一旦友方随从获得<b><b>额外关键词</b></b>总计{1}次，获取一张惊喜元素。<i>（还剩{0}次！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410858,6 +1410918,7 @@
 		"health": 14,
 		"text": "<b>使命：</b>一旦友方随从获得<b><b>额外关键词</b></b>总计{1}次，获取两张惊喜元素。<i>（还剩{0}次！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1411081,7 +1411142,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 135897
+		"battlegroundsPremiumDbfId": 135897,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135897,
@@ -1411109,7 +1411173,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 135896,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135898,
@@ -1412079,7 +1412146,10 @@
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
-		"battlegroundsPremiumDbfId": 135961
+		"battlegroundsPremiumDbfId": 135961,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135961,
@@ -1412106,7 +1412176,10 @@
 			"TRIGGER_VISUAL"
 		],
 		"battlegroundsNormalDbfId": 135960,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135962,
@@ -1412837,6 +1412910,7 @@
 		"health": 5,
 		"text": "<b>使命：</b>将{1}张牌置入你的手牌，即可使你的酒馆法术在本局对战中使随从额外获得+{2}/+{3}。<i>（还剩{0}张！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1412872,6 +1412946,7 @@
 		"health": 10,
 		"text": "<b>使命：</b>将{1}张牌置入你的手牌，即可使你的酒馆法术在本局对战中使随从额外获得+{2}/+{3}。<i>（还剩{0}张！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1413822,6 +1413897,7 @@
 		"health": 10,
 		"text": "<b>使命：</b>一旦本随从造成{1}点伤害，随机获取一张等级7的随从牌。<i>（还剩{0}点！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1413852,6 +1413928,7 @@
 		"health": 20,
 		"text": "<b>使命：</b>一旦本随从造成{1}点伤害，随机获取两张等级7的随从牌。<i>（还剩{0}点！）</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414141,7 +1414218,8 @@
 		},
 		"battlegroundsPremiumDbfId": 136134,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414175,7 +1414253,8 @@
 		"battlegroundsNormalDbfId": 136133,
 		"premium": true,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414659,6 +1414738,7 @@
 		"health": 3,
 		"text": "<b>使命：</b>填满你的战队，即可使你的随从永久获得+{1}/+{2}。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414685,6 +1414765,7 @@
 		"health": 6,
 		"text": "<b>使命：</b>填满你的战队，即可使你的随从永久获得+{1}/+{2}。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415181,6 +1415262,7 @@
 		"health": 7,
 		"text": "<b>使命：</b>在你的回合结束时本随从具有{0}点或以上攻击力，即可使你的铸币上限提高{1}枚。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415210,6 +1415292,7 @@
 		"health": 14,
 		"text": "<b>使命：</b>在你的回合结束时本随从具有{0}点或以上攻击力，即可使你的铸币上限提高{1}枚。",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1416052,6 +1416135,7 @@
 		"text": "<b>磁力</b>。<b>坚韧</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136306,
@@ -1416079,6 +1416163,7 @@
 		"text": "<b>磁力</b>。<b>坚韧</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136307,
@@ -1417252,7 +1417337,8 @@
 		"text": "<b>坚韧</b>。<b>发动（{0}）：</b>使另一个恶魔获得+{1}生命值和<b>坚韧</b>。",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,
@@ -1417285,7 +1417371,8 @@
 		"text": "<b>坚韧</b>。<b>发动（{0}）：</b>使另一个恶魔获得+{1}生命值和<b>坚韧</b>。",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,

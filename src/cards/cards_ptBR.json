@@ -922569,7 +922569,8 @@
 		"health": 5,
 		"text": "<b>Último Suspiro:</b> Conceda a um Morto-Vivo aliado diferente \"<b>Último Suspiro:</b> Evoque um Pesadelo Recorrente.\"",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsPremiumDbfId": 101255
@@ -922595,7 +922596,8 @@
 		"health": 10,
 		"text": "<b>Último Suspiro:</b>\nConceda a um Morto-Vivo aliado diferente \"<b>Último Suspiro:</b>\nEvoque um Pesadelo Recorrente Dourado.\"",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsNormalDbfId": 101254,
@@ -969253,7 +969255,8 @@
 		"text": "<b>Feitiçaria:</b> Conceda a um lacaio \"<b>Último Suspiro:</b> Evoque um Caranguejo 3/2\" até o turno seguinte.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103675,
@@ -969310,7 +969313,8 @@
 		"text": "<b>Feitiçaria:</b> Conceda \"<b>Último Suspiro:</b> Evoque um Caranguejo 6/4\" a um lacaio até o turno seguinte.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103674,
@@ -1100399,6 +1100403,7 @@
 		"health": 2,
 		"text": "<b>Meta:</b> Assim que este lacaio sobreviver ao combate,\nreceba uma Recompensa de Trinca.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1100447,6 +1100452,7 @@
 		"health": 4,
 		"text": "<b>Meta:</b> Assim que este lacaio sobreviver ao combate,\nreceba 2 Recompensas de Trinca.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350071,6 +1350077,7 @@
 		"text": "Em 2 turnos, receba +5/+6 e <b>Provocar</b>.\n<i>(Resta: {0})</i>",
 		"flavor": "Levou uma advertência por vulgaridade em excesso.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350443,6 +1350450,7 @@
 		"text": "Em 2 turnos, receba +10/+12 e <b>Provocar</b>.\n<i>(Resta: {0})</i>",
 		"flavor": "Levou uma advertência por vulgaridade em excesso.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350671,6 +1350679,7 @@
 		"health": 3,
 		"text": "<b>Meta:</b> Quando este lacaio chegar a {0} de Ataque, receba <b>Escudo Divino</b> permanentemente.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350726,6 +1350735,7 @@
 		"health": 6,
 		"text": "<b>Meta:</b> Quando este lacaio chegar a {0} de Ataque, receba <b>Escudo Divino</b> permanentemente.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1351897,8 +1351907,7 @@
 			"TARGETS_MINION"
 		],
 		"relatedCardDbfIds": [
-			69503,
-			395
+			69503
 		]
 	},
 	{
@@ -1376953,6 +1376962,9 @@
 		"referencedTags": [
 			"DEATHRATTLE",
 			"TAUNT"
+		],
+		"relatedCardDbfIds": [
+			132534
 		]
 	},
 	{
@@ -1393384,6 +1393396,7 @@
 		"health": 5,
 		"text": "<b>Meta:</b> Quando este lacaio causar {1} de dano, receba um Toque de Midas. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1393436,6 +1393449,7 @@
 		"health": 10,
 		"text": "<b>Meta:</b> Quando este lacaio causar {1} de dano, receba dois Toques de Midas. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403953,6 +1403967,7 @@
 		"health": 4,
 		"text": "<b>Meta:</b> Compre {1} cards para <b>Descobrir</b> um lacaio Grau 4. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403981,6 +1403996,7 @@
 		"health": 8,
 		"text": "<b>Meta:</b> Compre {1} cards para <b>Descobrir</b> dois lacaios Grau 4. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1404014,6 +1404030,9 @@
 		"attack": 1,
 		"health": 4,
 		"text": "<b>Resiliente</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsPremiumDbfId": 134522
 	},
 	{
@@ -1404036,6 +1404055,9 @@
 		"attack": 2,
 		"health": 8,
 		"text": "<b>Resiliente</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsNormalDbfId": 134521,
 		"premium": true
 	},
@@ -1404061,6 +1404083,7 @@
 		"health": 5,
 		"text": "<b>Resiliente</b>\nSempre que este lacaio for atacado, receba um feitiço da Taverna aleatório.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404088,6 +1404111,7 @@
 		"health": 10,
 		"text": "<b>Resiliente</b>\nSempre que este lacaio for atacado, receba 2 feitiços da Taverna aleatórios.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404177,6 +1404201,8 @@
 		"health": 6,
 		"text": "<b><b>Provocar</b>,</b> <b>Resiliente</b>\n<b>Meta:</b> Quando este lacaio for atacado {1} vezes, receba um Demônio Dourado aleatório. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404207,6 +1404233,8 @@
 		"health": 12,
 		"text": "<b><b>Provocar</b>,</b> <b>Resiliente</b>\n<b>Meta:</b> Quando este lacaio for atacado {1} vezes, receba dois Demônios Dourados aleatórios. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404430,7 +1404458,10 @@
 		"attack": 5,
 		"health": 5,
 		"text": "Quando você vender este lacaio, receba \"Comande os Elementos\".",
-		"battlegroundsPremiumDbfId": 134538
+		"battlegroundsPremiumDbfId": 134538,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134538,
@@ -1404453,7 +1404484,10 @@
 		"health": 10,
 		"text": "Quando você vender este lacaio, receba 2 cópias de \"Comande os Elementos\".",
 		"battlegroundsNormalDbfId": 134537,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134539,
@@ -1404540,7 +1404574,10 @@
 			"END_OF_TURN_TRIGGER",
 			"END_OF_TURN"
 		],
-		"battlegroundsPremiumDbfId": 134542
+		"battlegroundsPremiumDbfId": 134542,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134542,
@@ -1404567,7 +1404604,10 @@
 			"END_OF_TURN"
 		],
 		"battlegroundsNormalDbfId": 134541,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134543,
@@ -1404594,7 +1404634,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 134544
+		"battlegroundsPremiumDbfId": 134544,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134544,
@@ -1404621,7 +1404664,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 134543,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134547,
@@ -1405147,6 +1405193,7 @@
 		"health": 3,
 		"text": "<b>Meta:</b> Depois que {1} feitiços forem lançados neste lacaio, suas <b>Gemas Sangrentas</b> concedem +{2}/+{3} a mais nesta partida. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405181,6 +1405228,7 @@
 		"health": 6,
 		"text": "<b>Meta:</b> Depois que {1} feitiços forem lançados neste lacaio, suas <b>Gemas Sangrentas</b> concedem +{2}/+{3} a mais nesta partida. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405395,6 +1405443,7 @@
 		"health": 6,
 		"text": "<b>Meta:</b> Quando {2} lacaios aliados morrerem, seus Mortos-vivos recebem +{1} de Ataque nesta partida (onde quer que estejam). <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405425,6 +1405474,7 @@
 		"health": 12,
 		"text": "<b>Meta:</b> Quando {2} lacaios aliados morrerem, seus Mortos-vivos recebem +{1} de Ataque nesta partida (onde quer que estejam). <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1409608,6 +1409658,7 @@
 		"health": 4,
 		"text": "<b>Meta:</b> <b>Magnetize</b> {1} Mecanoides a este lacaio para dobrar os atributos dele. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1409641,6 +1409692,7 @@
 		"health": 8,
 		"text": "<b>Meta:</b> <b>Magnetize</b> {1} Mecanoides a este lacaio para triplicar os atributos dele. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1410176,7 +1410228,10 @@
 		"techLevel": 5,
 		"isBaconPool": true,
 		"text": "Receba todas as 4 <b>Invocações Elementais</b>.",
-		"artist": "L. Lullabi & A. Zemskov"
+		"artist": "L. Lullabi & A. Zemskov",
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135238,
@@ -1410363,6 +1410418,7 @@
 		"health": 6,
 		"text": "<b>Meta:</b> Quando este lacaio receber {1} de dano,\nreceba uma Grande Jogada de Brann. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410392,6 +1410448,7 @@
 		"health": 12,
 		"text": "<b>Meta:</b> Quando este lacaio receber {1} de dano,\nreceba duas Grandes Jogadas de Brann. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410576,6 +1410633,7 @@
 		"health": 1,
 		"text": "<b><b>Escudo Divino</b>. Meta:</b> Depois que {1} lacaios aliados perderem <b>Escudo Divino</b>, receba dois Mecanoides <b>Magnéticos</b> aleatórios. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410609,6 +1410667,7 @@
 		"health": 2,
 		"text": "<b><b>Escudo Divino</b>. Meta:</b> Depois que {1} lacaios aliados perderem <b>Escudo Divino</b>, receba quatro Mecanoides <i>Magnéticos</i> aleatórios. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410826,6 +1410885,7 @@
 		"health": 7,
 		"text": "<b>Meta:</b> Quando lacaios aliados receberem <b><b>Palavras-chave de Bônus</b></b> {1} vezes, ganhe um Elemental de Surpresa. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410858,6 +1410918,7 @@
 		"health": 14,
 		"text": "<b>Meta:</b> Quando lacaios aliados receberem <b><b>Palavras-chave de Bônus</b></b> {1} vezes, ganhe dois Elementais de Surpresa. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1411081,7 +1411142,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 135897
+		"battlegroundsPremiumDbfId": 135897,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135897,
@@ -1411109,7 +1411173,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 135896,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135898,
@@ -1412079,7 +1412146,10 @@
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
-		"battlegroundsPremiumDbfId": 135961
+		"battlegroundsPremiumDbfId": 135961,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135961,
@@ -1412106,7 +1412176,10 @@
 			"TRIGGER_VISUAL"
 		],
 		"battlegroundsNormalDbfId": 135960,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135962,
@@ -1412837,6 +1412910,7 @@
 		"health": 5,
 		"text": "<b>Meta:</b> Adicione {1} cards à sua mão para que seus feitiços da Taverna concedam +{2}/+{3} a mais nesta partida. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1412872,6 +1412946,7 @@
 		"health": 10,
 		"text": "<b>Meta:</b> Adicione {1} cards à sua mão para que seus feitiços da Taverna concedam +{2}/+{3} a mais nesta partida. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1413822,6 +1413897,7 @@
 		"health": 10,
 		"text": "<b>Meta:</b> Quando este lacaio causar {1} de dano,\nreceba um lacaio aleatório de Grau 7. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1413852,6 +1413928,7 @@
 		"health": 20,
 		"text": "<b>Meta:</b> Quando este lacaio causar {1} de dano,\nreceba dois lacaios aleatórios de Grau 7. <i>(Resta: {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414141,7 +1414218,8 @@
 		},
 		"battlegroundsPremiumDbfId": 136134,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414175,7 +1414253,8 @@
 		"battlegroundsNormalDbfId": 136133,
 		"premium": true,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414659,6 +1414738,7 @@
 		"health": 3,
 		"text": "<b>Meta:</b> Preencha a sua tropa para conceder +{1}/+{2} aos seus lacaios permanentemente.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414685,6 +1414765,7 @@
 		"health": 6,
 		"text": "<b>Meta:</b> Preencha a sua tropa para conceder +{1}/+{2} aos seus lacaios permanentemente.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415181,6 +1415262,7 @@
 		"health": 7,
 		"text": "<b>Meta:</b> Encerre seu turno com este lacaio com Ataque igual ou superior a {0} para aumentar seu máximo de Ouro em {1}.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415210,6 +1415292,7 @@
 		"health": 14,
 		"text": "<b>Meta:</b> Encerre seu turno com este lacaio com Ataque igual ou superior a {0} para aumentar seu máximo de Ouro em {1}.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1416052,6 +1416135,7 @@
 		"text": "<b>Magnético</b>\n<b>Resiliente</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136306,
@@ -1416079,6 +1416163,7 @@
 		"text": "<b>Magnético</b>\n<b>Resiliente</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136307,
@@ -1417252,7 +1417337,8 @@
 		"text": "<b>Resiliente</b>\n<b>Ativar ({0}):</b> Conceda +{1} de Vida e <b>Resiliente</b> a outro Demônio.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,
@@ -1417285,7 +1417371,8 @@
 		"text": "<b>Resiliente</b>\n<b>Ativar ({0}):</b> Conceda +{1} de Vida e <b>Resiliente</b> a outro Demônio.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,

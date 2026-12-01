@@ -922569,7 +922569,8 @@
 		"health": 5,
 		"text": "<b>Todesröcheln:</b> Verleiht einem anderen befreundeten Untoten „<b>Todesröcheln:</b> Ruft einen Wiederkehrenden Alptraum herbei.“",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsPremiumDbfId": 101255
@@ -922595,7 +922596,8 @@
 		"health": 10,
 		"text": "<b>Todesröcheln:</b> Verleiht einem anderen befreundeten Untoten „<b>Todesröcheln:</b> Ruft einen goldenen Wiederkehrenden Alptraum herbei.“",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsNormalDbfId": 101254,
@@ -969253,7 +969255,8 @@
 		"text": "<b>Zauberkunde:</b> Verleiht einem Diener bis zum nächsten Zug „<b>Todesröcheln:</b> Ruft eine Kopie von Krabbe (3/2) herbei“.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103675,
@@ -969310,7 +969313,8 @@
 		"text": "<b>Zauberkunde:</b> Verleiht einem Diener bis zum nächsten Zug „<b>Todesröcheln:</b> Ruft eine Kopie von Krabbe (6/4) herbei“.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103674,
@@ -1100399,6 +1100403,7 @@
 		"health": 2,
 		"text": "<b>Mission:</b> Erhaltet eine Drillingsbelohnung, wenn dieser Diener den Kampf überlebt.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1100447,6 +1100452,7 @@
 		"health": 4,
 		"text": "<b>Mission:</b> Erhaltet 2 Drillingsbelohnungen, wenn dieser Diener den Kampf überlebt.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350071,6 +1350077,7 @@
 		"text": "Erhält in 2 Zügen +5/+6 und <b>Spott</b>. <i>(Noch {0})</i>",
 		"flavor": "Er musste wegen übermäßiger Obszönität in die stille Ecke.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350443,6 +1350450,7 @@
 		"text": "Erhält in 2 Zügen +10/+12 und <b>Spott</b>. <i>(Noch {0})</i>",
 		"flavor": "Er musste wegen übermäßiger Obszönität in die stille Ecke.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350671,6 +1350679,7 @@
 		"health": 3,
 		"text": "<b>Mission:</b> Sobald dieser Diener {0} Angriff erreicht, erhält er dauerhaft <b>Gottesschild</b>.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350726,6 +1350735,7 @@
 		"health": 6,
 		"text": "<b>Mission:</b> Sobald dieser Diener {0} Angriff erreicht, erhält er dauerhaft <b>Gottesschild</b>.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1351897,8 +1351907,7 @@
 			"TARGETS_MINION"
 		],
 		"relatedCardDbfIds": [
-			69503,
-			395
+			69503
 		]
 	},
 	{
@@ -1376953,6 +1376962,9 @@
 		"referencedTags": [
 			"DEATHRATTLE",
 			"TAUNT"
+		],
+		"relatedCardDbfIds": [
+			132534
 		]
 	},
 	{
@@ -1393384,6 +1393396,7 @@
 		"health": 5,
 		"text": "<b>Mission:</b> Erhaltet eine Goldene Berührung, sobald dieser Diener {1} Schaden verursacht hat. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1393436,6 +1393449,7 @@
 		"health": 10,
 		"text": "<b>Mission:</b> Erhaltet 2 Kopien von Goldene Berührung, sobald dieser Diener {1} Schaden verursacht hat. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403953,6 +1403967,7 @@
 		"health": 4,
 		"text": "<b>Mission:</b> Kauft {1} Karten, um einen Diener der Stufe 4 zu <b>entdecken</b>. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403981,6 +1403996,7 @@
 		"health": 8,
 		"text": "<b>Mission:</b> Kauft {1} Karten, um 2 Diener der Stufe 4 zu <b>entdecken</b>. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1404014,6 +1404030,9 @@
 		"attack": 1,
 		"health": 4,
 		"text": "<b>Abgehärtet</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsPremiumDbfId": 134522
 	},
 	{
@@ -1404036,6 +1404055,9 @@
 		"attack": 2,
 		"health": 8,
 		"text": "<b>Abgehärtet</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsNormalDbfId": 134521,
 		"premium": true
 	},
@@ -1404061,6 +1404083,7 @@
 		"health": 5,
 		"text": "<b>Abgehärtet</b>. Erhaltet jedes Mal einen zufälligen Gasthauszauber, wenn dieser Diener angegriffen wird.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404088,6 +1404111,7 @@
 		"health": 10,
 		"text": "<b>Abgehärtet</b>. Erhaltet jedes Mal 2 zufällige Gasthauszauber, wenn dieser Diener angegriffen wird.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404177,6 +1404201,8 @@
 		"health": 6,
 		"text": "<b><b>Spott</b>,</b> <b>Abgehärtet</b>. <b>Mission:</b> Erhaltet einen zufälligen goldenen Dämon, sobald dieser Diener {1}-mal angegriffen wurde. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404207,6 +1404233,8 @@
 		"health": 12,
 		"text": "<b><b>Spott</b>,</b> <b>Abgehärtet</b>. <b>Mission:</b> Erhaltet 2 zufällige goldene Dämonen, sobald dieser Diener {1}-mal angegriffen wurde. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404430,7 +1404458,10 @@
 		"attack": 5,
 		"health": 5,
 		"text": "Erhaltet eine Kopie von Befehligt die Elemente, wenn Ihr diesen Diener verkauft.",
-		"battlegroundsPremiumDbfId": 134538
+		"battlegroundsPremiumDbfId": 134538,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134538,
@@ -1404453,7 +1404484,10 @@
 		"health": 10,
 		"text": "Erhaltet 2 Kopien von Befehligt die Elemente, wenn Ihr diesen Diener verkauft.",
 		"battlegroundsNormalDbfId": 134537,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134539,
@@ -1404540,7 +1404574,10 @@
 			"END_OF_TURN_TRIGGER",
 			"END_OF_TURN"
 		],
-		"battlegroundsPremiumDbfId": 134542
+		"battlegroundsPremiumDbfId": 134542,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134542,
@@ -1404567,7 +1404604,10 @@
 			"END_OF_TURN"
 		],
 		"battlegroundsNormalDbfId": 134541,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134543,
@@ -1404594,7 +1404634,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 134544
+		"battlegroundsPremiumDbfId": 134544,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134544,
@@ -1404621,7 +1404664,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 134543,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134547,
@@ -1405147,6 +1405193,7 @@
 		"health": 3,
 		"text": "<b>Mission:</b> Eure <b>Blutedelsteine</b> verleihen in diesem Spiel zusätzlich +{2}/+{3}, sobald {1} Zauber auf diesen Diener gewirkt wurden. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405181,6 +1405228,7 @@
 		"health": 6,
 		"text": "<b>Mission:</b> Eure <b>Blutedelsteine</b> verleihen in diesem Spiel zusätzlich +{2}/+{3}, sobald {1} Zauber auf diesen Diener gewirkt wurden. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405395,6 +1405443,7 @@
 		"health": 6,
 		"text": "<b>Mission:</b> Sobald {2} befreundete Diener gestorben sind, haben Eure Untoten in diesem Spiel +{1} Angriff, egal, wo sie sich befinden. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405425,6 +1405474,7 @@
 		"health": 12,
 		"text": "<b>Mission:</b> Sobald {2} befreundete Diener gestorben sind, haben Eure Untoten in diesem Spiel +{1} Angriff, egal, wo sie sich befinden. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1409608,6 +1409658,7 @@
 		"health": 4,
 		"text": "<b>Mission:</b> Bindet {1} Mechs <b>magnetisch</b> an diesen Diener, um seine Werte zu verdoppeln. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1409641,6 +1409692,7 @@
 		"health": 8,
 		"text": "<b>Mission:</b> Bindet {1} Mechs <b>magnetisch</b> an diesen Diener, um seine Werte zu verdreifachen. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1410176,7 +1410228,10 @@
 		"techLevel": 5,
 		"isBaconPool": true,
 		"text": "Erhaltet alle 4 <b>Beschwörungen der Elemente</b>.",
-		"artist": "L. Lullabi & A. Zemskov"
+		"artist": "L. Lullabi & A. Zemskov",
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135238,
@@ -1410363,6 +1410418,7 @@
 		"health": 6,
 		"text": "<b>Mission:</b> Erhaltet ein Großes Brannspiel, sobald dieser Diener {1} Schaden erlitten hat. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410392,6 +1410448,7 @@
 		"health": 12,
 		"text": "<b>Mission:</b> Erhaltet 2 Große Brannspiele, sobald dieser Diener {1} Schaden erlitten hat. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410576,6 +1410633,7 @@
 		"health": 1,
 		"text": "<b><b>Gottesschild</b>. Mission:</b> Erhaltet 2 zufällige <b>magnetische</b> Mechs, sobald {1} befreundete Diener <b>Gottesschild</b> verloren haben. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410609,6 +1410667,7 @@
 		"health": 2,
 		"text": "<b><b>Gottesschild</b>. Mission:</b> Erhaltet 4 zufällige <b>magnetische</b> Mechs, sobald {1} befreundete Diener <b>Gottesschild</b> verloren haben. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410826,6 +1410885,7 @@
 		"health": 7,
 		"text": "<b>Mission:</b> Erhaltet einen Überraschungselementar, sobald befreundete Diener {1}-mal <b><b>Bonusschlüsselwörter</b></b> erhalten haben. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410858,6 +1410918,7 @@
 		"health": 14,
 		"text": "<b>Mission:</b> Erhaltet 2 Überraschungselementare, sobald befreundete Diener {1}-mal <b><b>Bonusschlüsselwörter</b></b> erhalten haben. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1411081,7 +1411142,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 135897
+		"battlegroundsPremiumDbfId": 135897,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135897,
@@ -1411109,7 +1411173,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 135896,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135898,
@@ -1412079,7 +1412146,10 @@
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
-		"battlegroundsPremiumDbfId": 135961
+		"battlegroundsPremiumDbfId": 135961,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135961,
@@ -1412106,7 +1412176,10 @@
 			"TRIGGER_VISUAL"
 		],
 		"battlegroundsNormalDbfId": 135960,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135962,
@@ -1412837,6 +1412910,7 @@
 		"health": 5,
 		"text": "<b>Mission:</b> Fügt Eurer Hand {1} Karten hinzu, damit Eure Gasthauszauber in diesem Spiel zusätzlich +{2}/+{3} gewähren. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1412872,6 +1412946,7 @@
 		"health": 10,
 		"text": "<b>Mission:</b> Fügt Eurer Hand {1} Karten hinzu, damit Eure Gasthauszauber in diesem Spiel zusätzlich +{2}/+{3} gewähren. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1413822,6 +1413897,7 @@
 		"health": 10,
 		"text": "<b>Mission:</b> Erhaltet einen zufälligen Diener der Stufe 7, sobald dieser Diener {1} Schaden verursacht hat. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1413852,6 +1413928,7 @@
 		"health": 20,
 		"text": "<b>Mission:</b> Erhaltet 2 zufällige Diener der Stufe 7, sobald dieser Diener {1} Schaden verursacht hat. <i>(Noch {0}!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414141,7 +1414218,8 @@
 		},
 		"battlegroundsPremiumDbfId": 136134,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414175,7 +1414253,8 @@
 		"battlegroundsNormalDbfId": 136133,
 		"premium": true,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414659,6 +1414738,7 @@
 		"health": 3,
 		"text": "<b>Mission:</b> Füllt Eure Truppe, um Euren Dienern dauerhaft +{1}/+{2} zu verleihen.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414685,6 +1414765,7 @@
 		"health": 6,
 		"text": "<b>Mission:</b> Füllt Eure Truppe, um Euren Dienern dauerhaft +{1}/+{2} zu verleihen.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415181,6 +1415262,7 @@
 		"health": 7,
 		"text": "<b>Mission:</b> Beendet Euren Zug, während dieser Diener mindestens {0} Angriff hat, um Euer maximales Gold um {1} zu erhöhen.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415210,6 +1415292,7 @@
 		"health": 14,
 		"text": "<b>Mission:</b> Beendet Euren Zug, während dieser Diener mindestens {0} Angriff hat, um Euer maximales Gold um {1} zu erhöhen.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1416052,6 +1416135,7 @@
 		"text": "<b>Magnetisch</b>, <b>Abgehärtet</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136306,
@@ -1416079,6 +1416163,7 @@
 		"text": "<b>Magnetisch</b>, <b>Abgehärtet</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136307,
@@ -1417252,7 +1417337,8 @@
 		"text": "<b>Abgehärtet</b>. <b>Aktivieren ({0}):</b> Verleiht einem anderen Dämon +{1} Leben und <b>Abgehärtet</b>.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,
@@ -1417285,7 +1417371,8 @@
 		"text": "<b>Abgehärtet</b>. <b>Aktivieren ({0}):</b> Verleiht einem anderen Dämon +{1} Leben und <b>Abgehärtet</b>.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,

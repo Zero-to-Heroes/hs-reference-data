@@ -922569,7 +922569,8 @@
 		"health": 5,
 		"text": "<b>死亡之聲：</b>賦予另一個友方不死族<i><b>死亡之聲：</b>召喚一個輾轉夢魘</i>",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsPremiumDbfId": 101255
@@ -922595,7 +922596,8 @@
 		"health": 10,
 		"text": "<b>死亡之聲：</b>賦予另一個友方不死族<i><b>死亡之聲：</b>召喚一個金卡輾轉夢魘</i>",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsNormalDbfId": 101254,
@@ -969253,7 +969255,8 @@
 		"text": "<b>造法：</b>賦予一個手下\n「<b>死亡之聲：</b>召喚一個3/2螃蟹」，直到下一回合",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103675,
@@ -969310,7 +969313,8 @@
 		"text": "<b>造法：</b>賦予一個手下\n「<b>死亡之聲：</b>召喚一個6/4螃蟹」，直到下一回合",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103674,
@@ -1100399,6 +1100403,7 @@
 		"health": 2,
 		"text": "<b>任務：</b>這個手下在戰鬥中存活後，獲得一個三合一獎勵",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1100447,6 +1100452,7 @@
 		"health": 4,
 		"text": "<b>任務：</b>這個手下在戰鬥中存活後，獲得2個三合一獎勵",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350071,6 +1350077,7 @@
 		"text": "在2回合後，獲得+5/+6和<b>嘲諷</b>\n<i>(還剩{0}回合)</i>",
 		"flavor": "他因為言語騷擾被停用兩回合。",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350443,6 +1350450,7 @@
 		"text": "在2回合後，獲得+10/+12和<b>嘲諷</b>\n<i>(還剩{0}回合)</i>",
 		"flavor": "他因為言語騷擾被停用兩回合。",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350671,6 +1350679,7 @@
 		"health": 3,
 		"text": "<b>任務：</b>此手下的攻擊力達到{0}點後，永久獲得<b>聖盾術</b>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350726,6 +1350735,7 @@
 		"health": 6,
 		"text": "<b>任務：</b>此手下的攻擊力達到{0}點後，永久獲得<b>聖盾術</b>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1351897,8 +1351907,7 @@
 			"TARGETS_MINION"
 		],
 		"relatedCardDbfIds": [
-			69503,
-			395
+			69503
 		]
 	},
 	{
@@ -1376953,6 +1376962,9 @@
 		"referencedTags": [
 			"DEATHRATTLE",
 			"TAUNT"
+		],
+		"relatedCardDbfIds": [
+			132534
 		]
 	},
 	{
@@ -1393384,6 +1393396,7 @@
 		"health": 5,
 		"text": "<b>任務：</b>在此手下造成{1}點傷害後，獲得一個黃金之觸<i>(還差{0}點！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1393436,6 +1393449,7 @@
 		"health": 10,
 		"text": "<b>任務：</b>在此手下造成{1}點傷害後，獲得兩個黃金之觸\n<i>(還差{0}點！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403953,6 +1403967,7 @@
 		"health": 4,
 		"text": "<b>任務：</b>購買{1}張卡牌以<b>發現</b>一個旅店等級4的手下。<i>(還剩{0}張！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403981,6 +1403996,7 @@
 		"health": 8,
 		"text": "<b>任務：</b>購買{1}張卡牌以<b>發現</b>兩個旅店等級4的手下。<i>(還剩{0}張！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1404014,6 +1404030,9 @@
 		"attack": 1,
 		"health": 4,
 		"text": "<b>強韌</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsPremiumDbfId": 134522
 	},
 	{
@@ -1404036,6 +1404055,9 @@
 		"attack": 2,
 		"health": 8,
 		"text": "<b>強韌</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsNormalDbfId": 134521,
 		"premium": true
 	},
@@ -1404061,6 +1404083,7 @@
 		"health": 5,
 		"text": "<b>強韌</b>\n每當此手下受到攻擊時，獲得一個隨機旅店法術",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404088,6 +1404111,7 @@
 		"health": 10,
 		"text": "<b>強韌</b>\n每當此手下受到攻擊時，獲得2個隨機旅店法術",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404177,6 +1404201,8 @@
 		"health": 6,
 		"text": "<b><b>嘲諷</b>、</b><b>強韌</b>\n<b>任務：</b>在此手下受到攻擊{1}次後，獲得一個隨機惡魔金卡。<i>(還剩{0}次！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404207,6 +1404233,8 @@
 		"health": 12,
 		"text": "<b><b>嘲諷</b>、</b><b>強韌</b>\n<b>任務：</b>在此手下受到攻擊{1}次後，獲得兩個隨機惡魔金卡。<i>(還剩{0}次！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404430,7 +1404458,10 @@
 		"attack": 5,
 		"health": 5,
 		"text": "當你出售此手下時，獲得一個元素號令",
-		"battlegroundsPremiumDbfId": 134538
+		"battlegroundsPremiumDbfId": 134538,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134538,
@@ -1404453,7 +1404484,10 @@
 		"health": 10,
 		"text": "當你出售此手下時，獲得2個元素號令",
 		"battlegroundsNormalDbfId": 134537,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134539,
@@ -1404540,7 +1404574,10 @@
 			"END_OF_TURN_TRIGGER",
 			"END_OF_TURN"
 		],
-		"battlegroundsPremiumDbfId": 134542
+		"battlegroundsPremiumDbfId": 134542,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134542,
@@ -1404567,7 +1404604,10 @@
 			"END_OF_TURN"
 		],
 		"battlegroundsNormalDbfId": 134541,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134543,
@@ -1404594,7 +1404634,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 134544
+		"battlegroundsPremiumDbfId": 134544,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134544,
@@ -1404621,7 +1404664,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 134543,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134547,
@@ -1405147,6 +1405193,7 @@
 		"health": 3,
 		"text": "<b>任務：</b>在對此手下施放{1}個法術後，在本賽局中你的<b>鮮血寶石</b>額外賦予+{2}/+{3}\n<i>(還剩{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405181,6 +1405228,7 @@
 		"health": 6,
 		"text": "<b>任務：</b>在對此手下施放{1}個法術後，在本賽局中你的<b>鮮血寶石</b>額外賦予+{2}/+{3}\n<i>(還剩{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405395,6 +1405443,7 @@
 		"health": 6,
 		"text": "<b>任務：</b>在有{2}個友方手下死亡後，在本賽局中，你的不死族獲得+{1}攻擊力，無論其位於何處<i>(還剩{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405425,6 +1405474,7 @@
 		"health": 12,
 		"text": "<b>任務：</b>在有{2}個友方手下死亡後，在本賽局中，你的不死族獲得+{1}攻擊力，無論其位於何處<i>(還剩{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1409608,6 +1409658,7 @@
 		"health": 4,
 		"text": "<b>任務：</b>將{1}個機械與此手下<b>合體</b>後，使此手下的體質加倍\n<i>(還剩{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1409641,6 +1409692,7 @@
 		"health": 8,
 		"text": "<b>任務：</b>將{1}個機械與此手下<b>合體</b>後，使此手下的體質\n變成三倍<i>(還剩{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1410176,7 +1410228,10 @@
 		"techLevel": 5,
 		"isBaconPool": true,
 		"text": "獲得全部4種<b>元素祝禱</b>",
-		"artist": "L. Lullabi & A. Zemskov"
+		"artist": "L. Lullabi & A. Zemskov",
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135238,
@@ -1410363,6 +1410418,7 @@
 		"health": 6,
 		"text": "<b>任務：</b>在此手下受到{1}點傷害後，獲得一個布萊恩的傑出一手<i>(還差{0}點！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410392,6 +1410448,7 @@
 		"health": 12,
 		"text": "<b>任務：</b>在此手下受到{1}點傷害後，獲得兩個布萊恩的傑出一手<i>(還差{0}點！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410576,6 +1410633,7 @@
 		"health": 1,
 		"text": "<b><b>聖盾術</b>。任務：</b>在{1}個友方手下失去<b>聖盾術</b>後，獲得兩個隨機<b>合體</b>機械<i>(還差{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410609,6 +1410667,7 @@
 		"health": 2,
 		"text": "<b><b>聖盾術</b>。任務：</b>在{1}個友方手下失去<b>聖盾術</b>後，獲得四個隨機<b>合體</b>機械<i>(還差{0}個！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410826,6 +1410885,7 @@
 		"health": 7,
 		"text": "<b>任務：</b>在友方手下獲得<b><b>額外關鍵字</b></b>{1}次後，獲得一個驚喜元素<i>(還差{0}次！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410858,6 +1410918,7 @@
 		"health": 14,
 		"text": "<b>任務：</b>在友方手下獲得<b><b>額外關鍵字</b></b>{1}次後，獲得兩個驚喜元素<i>(還差{0}次！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1411081,7 +1411142,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 135897
+		"battlegroundsPremiumDbfId": 135897,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135897,
@@ -1411109,7 +1411173,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 135896,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135898,
@@ -1412079,7 +1412146,10 @@
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
-		"battlegroundsPremiumDbfId": 135961
+		"battlegroundsPremiumDbfId": 135961,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135961,
@@ -1412106,7 +1412176,10 @@
 			"TRIGGER_VISUAL"
 		],
 		"battlegroundsNormalDbfId": 135960,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135962,
@@ -1412837,6 +1412910,7 @@
 		"health": 5,
 		"text": "<b>任務：</b>放{1}張牌到你的手中後，在本賽局中使你的旅店法術賦予額外+{2}/+{3}\n<i>(還剩{0}張！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1412872,6 +1412946,7 @@
 		"health": 10,
 		"text": "<b>任務：</b>放{1}張牌到你的手中後，在本賽局中使你的旅店法術賦予額外+{2}/+{3}\n<i>(還剩{0}張！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1413822,6 +1413897,7 @@
 		"health": 10,
 		"text": "<b>任務：</b>在此手下造成{1}點傷害後，獲得一個隨機旅店等級7手下<i>(還差{0}點！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1413852,6 +1413928,7 @@
 		"health": 20,
 		"text": "<b>任務：</b>在此手下造成{1}點傷害後，獲得兩個隨機旅店等級7手下<i>(還差{0}點！)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414141,7 +1414218,8 @@
 		},
 		"battlegroundsPremiumDbfId": 136134,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414175,7 +1414253,8 @@
 		"battlegroundsNormalDbfId": 136133,
 		"premium": true,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414659,6 +1414738,7 @@
 		"health": 3,
 		"text": "<b>任務：</b>填滿你的陣容後，永久賦予你的手下+{1}/+{2}",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414685,6 +1414765,7 @@
 		"health": 6,
 		"text": "<b>任務：</b>填滿你的陣容後，永久賦予你的手下+{1}/+{2}",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415181,6 +1415262,7 @@
 		"health": 7,
 		"text": "<b>任務：</b>在你的回合結束時，此手下攻擊力為{0}以上，你的金幣上限提高{1}枚",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415210,6 +1415292,7 @@
 		"health": 14,
 		"text": "<b>任務：</b>在你的回合結束時，此手下攻擊力為{0}以上，你的金幣上限提高{1}枚",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1416052,6 +1416135,7 @@
 		"text": "<b>合體</b>、<b>強韌</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136306,
@@ -1416079,6 +1416163,7 @@
 		"text": "<b>合體</b>、<b>強韌</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136307,
@@ -1417252,7 +1417337,8 @@
 		"text": "<b>強韌</b>\n<b>啟動({0})：</b>賦予另一個惡魔+{1}生命值和<b>強韌</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,
@@ -1417285,7 +1417371,8 @@
 		"text": "<b>強韌</b>\n<b>啟動({0})：</b>賦予另一個惡魔+{1}生命值和<b>強韌</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,

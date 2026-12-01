@@ -922569,7 +922569,8 @@
 		"health": 5,
 		"text": "<b>죽음의 메아리:</b> 다른 아군 언데드에게 '<b>죽음의 메아리:</b> 되풀이하는 악몽을 소환함' 능력을 부여합니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsPremiumDbfId": 101255
@@ -922595,7 +922596,8 @@
 		"health": 10,
 		"text": "<b>죽음의 메아리:</b> 다른 아군 언데드에게 '<b>죽음의 메아리:</b> 황금 되풀이하는 악몽을 소환함' 능력을 부여합니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"artist": "Ivan Fomin",
 		"battlegroundsNormalDbfId": 101254,
@@ -969253,7 +969255,8 @@
 		"text": "<b>주문제작:</b> 다음 턴까지 하수인에게 \"<b>죽음의 메아리:</b> 3/2 게를 소환함\" 능력을 부여합니다.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103675,
@@ -969310,7 +969313,8 @@
 		"text": "<b>주문제작:</b> 다음 턴까지 하수인에게 \"<b>죽음의 메아리:</b> 6/4 게를 소환함\" 능력을 부여합니다.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103674,
@@ -1100399,6 +1100403,7 @@
 		"health": 2,
 		"text": "<b>임무</b>: 이 하수인이 전투에서 생존하면\n황금 보상을 얻습니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1100447,6 +1100452,7 @@
 		"health": 4,
 		"text": "<b>임무</b>: 이 하수인이 전투에서 생존하면\n황금 보상을 2개 얻습니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350071,6 +1350077,7 @@
 		"text": "2턴 후에 +5/+6과 <b>도발</b>을 얻습니다.\n<i>({0}턴 남음)</i>",
 		"flavor": "지나친 야비함 때문에 강제 휴식기를 갖고 있습니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350443,6 +1350450,7 @@
 		"text": "2턴 후에 +10/+12와 <b>도발</b>을 얻습니다.\n<i>({0}턴 남음)</i>",
 		"flavor": "지나친 야비함 때문에 강제 휴식기를 갖고 있습니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -1350671,6 +1350679,7 @@
 		"health": 3,
 		"text": "<b>임무:</b> 이 하수인의 공격력이 {0}가 되면 영구히 <b>천상의 보호막</b>을 얻습니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1350726,6 +1350735,7 @@
 		"health": 6,
 		"text": "<b>임무:</b> 이 하수인의 공격력이 {0}가 되면 영구히 <b>천상의 보호막</b>을 얻습니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1351897,8 +1351907,7 @@
 			"TARGETS_MINION"
 		],
 		"relatedCardDbfIds": [
-			69503,
-			395
+			69503
 		]
 	},
 	{
@@ -1376953,6 +1376962,9 @@
 		"referencedTags": [
 			"DEATHRATTLE",
 			"TAUNT"
+		],
+		"relatedCardDbfIds": [
+			132534
 		]
 	},
 	{
@@ -1393384,6 +1393396,7 @@
 		"health": 5,
 		"text": "<b>임무:</b> 이 하수인이 피해를 {1} 주면, 황금 손길을 얻습니다.\n<i>({0} 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1393436,6 +1393449,7 @@
 		"health": 10,
 		"text": "<b>임무:</b> 이 하수인이 피해를 {1} 주면, 황금 손길을 둘 얻습니다.\n<i>({0} 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403953,6 +1403967,7 @@
 		"health": 4,
 		"text": "<b>임무</b>: 카드를 {1}장 사면 4단계 하수인을 <b>발견</b>합니다.\n<i>({0}장 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1403981,6 +1403996,7 @@
 		"health": 8,
 		"text": "<b>임무</b>: 카드를 {1}장 사면 4단계 하수인을 둘 <b>발견</b>합니다.\n<i>({0}장 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1404014,6 +1404030,9 @@
 		"attack": 1,
 		"health": 4,
 		"text": "<b>튼튼함</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsPremiumDbfId": 134522
 	},
 	{
@@ -1404036,6 +1404055,9 @@
 		"attack": 2,
 		"health": 8,
 		"text": "<b>튼튼함</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsNormalDbfId": 134521,
 		"premium": true
 	},
@@ -1404061,6 +1404083,7 @@
 		"health": 5,
 		"text": "<b>튼튼함</b>, 이 하수인이 공격받을 때마다 무작위 선술집 주문을 얻습니다.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404088,6 +1404111,7 @@
 		"health": 10,
 		"text": "<b>튼튼함</b>, 이 하수인이 공격받을 때마다 무작위 선술집 주문을 2개 얻습니다.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -1404177,6 +1404201,8 @@
 		"health": 6,
 		"text": "<b><b>도발</b>,</b> <b>튼튼함</b>, <b>임무</b>: 이 하수인이 {1}번 공격받으면 무작위 황금 악마를 얻습니다.\n<i>({0}번 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404207,6 +1404233,8 @@
 		"health": 12,
 		"text": "<b><b>도발</b>,</b> <b>튼튼함</b>, <b>임무</b>: 이 하수인이 {1}번 공격받으면 무작위 황금 악마를 둘 얻습니다.\n<i>({0}번 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -1404430,7 +1404458,10 @@
 		"attack": 5,
 		"health": 5,
 		"text": "이 하수인을 팔면 원소 지휘를 얻습니다.",
-		"battlegroundsPremiumDbfId": 134538
+		"battlegroundsPremiumDbfId": 134538,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134538,
@@ -1404453,7 +1404484,10 @@
 		"health": 10,
 		"text": "이 하수인을 팔면 원소 지휘를 2장 얻습니다.",
 		"battlegroundsNormalDbfId": 134537,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134539,
@@ -1404540,7 +1404574,10 @@
 			"END_OF_TURN_TRIGGER",
 			"END_OF_TURN"
 		],
-		"battlegroundsPremiumDbfId": 134542
+		"battlegroundsPremiumDbfId": 134542,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134542,
@@ -1404567,7 +1404604,10 @@
 			"END_OF_TURN"
 		],
 		"battlegroundsNormalDbfId": 134541,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134543,
@@ -1404594,7 +1404634,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 134544
+		"battlegroundsPremiumDbfId": 134544,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134544,
@@ -1404621,7 +1404664,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 134543,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134547,
@@ -1405147,6 +1405193,7 @@
 		"health": 3,
 		"text": "<b>임무</b>: 이 하수인에게 주문\n{1}개가 시전되면, 내 <b>혈석들</b>에게 이번 게임 동안 +{2}/+{3}를 추가로 부여합니다. <i>({0}개 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405181,6 +1405228,7 @@
 		"health": 6,
 		"text": "<b>임무</b>: 이 하수인에게 주문\n{1}개가 시전되면, 내 <b>혈석들</b>에게 이번 게임 동안 +{2}/+{3}를 추가로 부여합니다. <i>({0}개 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405395,6 +1405443,7 @@
 		"health": 6,
 		"text": "<b>임무</b>: 아군 하수인이 {2}마리 죽으면, 내 언데드들이 이번 게임 동안 공격력을 +{1} 얻습니다. (어디에 있든)\n<i>({0}마리 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1405425,6 +1405474,7 @@
 		"health": 12,
 		"text": "<b>임무</b>: 아군 하수인이 {2}마리 죽으면, 내 언데드들이 이번 게임 동안 공격력을 +{1} 얻습니다. (어디에 있든)\n<i>({0}마리 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1409608,6 +1409658,7 @@
 		"health": 4,
 		"text": "<b>임무</b>: 기계 {1}개를\n이 하수인에게 <b>합체</b>하면\n이 하수인의 능력치가 2배가 됩니다. <i>({0}개 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1409641,6 +1409692,7 @@
 		"health": 8,
 		"text": "<b>임무</b>: 기계 {1}개를\n이 하수인에게 <b>합체</b>하면\n이 하수인의 능력치가 3배가 됩니다. <i>({0}개 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -1410176,7 +1410228,10 @@
 		"techLevel": 5,
 		"isBaconPool": true,
 		"text": "[x]<b>원소의 기원</b> 4개를\n모두 얻습니다.",
-		"artist": "L. Lullabi & A. Zemskov"
+		"artist": "L. Lullabi & A. Zemskov",
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135238,
@@ -1410363,6 +1410418,7 @@
 		"health": 6,
 		"text": "[x]<b>임무</b>: 이 하수인이 피해를 {1}\n받으면, 한 방 브란 뒤집기를\n얻습니다. <i>({0} 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410392,6 +1410448,7 @@
 		"health": 12,
 		"text": "[x]<b>임무</b>: 이 하수인이 피해를 {1}\n받으면, 한 방 브란 뒤집기를\n둘 얻습니다. <i>({0} 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410576,6 +1410633,7 @@
 		"health": 1,
 		"text": "<b><b>천상의 보호막</b>. 임무</b>: 아군 하수인 {1}마리가 <b>천상의 보호막</b>을 잃으면, 무작위 <b>합체</b> 기계를\n둘 얻습니다.\n<i>({0}마리 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410609,6 +1410667,7 @@
 		"health": 2,
 		"text": "<b><b>천상의 보호막</b>. 임무</b>: 아군 하수인 {1}마리가 <b>천상의 보호막</b>을 잃으면, 무작위 <b>합체</b> 기계를\n넷 얻습니다.\n<i>({0}마리 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -1410826,6 +1410885,7 @@
 		"health": 7,
 		"text": "<b>임무</b>: 아군 하수인들이 <b><b>보너스 키워드</b></b>를 {1}번 얻으면, 깜짝 정령을 얻습니다.\n<i>({0}번 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1410858,6 +1410918,7 @@
 		"health": 14,
 		"text": "<b>임무</b>: 아군 하수인들이 <b><b>보너스 키워드</b></b>를 {1}번 얻으면, 깜짝 정령을 둘 얻습니다. <i>({0}번 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1411081,7 +1411142,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 135897
+		"battlegroundsPremiumDbfId": 135897,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135897,
@@ -1411109,7 +1411173,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 135896,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135898,
@@ -1412079,7 +1412146,10 @@
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
-		"battlegroundsPremiumDbfId": 135961
+		"battlegroundsPremiumDbfId": 135961,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135961,
@@ -1412106,7 +1412176,10 @@
 			"TRIGGER_VISUAL"
 		],
 		"battlegroundsNormalDbfId": 135960,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135962,
@@ -1412837,6 +1412910,7 @@
 		"health": 5,
 		"text": "<b>임무</b>: 카드 {1}장을 내 손으로 가져오면 내 선술집 주문들이 이번 게임 동안 추가로 +{2}/+{3}를 부여합니다. <i>({0}장 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1412872,6 +1412946,7 @@
 		"health": 10,
 		"text": "[x]<b>임무</b>: 카드 {1}장을 내 손으로\n가져오면 내 선술집 주문들이\n이번 게임 동안 추가로\n+{2}/+{3}를 부여합니다.\n<i>({0}장 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -1413822,6 +1413897,7 @@
 		"health": 10,
 		"text": "<b>임무</b>: 이 하수인이 피해를 {1} 주면, 무작위 7단계 하수인을 얻습니다.\n<i>({0} 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1413852,6 +1413928,7 @@
 		"health": 20,
 		"text": "<b>임무</b>: 이 하수인이 피해를 {1} 주면, 무작위 7단계 하수인을 둘 얻습니다.\n<i>({0} 남음!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414141,7 +1414218,8 @@
 		},
 		"battlegroundsPremiumDbfId": 136134,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414175,7 +1414253,8 @@
 		"battlegroundsNormalDbfId": 136133,
 		"premium": true,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -1414659,6 +1414738,7 @@
 		"health": 3,
 		"text": "<b>임무</b>:\n내 전장 조합을 채워 내 하수인들에게 영구히\n+{1}/+{2}를 부여합니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1414685,6 +1414765,7 @@
 		"health": 6,
 		"text": "<b>임무</b>:\n내 전장 조합을 채워 내 하수인들에게 영구히\n+{1}/+{2}를 부여합니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415181,6 +1415262,7 @@
 		"health": 7,
 		"text": "<b>임무</b>: 이 하수인의 공격력이 {0} 이상인 상태로 내 턴을 종료하면 내 최대 골드가 {1} 증가합니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1415210,6 +1415292,7 @@
 		"health": 14,
 		"text": "<b>임무</b>: 이 하수인의 공격력이 {0} 이상인 상태로 내 턴을 종료하면 내 최대 골드가 {1} 증가합니다.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -1416052,6 +1416135,7 @@
 		"text": "<b>합체</b>, <b>튼튼함</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136306,
@@ -1416079,6 +1416163,7 @@
 		"text": "<b>합체</b>, <b>튼튼함</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136307,
@@ -1417252,7 +1417337,8 @@
 		"text": "<b>튼튼함</b>, <b>사용 ({0})</b>:\n다른 악마에게\n생명력 +{1}와 <b>튼튼함</b>을 부여합니다.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,
@@ -1417285,7 +1417371,8 @@
 		"text": "<b>튼튼함</b>, <b>사용 ({0})</b>:\n다른 악마에게\n생명력 +{1}와 <b>튼튼함</b>을 부여합니다.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,

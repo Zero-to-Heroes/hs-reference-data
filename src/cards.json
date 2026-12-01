@@ -517002,7 +517002,8 @@
 		"health": 5,
 		"text": "[x]<b>Deathrattle:</b> Give a\ndifferent friendly Undead\n\"<b>Deathrattle:</b> Summon a\n Recurring Nightmare.\"",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"battlegroundsPremiumDbfId": 101255
 	},
@@ -517027,7 +517028,8 @@
 		"health": 10,
 		"text": "[x]<b>Deathrattle:</b> Give a different\nfriendly Undead \"<b>Deathrattle:</b>\nSummon a Golden\nRecurring Nightmare.\"",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMON"
 		],
 		"battlegroundsNormalDbfId": 101254,
 		"premium": true
@@ -538358,7 +538360,8 @@
 		"text": "[x]<b>Spellcraft:</b> Give a minion\n\"<b>Deathrattle:</b> Summon a\n 3/2 Crab\" until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"battlegroundsPremiumDbfId": 103675,
 		"referencedTags": [
@@ -538391,7 +538394,8 @@
 		"text": "[x]<b>Spellcraft:</b> Give a minion\n\"<b>Deathrattle:</b> Summon a\n 6/4 Crab\" until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMON"
 		],
 		"battlegroundsNormalDbfId": 103674,
 		"premium": true,
@@ -590086,6 +590090,7 @@
 		"health": 2,
 		"text": "<b>Mission:</b> Once this minion survives combat, get a Triple Reward.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -590110,6 +590115,7 @@
 		"health": 4,
 		"text": "<b>Mission:</b> Once this minion survives combat, get 2 Triple Rewards.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -706185,6 +706191,7 @@
 		"text": "In 2 turns, gain +5/+6 and <b>Taunt</b>. <i>({0} left)</i>",
 		"flavor": "He got a time out for excessive vulgarity.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -706256,6 +706263,7 @@
 		"text": "In 2 turns, gain +10/+12 and <b>Taunt</b>. <i>({0} left)</i>",
 		"flavor": "He got a time out for excessive vulgarity.",
 		"mechanics": [
+			"BACON_MISSION",
 			"IMP"
 		],
 		"tags": {
@@ -706413,6 +706421,7 @@
 		"health": 3,
 		"text": "[x]<b>Mission:</b> Once this reaches\n{0} Attack, gain <b>Divine\nShield</b> permanently.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -706444,6 +706453,7 @@
 		"health": 6,
 		"text": "[x]<b>Mission:</b> Once this reaches\n{0} Attack, gain <b>Divine\nShield</b> permanently.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -707431,8 +707441,7 @@
 			"TARGETS_MINION"
 		],
 		"relatedCardDbfIds": [
-			69503,
-			395
+			69503
 		]
 	},
 	{
@@ -717761,6 +717770,9 @@
 		"referencedTags": [
 			"DEATHRATTLE",
 			"TAUNT"
+		],
+		"relatedCardDbfIds": [
+			132534
 		]
 	},
 	{
@@ -728536,6 +728548,7 @@
 		"health": 5,
 		"text": "[x]<b>Mission:</b> Once this deals\n{1} damage, get a Golden\nTouch. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -728565,6 +728578,7 @@
 		"health": 10,
 		"text": "[x]<b>Mission:</b> Once this deals\n{1} damage, get two Golden\nTouches. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -735855,6 +735869,7 @@
 		"health": 4,
 		"text": "<b>Mission:</b> Buy {1} cards to <b>Discover</b> a Tier 4 minion. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -735883,6 +735898,7 @@
 		"health": 8,
 		"text": "<b>Mission:</b> Buy {1} cards to <b>Discover</b> two Tier 4 minions. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -735916,6 +735932,9 @@
 		"attack": 1,
 		"health": 4,
 		"text": "<b>Resilient</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsPremiumDbfId": 134522
 	},
 	{
@@ -735938,6 +735957,9 @@
 		"attack": 2,
 		"health": 8,
 		"text": "<b>Resilient</b>",
+		"mechanics": [
+			"KEYWORD_RESILIENT"
+		],
 		"battlegroundsNormalDbfId": 134521,
 		"premium": true
 	},
@@ -735963,6 +735985,7 @@
 		"health": 5,
 		"text": "<b>Resilient</b>\nWhenever this is attacked,\nget a random Tavern spell.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -735990,6 +736013,7 @@
 		"health": 10,
 		"text": "<b>Resilient</b>\nWhenever this is attacked,\nget 2 random Tavern spells.",
 		"mechanics": [
+			"KEYWORD_RESILIENT",
 			"TRIGGER_VISUAL",
 			"GENERATES_SPELL",
 			"GENERATES_TAVERN_SPELL"
@@ -736079,6 +736103,8 @@
 		"health": 6,
 		"text": "[x]<b><b>Taunt</b>,</b> <b>Resilient</b>\n<b>Mission:</b> Once this is attacked\n{1} times, get a random\nGolden Demon. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -736109,6 +736135,8 @@
 		"health": 12,
 		"text": "[x]<b><b>Taunt</b>,</b> <b>Resilient</b>\n<b>Mission:</b> Once this is attacked\n{1} times, get two random\n Golden Demons. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
+			"KEYWORD_RESILIENT",
 			"TAUNT",
 			"TRIGGER_VISUAL"
 		],
@@ -736332,7 +736360,10 @@
 		"attack": 5,
 		"health": 5,
 		"text": "When you sell this, get a Command the Elements.",
-		"battlegroundsPremiumDbfId": 134538
+		"battlegroundsPremiumDbfId": 134538,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134538,
@@ -736355,7 +736386,10 @@
 		"health": 10,
 		"text": "When you sell this, get 2 copies of Command the Elements.",
 		"battlegroundsNormalDbfId": 134537,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134539,
@@ -736442,7 +736476,10 @@
 			"END_OF_TURN_TRIGGER",
 			"END_OF_TURN"
 		],
-		"battlegroundsPremiumDbfId": 134542
+		"battlegroundsPremiumDbfId": 134542,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134542,
@@ -736469,7 +736506,10 @@
 			"END_OF_TURN"
 		],
 		"battlegroundsNormalDbfId": 134541,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134543,
@@ -736496,7 +736536,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 134544
+		"battlegroundsPremiumDbfId": 134544,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134544,
@@ -736523,7 +736566,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 134543,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 134547,
@@ -737049,6 +737095,7 @@
 		"health": 3,
 		"text": "[x]<b>Mission:</b> Once {1} spells are\ncast on this, your <b>Blood Gems</b>\ngive an extra +{2}/+{3}\nthis game. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -737083,6 +737130,7 @@
 		"health": 6,
 		"text": "[x]<b>Mission:</b> Once {1} spells are\ncast on this, your <b>Blood Gems</b>\ngive an extra +{2}/+{3}\nthis game. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -737297,6 +737345,7 @@
 		"health": 6,
 		"text": "[x]<b>Mission:</b> Once {2} friendly\nminions die, your Undead have\n+{1} Attack this game, wherever\nthey are. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -737327,6 +737376,7 @@
 		"health": 12,
 		"text": "[x]<b>Mission:</b> Once {2} friendly\nminions die, your Undead have\n+{1} Attack this game, wherever\nthey are. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -739691,6 +739741,7 @@
 		"health": 4,
 		"text": "[x]<b>Mission:</b> <b>Magnetize</b> {1}\nMechs to this to double this\nminion's stats. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -739724,6 +739775,7 @@
 		"health": 8,
 		"text": "[x]<b>Mission:</b> <b>Magnetize</b> {1}\nMechs to this to triple this\nminion's stats. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
@@ -740251,7 +740303,10 @@
 		"spellSchool": "TAVERN",
 		"techLevel": 5,
 		"isBaconPool": true,
-		"text": "Get all 4 <b>Elemental Invocations</b>."
+		"text": "Get all 4 <b>Elemental Invocations</b>.",
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135238,
@@ -740438,6 +740493,7 @@
 		"health": 6,
 		"text": "[x]<b>Mission:</b> Once this takes\n{1} damage, get a Big\nBrann Play. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -740467,6 +740523,7 @@
 		"health": 12,
 		"text": "[x]<b>Mission:</b> Once this takes\n{1} damage, get two Big\nBrann Plays. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -740651,6 +740708,7 @@
 		"health": 1,
 		"text": "[x]<b><b>Divine Shield</b>. Mission:</b> Once\n{1} friendly minions lose\n<b>Divine Shield</b>, get two random\n <b>Magnetic</b> Mechs. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -740684,6 +740742,7 @@
 		"health": 2,
 		"text": "[x]<b><b>Divine Shield</b>. Mission:</b> Once\n{1} friendly minions lose\n<b>Divine Shield</b>, get four random\n <b>Magnetic</b> Mechs. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"DIVINE_SHIELD",
 			"TRIGGER_VISUAL"
 		],
@@ -740901,6 +740960,7 @@
 		"health": 7,
 		"text": "[x]<b>Mission:</b> Once friendly\nminions gain <b><b>Bonus Keyword</b>s</b>\n{1} times, get an Elemental of\nSurprise. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -740933,6 +740993,7 @@
 		"health": 14,
 		"text": "[x]<b>Mission:</b> Once friendly\nminions gain <b><b>Bonus Keyword</b>s</b>\n{1} times, get two Elementals\nof Surprise. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -741156,7 +741217,10 @@
 			"BATTLECRY",
 			"DEATHRATTLE"
 		],
-		"battlegroundsPremiumDbfId": 135897
+		"battlegroundsPremiumDbfId": 135897,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135897,
@@ -741184,7 +741248,10 @@
 			"DEATHRATTLE"
 		],
 		"battlegroundsNormalDbfId": 135896,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135898,
@@ -742140,7 +742207,10 @@
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL"
 		],
-		"battlegroundsPremiumDbfId": 135961
+		"battlegroundsPremiumDbfId": 135961,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135961,
@@ -742167,7 +742237,10 @@
 			"TRIGGER_VISUAL"
 		],
 		"battlegroundsNormalDbfId": 135960,
-		"premium": true
+		"premium": true,
+		"referencedTags": [
+			"BACON_ELEMENTAL_INVOCATION"
+		]
 	},
 	{
 		"dbfId": 135962,
@@ -742896,6 +742969,7 @@
 		"health": 5,
 		"text": "[x]<b>Mission:</b> Add {1} cards to your\nhand for your Tavern spells to\ngive an extra +{2}/+{3}\nthis game. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -742931,6 +743005,7 @@
 		"health": 10,
 		"text": "[x]<b>Mission:</b> Add {1} cards to your\nhand for your Tavern spells to\ngive an extra +{2}/+{3}\nthis game. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"BACON_TIMEWARPED",
 			"TRIGGER_VISUAL",
 			"BACON_BUFFS_TAVERN_SPELL",
@@ -743875,6 +743950,7 @@
 		"health": 10,
 		"text": "[x]<b>Mission:</b> Once this deals\n{1} damage, get a random\n Tier 7 minion. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -743905,6 +743981,7 @@
 		"health": 20,
 		"text": "[x]<b>Mission:</b> Once this deals\n{1} damage, get two random\n Tier 7 minions. <i>({0} left!)</i>",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -744194,7 +744271,8 @@
 		},
 		"battlegroundsPremiumDbfId": 136134,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -744228,7 +744306,8 @@
 		"battlegroundsNormalDbfId": 136133,
 		"premium": true,
 		"referencedTags": [
-			"BACON_BLOOD_GEM_TOOLTIP"
+			"BACON_BLOOD_GEM_TOOLTIP",
+			"KEYWORD_RESILIENT"
 		]
 	},
 	{
@@ -744712,6 +744791,7 @@
 		"health": 3,
 		"text": "[x]<b>Mission:</b> Fill your warband\nto give your minions\n+{1}/+{2} permanently.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -744738,6 +744818,7 @@
 		"health": 6,
 		"text": "[x]<b>Mission:</b> Fill your warband\nto give your minions\n+{1}/+{2} permanently.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -745227,6 +745308,7 @@
 		"health": 7,
 		"text": "[x]<b>Mission:</b> End your turn with\nthis at {0} Attack or higher\nto increase your maximum\nGold by {1}.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -745256,6 +745338,7 @@
 		"health": 14,
 		"text": "[x]<b>Mission:</b> End your turn with\nthis at {0} Attack or higher\nto increase your maximum\nGold by {1}.",
 		"mechanics": [
+			"BACON_MISSION",
 			"TRIGGER_VISUAL"
 		],
 		"tags": {
@@ -746098,6 +746181,7 @@
 		"text": "<b>Magnetic</b>\n<b>Resilient</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136306,
@@ -746125,6 +746209,7 @@
 		"text": "<b>Magnetic</b>\n<b>Resilient</b>",
 		"mechanics": [
 			"BACON_TIMEWARPED",
+			"KEYWORD_RESILIENT",
 			"MODULAR"
 		],
 		"enchantmentDbfId": 136307,
@@ -747292,7 +747377,8 @@
 		"text": "<b>Resilient</b>\n<b>Activate ({0}):</b> Give another Demon +{1} Health and <b>Resilient</b>.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,
@@ -747325,7 +747411,8 @@
 		"text": "<b>Resilient</b>\n<b>Activate ({0}):</b> Give another Demon +{1} Health and <b>Resilient</b>.",
 		"mechanics": [
 			"BACON_TIMEWARPED",
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"KEYWORD_RESILIENT"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1,
