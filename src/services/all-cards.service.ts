@@ -1,7 +1,10 @@
 import { Sideboard } from '@firestone-hs/deckstrings';
 import { CardIds } from '../card-ids';
 import { ReferenceCard } from '../models/reference-cards/reference-card';
-import { RELATED_CARDS_DATA } from '../models/reference-cards/related-cards-data';
+import {
+	RELATED_CARDS_DATA,
+	SILVER_HAND_RECRUIT_HERO_POWER_RELATED_CARDS,
+} from '../models/reference-cards/related-cards-data';
 import { GameFormat, GameTag, hasMechanic } from '../public-api';
 import { CardsForDeckbuildingService } from './cards-for-deckbuilding.service';
 import { httpWithRetries } from './utils';
@@ -168,8 +171,12 @@ export class AllCardsService {
 			if (!dbfIds.length) {
 				continue;
 			}
-			const mergedDbfIds = [...new Set([...(card.relatedCardDbfIds ?? []), ...dbfIds])];
-			const updated: ReferenceCard = { ...card, relatedCardDbfIds: mergedDbfIds };
+			// Older card data can include every Recruit art variant for these hero powers.
+			const relatedCardDbfIds =
+				sourceCardId in SILVER_HAND_RECRUIT_HERO_POWER_RELATED_CARDS
+					? dbfIds
+					: [...(card.relatedCardDbfIds ?? []), ...dbfIds];
+			const updated: ReferenceCard = { ...card, relatedCardDbfIds: [...new Set(relatedCardDbfIds)] };
 			this.cache[sourceCardId] = updated;
 			this.cacheDbfId[card.dbfId] = updated;
 		}

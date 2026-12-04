@@ -5,15 +5,19 @@ import { AllCardsService, ReferenceCard } from '../src/public-api';
 
 const allCards = new AllCardsService();
 const cards: ReferenceCard[] = JSON.parse(readFileSync(join(__dirname, '../src/cards_short.json'), 'utf8'));
-allCards.initializeCardsDbFromCards(cards);
+const oldRecruitArtIds = cards.filter((card) => /^CS2_101t[2-8]?$/.test(card.id)).map((card) => card.dbfId);
+const cardsWithOldRecruitArt = cards.map((card) =>
+	card.id === 'HERO_04bp' ? { ...card, relatedCardDbfIds: oldRecruitArtIds } : card,
+);
+allCards.initializeCardsDbFromCards(cardsWithOldRecruitArt);
 
-const recruits = ['CS2_101t', 'CS2_101t2', 'CS2_101t3', 'CS2_101t4', 'CS2_101t5', 'CS2_101t7', 'CS2_101t8'];
+const recruit = ['CS2_101t'];
 const totems = ['AT_132_SHAMANa', 'AT_132_SHAMANc', 'AT_132_SHAMANd', 'CS2_050'];
 const cases: readonly [string, readonly string[]][] = [
-	['HERO_04bp', recruits],
-	['CS2_101_H2', recruits],
-	['HERO_04bp2', recruits],
-	['HERO_04cfhp2', recruits],
+	['HERO_04bp', recruit],
+	['CS2_101_H2', recruit],
+	['HERO_04bp2', recruit],
+	['HERO_04cfhp2', recruit],
 	['HERO_03bp', ['CS2_082']],
 	['CS2_083b_H1', ['CS2_082_H1']],
 	['HERO_03bihp', ['CS2_082']],
