@@ -12,4 +12,8 @@ export enum CustomTags {
 	TARGETS_CHARACTER,
 	/** Battlegrounds card whose text discards a card or reacts to cards being discarded. */
 	CARES_ABOUT_DISCARDS_THIS_GAME,
+	/** The card's own effect summons a minion. */
+	SUMMONS_MINIONS,
+	/** The card's own effect summons an Undead minion. */
+	SUMMONS_UNDEAD,
 }
