@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partite giocate",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1. Gioca 3 o più partite"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Partite giocate",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "Infliggi $q danni al tuo avversario.",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2. Uno o l'altro"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca $q servitori ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "Gioca 5 servitori"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partite vinte",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "Vinci una partita"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partite vinte",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "Infliggi $q danni al tuo avversario.",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "Vinci 3 partite e infliggi 10 danni"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Risse giocate",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. Missione della Rissa 2v2"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca una partita qualsiasi",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "Una missione base"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Infliggi danni agli eroi nemici: più danni, più ricompense",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "Una missione con eccesso"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca una partita qualsiasi",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "Gioca $q carte servitori",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "Una missione con statistiche multiple - TUTTE"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte servitori",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "Gioca $q carte Magie",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "Una missione con statistiche multiple - QUALSIASI"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Aggiungi $q carte alla tua mano non presenti nel tuo mazzo originale.\n<i>(Impero Nero +1, Rissa +1, Classificata +1)</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "Pesca $q carte.\n<i>(Impero Nero +1, Rissa +1, Classificata +1)</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "Assalta la concorrenza"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Riempi la tua mano $q volte nelle modalità tradizionali.\n<i>(Rissa +1, Classificata +1)</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "Ritrovati con 7 servitori in gioco $q volte nelle modalità tradizionali.\n<i>(Rissa +1, Classificata +1)</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "Carico, armato e incannato"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca una partita qualsiasi",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Infliggi $q danni al tuo avversario.",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte servitori",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "Gioca $q carte Magie",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consuma $q Mana per carte giocate nel turno in cui arrivano nella tua mano.\n<i>(Impero Nero +1, Rissa +1, Classificata +1)</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "È solo una questione d'affari"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Attacca l'eroe nemico $q volte nelle modalità tradizionali.\n<i>(Arma +1, Eroe +1, Classificata +1)</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "Un folle in una terra senza legge"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Distruggi $q servitori nelle modalità tradizionali.\n<i>(Impero Nero +1, Bestia +1, Classificata +1)</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "Occhio dello sciame"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Colleziona $q Carapaci dello Scarabeo.\n<i>(Probabilità di ottenerne da ogni partita in modalità Classificata e Rissa.)</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "Maschera del Senzavolto"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca $q carte nelle modalità tradizionali.\n<i>(Impero Nero +1, Luogo +1, Classificata +1)</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "Le porte di Ny'alotha"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Pesca o Rinvieni $q carte dell'Impero Nero.\n<i>(Classificata +1)</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "Certificato di corruzione"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consuma $q Mana.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "Santuario della Sacerdotessa Abissale"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Attacca $q volte nelle modalità tradizionali.\n<i>(Eroe +1, Classificata +1)</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "Gioca $q carte del Sacerdote nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "Un Behemoth in sacrificio"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Distruggi $q servitori nelle modalità tradizionali.\n<i>(Impero Nero +1, Elementale +1, Classificata +1)</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "L'elemento sorpresa"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Colleziona $q Fiale di Sangue del Dio Antico.\n<i>(Probabilità di ottenerne da ogni partita in modalità Classificata.)</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "L'antica moneta del sangue"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca $q Monete nelle modalità tradizionali.\n<i>(Classificata +1)</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "Un piccolo incentivo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evoca $q servitori con Elusività, Furtività o Provocazione nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "Nascondersi con nonchalance"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Rigenera $q Salute nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "Ottieni $q Armatura nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "Prelibatezze locali"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evoca o Distruggi $q servitori con Rantolo di Morte nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "Rito dei K'thir: Corruzione"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Danneggia le Guardie del Tempio di C'thun.\n<i>(Infliggi $q danni ai servitori in Classificata.)</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "Rito dei K'thir: Caos"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Vinci $q partite con 30 o più Salute nelle modalità tradizionali.\n<i>(Classificata +1)</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "Vinci entro il turno 8 nelle modalità tradizionali $q volte.\n<i>(Classificata +1)</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "Rito dei K'thir: Fine della speranza"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca carte che costano 7 $q volte nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "Evoca $q servitori con 7 Attacco o Salute nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "Rito dei K'thir: Profanazione"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Raggiungi il grado Argento 10 o superiore in Classificata.",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "Gioca $q partite nelle modalità tradizionali.\n<i>(Classificata +1, Vittorie +1)</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "Rito dei K'thir: Impressione finale"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Subisci $q danni con il tuo eroe nelle modalità tradizionali.\n<i>(Classificata +1, Tuo turno +1)</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "Rituale di purificazione"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Evoca oppure distruggi $q servitori con Rantolo di Morte dell'Impero Nero.\n<i>(Classificata +1)</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "Gioca $q Dei Antichi dell'Impero Nero in modalità Classificata.",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "Il Signore degli Abissi"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Colleziona $q Pergamene del Corruttore.\n<i>(Probabilità di ottenerne da ogni partita in modalità Classificata.)</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "I segreti di N'zoth"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rinvieni $q carte che costano 4 o più.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "L'Alto Shath'Yar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consuma $q Mana per carte che costano 4 o meno.\n<i>(Impero Nero +1, Luogo +1, Classificata +1)</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "Labirinto del santuario"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sconfiggi le Guardie del Tempio di pattuglia.\n<i>(Distruggi $q servitori nemici in Classificata.)</i>",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "Guardiani degli Dei"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evoca $q servitori tramite Rantoli di Morte nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "Prova della corruzione"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte Leggendarie nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "Gioca \"N'zoth, Fine del Sogno\" in Classificata.",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "La benedizione di N'zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Infliggi $q danni ai nemici con carte dell'Impero Nero.\n<i>(Classificata +1)</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "Gioca $q Dei Antichi dell'Impero Nero in modalità Classificata.",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "Di follia e caos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca $q Luoghi.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "Una scia di desolazione"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sconfiggi i soldati Aqir.\n<i>(Distruggi $q servitori nemici in Classificata.)</i>",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "Cosa farebbe C'thun?"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q partite nelle modalità tradizionali.\n<i>(Classificata +1, Vittorie +1)</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "Gioca $q turni nelle modalità tradizionali.\n<i>(Classificata +1)</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "Un occhio vigile"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consuma $q Mana per carte dell'Impero Nero.\n<i>(Classificata +1)</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "Santuario del caos eterno"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Infliggi 100 o più danni totali in una sola partita $q volte.\n<i>(Classificata +1)</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "Prova della follia"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte Leggendarie nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "Gioca \"C'thun, Occhio dell'Impero\" in Classificata.",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "La benedizione di C'thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte non presenti nel tuo mazzo originale.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "Gioca $q Dei Antichi dell'Impero Nero in modalità Classificata.",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "Il Sognatore Lucido"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lancia $q Magie dell'Impero Nero.\n<i>(Classificata +1, Ombra +1)</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "Piegare la realtà"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sogna le 4 visioni di Yogg-Saron.\n<i>(Gioca Yogg-Saron in Classificata per ottenere casualmente il credito.)</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "Visioni d'incubo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Congela o lancia Magie di Gelo $q volte nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "Gli amari abissi"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Termina $q dei tuoi turni con Salute pari o inferiore a 10 in partite in modalità Classificata.",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "Vinci $q partite con 15 o più Salute in modalità Classificata.",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "Prova della morte"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Subisci danni da Fatica $q volte.\n<i>(Classificata +1)</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "Subisci $q danni da Fatica in partite in modalità Classificata.",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "Sull'orlo del baratro"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte Leggendarie nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "Gioca \"Yogg-Saron la Mente\" in Classificata.",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "La benedizione di Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Tieni esattamente 7 carte nella tua mano $q volte nelle modalità tradizionali.\n<i>(Classificata +1)</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "Gioca $q Dei Antichi dell'Impero Nero in modalità Classificata.",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "Il Dio dalle Sette Teste"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gioca $q servitori con Grido di Battaglia o Luoghi nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "Il primo campo di battaglia"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Distruggi $q servitori nelle modalità tradizionali.\n<i>(Demonio di Sangue +2, Classificata +1)</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "Frenesia sanguinaria"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consuma 7 o più Mana in un turno $q volte.\n<i>(Classificata +1)</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "Prova dello scatenato"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Distruggi ciecamente tutto ciò che ti circonda.\n<i>(Distruggi o Scarta $q carte in Classificata.)</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "Rabbia infinita"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consuma $q Mana per i servitori.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "Offri l'Artiglio di Y'shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Infliggi $q danni ai nemici usando carte che hanno Furto Vitale o Veleno.\n<i>(Impero Nero +1, Arma +1, Classificata +1)</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "Pugnalare Zathrax alla schiena"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte Leggendarie nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Gioca \"Y'shaarj, Flagello dei Titani\" in Classificata.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "Ira scatenata"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partite giocate",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q carte Leggendarie nelle modalità tradizionali.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Gioca \"Y'shaarj, Flagello dei Titani\" in Classificata.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "Ira scatenata"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Infliggi $q danni all'eroe nemico in modalità Classificata.\n<i>(<b>Evento attivo:</b> \"La battaglia di Y'shaarj\" +4)</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "Intrusi"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Attacca con un'Arma $q volte in modalità Classificata.\n<i>(<b>Evento attivo:</b> \"La battaglia di Y'shaarj\" +4)</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "Infliggi $q danni ai nemici in modalità Classificata.\n<i>(<b>Evento attivo:</b> \"La battaglia di Y'shaarj\" +4, Arma +2)</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "Cala il martello!"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gioca $q partite in Rissa 2v2.\n<i>(Vittorie +1)</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "Gioca $q partite in Rissa.",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "Guardiani sul fianco"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lancia Fulmine in Barattolo $q volte.\n<i>(Probabilità che si verifichi nelle partite in modalità Classificata e Rissa 2v2.)</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "Una scintilla di potere"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Subisci $q danni dagli Dei Antichi, da Natura o dagli Elementali.\n<i>(Y'shaarj +3, Classificata +1, Rissa +1)</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "Assalto a sette teste"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Distruggi $q servitori nemici in modalità Classificata o Rissa.\n<i>(Probabilità di ottenere uccisioni aggiuntive in Rissa 2v2.)</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "Aqir royale"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ottieni, Sovraccarica o distruggi $q Cristalli di Mana dalle carte in modalità Classificata o Rissa 2v2.",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "Attacca con un'Arma e distruggi un Cristallo di Mana nello stesso turno $q volte.\n<i>(Classificata +1, Rissa +1)</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "Schianto di Krolmir"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evoca o Distruggi $q servitori in modalità Classificata o 2v2.\n<i>(Probabilità di ottenere +1 se attivato più volte in un turno.)</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "Vulnerabile"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>Cooperativa:</b> distruggi $q Dei Antichi dell'Impero Nero in modalità Classificata o 2v2.\n<i>(<b>Evento attivo:</b> \"La battaglia di Y'shaarj\" +4, Y'shaarj +2)</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "Sterminatore di Dei"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evoca e Distruggi lo stesso servitore in un turno.\n<i>(<b>Requisito:</b> servitore dell'Impero Nero, Classificata +1)</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "Questione di fiducia"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lancia $q Magie Sacre.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "Lancia Magie Sacre per respingere la corruzione"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lancia $q Magie d'Ombra.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "Lancia Magie d'Ombra per controllare la corruzione"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Colleziona $q Pergamene di Y'shaarj.\n<i>(Probabilità di ottenerne dalle partite in modalità Classificata.)</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "I segreti di Y'shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rinvieni una carta e giocala nello stesso turno $q volte in modalità Classificata.",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "Perso nella traduzione"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Permetti a N'zoth di corrompere la tua mente.\n<i>(Partita Classificata - Probabilità aumentate applicando gli insegnamenti di N'zoth.)</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "Attiva le abilità di \"N'zoth, Fine del Sogno\" $q volte.\n<i>(Classificata +1)</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "In comunione con N'zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Guarda attraverso l'occhio di C'Thun.\n<i>(Partita Classificata - Probabilità aumentate applicando gli insegnamenti di C'thun.)</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "Attiva le abilità di \"C'thun, Occhio dell'Impero\" $q volte.\n<i>(Classificata +1)</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "In comunione con C'thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Risvegliati in un sogno di Yogg-Saron.\n<i>(Partita Classificata - Probabilità aumentate applicando gli insegnamenti di Yogg-Saron.)</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "Attiva le abilità di \"Yogg-Saron la Mente\" $q volte.\n<i>(Classificata +1)</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "In comunione con Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Rinvieni $q carte dell'Impero Nero.\n<i>(Luogo +1, Classificata +1)</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "Gioca $q servitori con Innesta.\n<i>(Classificata +1)</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "Mappa mentale"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consuma $q Mana per carte Luogo.\n<i>(Impero Nero +1, Classificata +1)</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "Gli altari di Y'shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Infliggi danni letali esatti ai nemici $q volte.\n<i>(Solo modalità tradizionali, Classificata +1)</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "Distruzione dei cristalli"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Colleziona $q Pietre Incorrotte.\n<i>(Probabilità di ottenerne dalle partite in modalità Classificata.)</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "Il piano di Mimiron"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rinvieni $q carte Leggendarie in modalità Classificata.\n<i>(Y'shaarj +4, Impero Nero +1)</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "I resti di Y'shaarj"
+		}
+	],
 	"quests": [
 		{
 			"description": "Obiettivo della giornaliera 1.",

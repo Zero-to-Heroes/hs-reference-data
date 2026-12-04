@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "対戦回数",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1. 3回以上対戦する"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "対戦回数",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "相手に$qダメージを与える",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2. どちらか"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ミニオン$q体を使用する ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "ミニオン5体を使用する"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "勝利数",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "1回勝利する"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "勝利数",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "相手に$qダメージを与える",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "3回勝利し、10ダメージを与える"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "酒場の喧嘩の対戦回数",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. 2v2の酒場の喧嘩ミッション"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "いずれかのモードで対戦する",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "とある基本の任務"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "敵のヒーローにダメージを与える。ダメージに応じて報酬が増える",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "詰め込みすぎのミッション"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "いずれかのモードで対戦する",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "ミニオンカードを$q回使用する",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "攻撃力・体力増加ミッション - 全て"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ミニオンカードを$q回使用する",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "呪文カードを$q回使用する",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "攻撃力・体力増加ミッション - いずれか"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "対戦開始時に自分のデッキになかったカードを自分の手札に$q枚追加する。\n<i>（黒の帝国は+1、酒場の喧嘩は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "カードを$q枚引く。\n<i>（黒の帝国は+1、酒場の喧嘩は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "競走相手に襲いかかれ"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンで$q回手札を一杯にする。\n<i>（酒場の喧嘩は+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "王道ハースストーンで$q回、陣地にミニオン7体がいる状態にする。\n<i>（酒場の喧嘩は+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "武器、弾、予備の準備ヨシ"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "いずれかのモードで対戦する",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "相手に$qダメージを与える",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ミニオンカードを$q回使用する",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "呪文カードを$q回使用する",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "カードを得たターン中に、そのカードに$qマナを消費する。\n<i>（黒の帝国は+1、酒場の喧嘩は+1、ランク戦は+1としてカウント！）</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "とにかく儲かる商売"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンで敵のヒーローを$q回攻撃する。\n<i>（武器は+1、ヒーローは+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "無法の地の愚か者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンでミニオンを$q体破壊する。\n<i>（黒の帝国は+1、獣は+1、ランク戦は+1体としてカウント！）</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "群れの眼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「スカラベの甲殻」を$q枚集める。\n<i>（ランク戦と酒場の喧嘩の対戦で手に入る可能性あり）</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "無貌の仮面"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンでカードを$q枚使用する。\n<i>（黒の帝国は+1、場所は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "ナイアロサの門"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「黒の帝国」のカードを$q枚引くか発見する。\n<i>（ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "穢れ認定"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "マナを$q個消費する。\n<i>（黒の帝国は+1、ランク戦は+1個としてカウント！）</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "深淵の女司祭の祠"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンで$q回攻撃する。\n<i>（ヒーローは+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "王道ハースストーンでプリースト用カードを$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "巨獣の生贄"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンでミニオンを$q体破壊する。\n<i>（黒の帝国は+1、エレメンタルは+1、ランク戦は+1体としてカウント！）</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "エレメンタルの奇襲"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「旧神の血の小瓶」を$q個集める。\n<i>（ランク戦の対戦で手に入る可能性あり）</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "旧神の血銭"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンでコインを$q枚使用する。\n<i>（ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "袖の下"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンで躱し身、隠れ身、挑発ミニオンを$q体召喚する。\n<i>（黒の帝国は+1、ランク戦は+1体としてカウント！）</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "目立たず、騒がず、さりげなく"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンで体力を$q回復する。\n<i>（黒の帝国は+1、ランク戦は+1としてカウント！）</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "王道ハースストーンで装甲を$q獲得する。\n<i>（黒の帝国は+1、ランク戦は+1としてカウント！）</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "ご当地グルメ"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンで、断末魔ミニオン$q体を召喚するか破壊する。\n<i>（黒の帝国は+1、ランク戦は+1体としてカウント！）</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "クシアの儀式：穢れ"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "クトゥーンの寺院の番人にダメージを与える。\n<i>（ランク戦でミニオンに$qダメージを与える）</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "クシアの儀式：混沌"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンで体力30以上で$q勝する。\n<i>（ランク戦は+1勝としてカウント！）</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "王道ハースストーンで$q回、8ターン目までに勝利する。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "クシアの儀式：希望の終焉"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンでコスト7のカードを$q回使用する。\n<i>（黒の帝国は+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "王道ハースストーンで攻撃力または体力が7のミニオン$q体を召喚する。\n<i>（黒の帝国は+1、ランク戦は+1体としてカウント！）</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "クシアの儀式：冒涜"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ランク戦でシルバー10以上に到達する。",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "王道ハースストーンで$q回対戦する。\n<i>（ランク戦は+1、勝利すると+1回としてカウント！）</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "クシアの儀式：最後の見せ場"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンで、自分のヒーローで$qダメージを受ける。\n<i>（ランク戦は+1、自分のターンは+1ダメージとしてカウント！）</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "浄化の儀式"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "「黒の帝国」の断末魔ミニオン$q体を召喚するか破壊する。\n<i>（ランク戦は+1体としてカウント！）</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "ランク戦で「黒の帝国」の旧神を$q体使用する。",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "深きもの"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「頽廃者の巻物」を$q枚集める。\n<i>（ランク戦の対戦で手に入る可能性あり）</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "ン＝ゾスの秘密"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "コスト4以上のカードを$q枚発見する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "高位シャスヤール語"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "コスト4以下のカードに$qマナ消費する。\n<i>（黒の帝国は+1、場所は+1、ランク戦は+1マナとしてカウント！）</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "聖所の迷宮"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "パトロールしている寺院の番人を倒す。\n<i>（ランク戦で$q体の敵のミニオンを破壊する）</i>",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "古の守護者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンで、断末魔でミニオンを$q体召喚する。\n<i>（黒の帝国は+1、ランク戦は+1体としてカウント！）</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "穢れの試練"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンでレジェンドを$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "ランク戦で「夢の終焉ン＝ゾス」を使用する。",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "ン＝ゾスの祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "「黒の帝国」のカードで敵に$qダメージを与える。\n<i>（ランク戦は+1ダメージとしてカウント！）</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "ランク戦で「黒の帝国」の旧神を$q体使用する。",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "狂気と混沌"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "場所を$q回使用する。\n<i>（黒の帝国は+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "荒廃の爪痕"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "アキラの軍勢を倒す。\n<i>（ランク戦で$q体の敵のミニオンを破壊する）</i>",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "クトゥーンならばどうする？"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンで$q回対戦する。\n<i>（ランク戦は+1、勝利すると+1回としてカウント！）</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "王道ハースストーンで$qターンかける。\n<i>（ランク戦は+1ターンとしてカウント！）</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "監視の眼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「黒の帝国」のカードにマナを$q個消費する。\n<i>（ランク戦は+1個としてカウント！）</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "永劫の混沌の祠"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "1回の対戦で合計ダメージ100以上を与え、それを$q回達成する。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "狂気の試練"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンでレジェンドを$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "ランク戦で「帝国の目クトゥーン」を使用する。",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "クトゥーンの祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "対戦開始時に自分のデッキになかったカードを$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "ランク戦で「黒の帝国」の旧神を$q体使用する。",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "明晰夢を見るもの"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「黒の帝国」の呪文を合計$q回使う。\n<i>（ランク戦は+1、影は+1回としてカウント！）</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "歪められた現実"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ヨグ＝サロンの幻視を4個見る。\n<i>（ヨグ＝サロンでランク戦をプレイするとランダムにクレジットが与えられる）</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "悪夢の幻視"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンで$q回凍結するか凍気呪文を使用する。\n<i>（黒の帝国は+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "苦き深淵"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ランク戦で、自分のターン$q回を体力10以下で終了する。",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "ランク戦で体力が15以上の状態で$q回勝利する。",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "死の試練"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "疲労ダメージを$q回受ける。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "ランク戦で疲労ダメージを$q受ける。",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "瀬戸際"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンでレジェンドを$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "ランク戦で「黒幕ヨグ＝サロン」を使用する。",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "ヨグ＝サロンの祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンで$q回、自分の手札を7枚ぴったりにする。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "ランク戦で「黒の帝国」の旧神を$q体使用する。",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "七つ頭の神"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンで雄叫びミニオンか場所を$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "最初の戦場"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "王道ハースストーンでミニオンを$q体破壊する。\n<i>（「血の悪鬼」は+2、ランク戦は+1体としてカウント！）</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "血の悪鬼の狂乱"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "$q回、1ターンに7マナ以上消費する。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "放たれし者の試練"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "周囲のもの全てを見境なく破壊する。\n<i>（ランク戦でカード$q枚を破壊または破棄する）</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "果てなき激昂"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ミニオンにマナを$q個消費する。\n<i>（黒の帝国は+1、ランク戦は+1個としてカウント！）</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "ヤシャラージュの爪を捧げる"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "生命奪取または猛毒のカードで敵に$qダメージを与える。\n<i>（黒の帝国は+1、武器は+1、ランク戦は+1ダメージとしてカウント！）</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "ザスラックスを背後から刺す"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンでレジェンドを$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "ランク戦で「タイタン殺しヤシャラージュ」を使用する。",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "放たれし怒り"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "対戦回数",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "王道ハースストーンでレジェンドを$q枚使用する。\n<i>（黒の帝国は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "ランク戦で「タイタン殺しヤシャラージュ」を使用する。",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "放たれし怒り"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ランク戦で敵のヒーローに$qダメージを与える。\n<i>（<b>開催中イベント：</b>「ヤシャラージュの戦い」は+4ダメージとしてカウント！）</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "侵入者"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ランク戦で武器を使って$q回攻撃する。\n<i>（<b>開催中イベント：</b>「ヤシャラージュの戦い」は+4回としてカウント！）</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "ランク戦で敵に$qダメージを与える。\n<i>（<b>開催中イベント：</b>「ヤシャラージュの戦い」は+4、武器は+2ダメージとしてカウント！）</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "叩きつけろ！"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "2v2酒場の喧嘩を$q回プレイする。\n<i>（勝利すると+1回としてカウント！）</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "酒場の喧嘩の対戦で$q回勝利する。",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "監視者の仲間"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "瓶に雷を$q回封じ込める。\n<i>（ランク戦と2v2酒場の喧嘩の対戦で起きる可能性あり）</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "力の火花"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "旧神、自然、エレメンタルのいずれかで$qダメージを受ける。\n<i>（ヤシャラージュは+3、ランク戦は+1、酒場の喧嘩は+1ダメージとしてカウント！）</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "七つ頭の攻撃"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ランク戦または酒場の喧嘩で敵のミニオン$q体を破壊する。\n<i>（2v2酒場の喧嘩で追加キルクレジットを得る可能性あり）</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "アキア・ロワイヤル"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ランク戦または2v2酒場の喧嘩でマナクリスタルをカードから$q個獲得、オーバーロード、または破壊する。",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "$q回、武器カード1枚で攻撃し、同ターン中にマナクリスタル1個を破壊する。\n<i>（ランク戦は+1、酒場の喧嘩は+1回としてカウント！）</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "クロルミルの一撃"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ランク戦または2v2でミニオン$q体を召喚または破壊する。\n<i>（1ターンに複数回発動すると+1体としてカウントの可能性あり）</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "弱体化"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>協力：</b>ランク戦または2v2で、「黒の帝国」の旧神を$q柱破壊する。\n<i>（<b>開催中イベント：</b>「ヤシャラージュの戦い」は+4、ヤシャラージュは+2柱としてカウント！）</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "神殺し"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "1ターン中に同じミニオンを召喚し破壊する。\n<i>（<b>必要条件：</b>「黒の帝国のミニオン」、ランク戦は+1体としてカウント！）</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "信用の問題"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "神聖呪文を合計$q回使う。\n<i>（黒の帝国は+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "穢れを払うために神聖魔法を使用する"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "影呪文を合計$q回使う。\n<i>（黒の帝国は+1、ランク戦は+1回としてカウント！）</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "穢れを制するために影魔法を使用する"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「ヤシャラージュの巻物」を$q枚集める。\n<i>（ランク戦の対戦で手に入る可能性あり）</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "ヤシャラージュの秘密"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ランク戦で$q回、カードを1枚発見して同ターン中にそれを使用する。",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "言葉の壁"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ン＝ゾスに自分の心の腐敗を許す。\n<i>（ランク戦で対戦――ン＝ゾスの教えに倣うと可能性が高まる）</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "「夢の終焉ン＝ゾス」の能力を$q回発動する。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "読心：ン＝ゾス"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "クトゥーンの目を通して見る。\n<i>（ランク戦で対戦――クトゥーンの教えに倣うと可能性が高まる）</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "「帝国の目クトゥーン」の能力を$q回発動する。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "読心：クトゥーン"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "ヨグ＝サロンの夢の中で目覚める。\n<i>（ランク戦で対戦――ヨグ＝サロンの教えに倣うと可能性が高まる）</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "「黒幕ヨグ＝サロン」の能力を$q回発動する。\n<i>（ランク戦は+1回としてカウント！）</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "読心：ヨグ＝サロン"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "「黒の帝国」のカードを$q枚発見する。\n<i>（場所は+1、ランク戦は+1枚としてカウント！）</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "合成ミニオン$q体を使用する。\n<i>（ランク戦は+1体としてカウント！）</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "心の地図"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "場所カードにマナを$q個消費する。\n<i>（黒の帝国は+1、ランク戦は+1個としてカウント！）</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "ヤシャラージュの祭壇"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "$q回、体力がピッタリ0になるダメージを敵に与える。\n<i>（王道ハースストーンのみ。ランク戦は+1回としてカウント！）</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "水晶の破壊者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "「穢れなき石」を$q個集める。\n<i>（ランク戦の対戦で手に入る可能性あり）</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "ミミロンの計画"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "ランク戦でレジェンドカードを$q枚発見する。\n<i>（ヤシャラージュは+4、黒の帝国は+1枚としてカウント！）</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "ヤシャラージュの残骸"
+		}
+	],
 	"quests": [
 		{
 			"description": "デイリー1の目的。",

@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas jogadas",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1. Jogar 3 ou mais partidas"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Partidas jogadas",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "Causar $q de dano ao seu oponente",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2. Um ou outro"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar $q lacaios ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "Jogar 5 lacaios"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas vencidas",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "Vencer uma partida"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas vencidas",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "Causar $q de dano ao seu oponente",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "Vencer 3 partidas e causar 10 de dano"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas jogadas na Contenda de Taverna",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. Missão de Contenda de Taverna 2x2"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar qualquer partida",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "Uma Missão Básica"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Causar dano a heróis inimigos: mais dano, mais recompensas",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "Uma Missão Que Transborda"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar qualquer partida",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "Jogar $q cards de lacaio",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "Uma Missão de Múltiplos Atributos - TUDO"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q cards de lacaio",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "Jogar $q cards de feitiço",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "Uma Missão de Múltiplos Atributos - QUALQUER"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Adicionar à sua mão $q cards que não começaram no seu deck.\n<i>(Reinado dos Antigos +1, Contenda de Taverna +1, Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "Comprar $q cards.\n<i>(Reinado dos Antigos +1, Contenda de Taverna +1, Ranqueado +1)</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "Saquear a Concorrência"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ficar com a mão cheia $q vezes em modos tradicionais.\n<i>(Contenda de Taverna +1, Ranqueado +1)</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "Ter 7 lacaios em jogo $q vezes em modos tradicionais.\n<i>(Contenda de Taverna +1, Ranqueado +1)</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "Abastecido, Preparado e Armado"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar qualquer partida",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Causar $q de dano ao seu oponente",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q cards de lacaio",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "Jogar $q cards de feitiço",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gastar $q de Mana em cards no turno em que você os pegar.\n<i>(Reinado dos Antigos +1, Contenda de Taverna +1, Ranqueado +1)</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "São Só Negócios"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Atacar o herói inimigo $q vezes nos modos tradicionais.\n<i>(Arma +1, Herói +1, Ranqueado +1)</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "Tolice em terras sem lei"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruir $q lacaios em modos tradicionais.\n<i>(Reinado dos Antigos +1, Fera +1, Ranqueado +1)</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "Olho do enxame"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Coletar $q Cascas de Escaravelho.\n<i>(Chance de obter em partidas ranqueadas e de Contenda de Taverna.)</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "Máscara de sem-rosto"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar $q cards em modos tradicionais.\n<i>(Reinado dos Antigos +1, Lugar +1, Ranqueado +1)</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "Os portões de Ny'alotha"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Comprar ou Descobrir $q cards de Reinado dos Antigos.\n<i>(Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "Certificado de corrupção"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gastar $q de Mana.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "Santuário da Sacerdotisa Abissal"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Atacar $q vezes em modos tradicionais.\n<i>(Herói +1, Ranqueado +1)</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "Jogar $q cards de Sacerdote em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "Um sacrifício enorme"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruir $q lacaios em modos tradicionais.\n<i>(Reinado dos Antigos +1, Elemental +1, Ranqueado +1)</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "Elemental de surpresa"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Coletar $q Frascos de Sangue de Deus Antigo.\n<i>(Chance de obter em partidas ranqueadas.)</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "Moeda de sangue antigo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar $q Moedas em modos tradicionais.\n<i>(Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "Um pequeno incentivo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evocar $q lacaios com Elusivo, Furtividade ou Provocar em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "Esconder-se com naturalidade"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Restaurar $q de Vida em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "Receber $q de Armadura em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "Iguaria local"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evocar ou Destruir $q lacaios com Último Suspiro em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "Rito K'thir: Corrupção"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Causar dano aos Guardas do Templo de C'Thun.\n<i>(Causar $q de dano a lacaios no Ranqueado.)</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "Rito K'thir: Caos"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Vencer $q partidas com 30 ou mais de Vida em modos tradicionais.\n<i>(Ranqueado +1)</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "Vencer até o turno 8 em modos tradicionais $q vezes.\n<i>(Ranqueado +1)</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "Rito K'thir: Fim da esperança"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar cards de Custo 7 $q vezes em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "Evocar $q lacaios com 7 de Ataque ou de Vida em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "Rito K'thir: Profanação"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Alcançar Prata 10 ou superior no Ranqueado.",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "Jogar $q partidas em modos tradicionais.\n<i>(Ranqueado +1, Vitórias +1)</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "Rito K'thir: Última impressão"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Receber $q de dano com o seu herói em modos tradicionais.\n<i>(Ranqueado +1, Seu turno +1)</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "Ritual de purificação"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Evocar ou destruir $q lacaios com Último Suspiro de Reinado dos Antigos.\n<i>Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "Jogar $q Deuses Antigos de Reinado dos Antigos no Ranqueado.",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "O Profundo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Coletar $q Pergaminhos de Corruptor.\n<i>(Chance de obter em partidas ranqueadas.)</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "Os segredos de N'Zoth"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Descobrir $q cards que custam 4 ou mais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "Alto Shath'Yar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gastar $q de Mana em cards que custam 4 ou menos.\n<i>(Reinado dos Antigos +1, Lugar +1, Ranqueado +1)</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "Labirinto do Santuário"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Derrotar os Guardas do Templo em patrulha.\n<i>(Destruir $q lacaios inimigos no Ranqueado.)</i>",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "Guardiões de outrora"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evocar $q lacaios por meio de Últimos Suspiros em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "Prova da corrupção"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q Lendários em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "Jogar \"N'Zoth, O Fim do Sonho\" no Ranqueado.",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "A bênção de N'Zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Causar $q de dano a inimigos com cards de Reinado dos Antigos.\n<i>(Ranqueado +1)</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "Jogar $q Deuses Antigos de Reinado dos Antigos no Ranqueado.",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "Loucura e caos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar $q lugares.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "Rastro de desolação"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Derrotar as forças aqir.\n<i>(Destruir $q lacaios inimigos no Ranqueado.)</i>",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "O que C'Thun faria?"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q partidas em modos tradicionais.\n<i>(Ranqueado +1, Vitórias +1)</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "Jogar $q turnos em modos tradicionais.\n<i>(Ranqueado +1)</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "Um olho observador"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gastar $q de Mana em cards de Reinado dos Antigos.\n<i>(Ranqueado +1)</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "Santuário do caos eterno"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Causar 100+ de dano numa partida $q vezes.\n<i>(Ranqueado +1)</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "Prova da loucura"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q Lendários em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "Jogar \"C'Thun, Olho do Império\" no Ranqueado.",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "A bênção de C'Thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q cards que não começaram no seu deck.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "Jogar $q Deuses Antigos de Reinado dos Antigos no Ranqueado.",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "O sonhador lúcido"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lançar $q feitiços de Reinado dos Antigos.\n<i>(Ranqueado +1, Sombra +1)</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "Distorção da realidade"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sonhar as 4 visões de Yogg-Saron.\n<i>(Jogar no Ranqueado para Yogg-Saron conceder crédito aleatoriamente.)</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "Visão de pesadelos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Congelar ou lançar feitiços de Gelo $q vezes em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "As profundezas implacáveis"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Terminar $q dos seus turnos com 10 ou menos de Vida em partidas ranqueadas.",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "Vencer $q partidas ranqueadas com 15 ou mais de Vida.",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "Prova da morte"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Receber dano de Fadiga $q vezes.\n<i>(Ranqueado +1)</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "Receber $q de dano de Fadiga em partidas ranqueadas.",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "Por um fio"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q Lendários em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "Jogar \"Yogg-Saron Maquinador\" no Ranqueado.",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "A bênção de Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ter exatamente 7 cards na sua mão $q vezes em partidas em modos tradicionais.\n<i>(Ranqueado +1)</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "Jogar $q Deuses Antigos de Reinado dos Antigos no Ranqueado.",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "Deus de sete cabeças"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Jogar $q lacaios com Grito de Guerra ou Lugares em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "O primeiro campo de batalha"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruir $q lacaios em modos tradicionais.\n<i>(Demossangue +2, Ranqueado +1)</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "Frenesi de demossangue"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gastar 7+ de Mana num só turno $q vezes.\n<i>(Ranqueado +1)</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "Prova da libertação"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruir cegamente tudo ao seu redor.\n<i>(Destruir ou descartar $q cards no Ranqueado.)</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "Raiva infinda"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gastar $q de Mana em lacaios.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "Oferecer a Garra de Y'Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Causar $q de dano a inimigos usando cards com Roubar Vida ou Venenoso.\n<i>(Reinado dos Antigos +1, Arma +1, Ranqueado +1)</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "Apunhalar Zathrax pelas costas"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q Lendários em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Jogar \"Y'Shaarj, Ruína dos Titãs\" no Ranqueado.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "Ira incontida"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas jogadas",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar $q Lendários em modos tradicionais.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Jogar \"Y'Shaarj, Ruína dos Titãs\" no Ranqueado.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "Ira incontida"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Causar $q de dano ao herói inimigo no Ranqueado.\n<i>(<b>Evento ativo:</b> \"A Batalha de Y'Shaarj\" +4)</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "Intrusos"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Atacar com uma arma $q vezes no Ranqueado.\n<i>(<b>Evento ativo:</b> \"A Batalha de Y'Shaarj\" +4)</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "Causar $q de dano a inimigos no Ranqueado.\n<i>(<b>Evento ativo:</b> \"A Batalha de Y'Shaarj\" +4, Arma +2)</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "Sinta o peso do martelo!"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Jogar Contenda de Taverna 2x2 $q vezes.\n<i>(Vitórias +1)</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "Vencer $q partidas de Contenda de Taverna.",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "Vigias nos flancos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Pegar um raio na garrafa $q vezes.\n<i>(Chance de ocorrer em partidas do Ranqueado e de Contenda de Taverna 2x2.)</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "Uma centelha de poder"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Receber $q de dano de Deuses Antigos, feitiços de Natureza ou Elementais.\n<i>(Y'Shaarj +3, Ranqueado +1, Contenda de Taverna +1)</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "Golpe de sete cabeças"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruir $q lacaios inimigos no Ranqueado ou Contenda de Taverna.\n<i>(Chance de obter crédito de abate extra na Contenda de Taverna 2x2.)</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "Aqir se faz, aqir se paga"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ganhar, sobrecarregar ou destruir $q Cristais de Mana com cards no Ranqueado ou Contenda de Taverna 2x2.",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "Atacar com uma arma e destruir um Cristal de Mana no mesmo turno $q vezes.\n<i>(Ranqueado +1, Contenda de Taverna +1)</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "Krolmir esmaga"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evocar ou destruir $q lacaios no Ranqueado ou 2x2.\n<i>(Chance de +1 ao ativar várias vezes num só turno.)</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "Vulnerável"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>Cooperativa:</b> Destruir $q Deuses Antigos de Reinado dos Antigos no Ranqueado ou 2x2.\n<i>(<b>Evento ativo:</b> \"A Batalha de Y'Shaarj\" +4, Y'Shaarj +2)</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "Mata-deuses"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Evocar e destruir o mesmo lacaio num só turno.\n<i>(<b>Requisito:</b> lacaio de Reinado dos Antigos, Ranqueado +1)</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "Uma questão de confiança"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lançar $q feitiços Sagrados.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "Use Sagrado para repelir a Corrupção"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lançar $q feitiços de Sombra.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "Use Sombra para controlar a Corrupção"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Coletar $q Pergaminhos de Y'Shaarj.\n<i>(Chance de obter em partidas ranqueadas.)</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "Os Segredos de Y'Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Descobrir e jogar um card no mesmo turno $q vezes no Ranqueado.",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "Perdido na tradução"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Permitir que N'Zoth corrompa sua mente.\n<i>(Jogar no Ranqueado - Aumenta a chance ao aplicar os ensinamentos de N'Zoth.)</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "Ativar as habilidades de \"N'Zoth, O Fim do Sonho\" $q vezes.\n<i>(Ranqueado +1)</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "Comunhão: N'Zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ver através do Olho de C'Thun.\n<i>(Jogar no Ranqueado - Aumenta a chance ao aplicar os ensinamentos de C'Thun.)</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "Ativar as habilidades de \"C'Thun, Olho do Império\" $q vezes.\n<i>(Ranqueado +1)</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "Comunhão: C'Thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Acordar dentro do sonho de Yogg-Saron.\n<i>(Jogar no Ranqueado - Aumenta a chance ao aplicar os ensinamentos de Yogg-Saron.)</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "Ativar as habilidades de \"Yogg-Saron Maquinador\" $q vezes.\n<i>(Ranqueado +1)</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "Comunhão: Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Descobrir $q cards de Reinado dos Antigos.\n<i>(Lugar +1, Ranqueado +1)</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "Jogar $q lacaios com Montar.\n<i>(Ranqueado +1)</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "Mapa mental"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gastar $q de Mana em cards de Lugares.\n<i>(Reinado dos Antigos +1, Ranqueado +1)</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "Altares de Y'Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Causar dano letal exato a inimigos $q vezes.\n<i>(Apenas em modos tradicionais, Ranqueado +1)</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "Destruindo cristais"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Coletar $q Pedras Não Corrompidas.\n<i>(Chance de obter em partidas ranqueadas.)</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "O plano de Mimiron"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Descobrir $q cards Lendários no Ranqueado.\n<i>(Y'Shaarj +4, Reinado dos Antigos +1)</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "Os restos de Y'Shaarj"
+		}
+	],
 	"quests": [
 		{
 			"description": "Objetivo de Diária 1.",

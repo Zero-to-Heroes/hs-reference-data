@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spiele gespielt",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1. Absolviert 3 oder mehr Spiele"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spiele gespielt",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "Fügt Eurem Gegner $q_Schaden zu",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2. Entweder oder"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt $q_Diener aus ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "Spielt 5 Diener aus"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spiele gewonnen",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "Gewinnt ein Spiel"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spiele gewonnen",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "Fügt Eurem Gegner $q_Schaden zu",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "Gewinnt 3 Spiele und verursacht 10 Schaden"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Kartenchaosspiele gespielt",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. 2v2 Kartenchaos-Mission"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt ein beliebiges Spiel",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "Eine grundlegende Mission"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Fügt feindlichen Helden Schaden zu: Mehr Schaden heißt mehr Belohnungen",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "Eine Mission mit Überfluss"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt ein beliebiges Spiel",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "Spielt $q_Dienerkarten aus",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "Eine Mission mit mehreren Werten – ALLE"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt $q_Dienerkarten aus",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "Spielt $q_Zauberkarten aus",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "Eine Mission mit mehreren Werten – BELIEBIG"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Fügt Eurer Hand $q_Karten hinzu, die zu Spielbeginn nicht in Eurem Deck waren.\n<i>(das Schwarze Imperium_+1, Kartenchaos_+1, gewerteter Modus_+1)</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "Zieht $q_Karten.\n<i>(das Schwarze Imperium_+1, Kartenchaos_+1, gewerteter Modus_+1)</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "Plündert die Konkurrenz"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Besitzt in traditionellen Modi $q-mal eine volle Hand.\n<i>(Kartenchaos_+1, gewerteter Modus_+1)</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "Habt in traditionellen Modi $q-mal 7 Diener auf dem Schlachtfeld.\n<i>(Kartenchaos_+1, gewerteter Modus_+1)</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "Geladen, gesichert und angelegt"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt ein beliebiges Spiel",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Fügt Eurem Gegner $q_Schaden zu",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt $q_Dienerkarten aus",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "Spielt $q_Zauberkarten aus",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gebt $q_Mana im selben Zug für Karten aus, in dem Ihr sie erhaltet.\n<i>(das Schwarze Imperium_+1, Kartenchaos_+1, gewerteter Modus_+1)</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "Es geht nur ums gute Geschäft"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Greift den feindlichen Helden in traditionellen Modi $q-mal an.\n<i>(Waffe_+1, Held_+1, gewerteter Modus_+1)</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "Ein Narr aus gesetzlosen Landen"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Vernichtet in traditionellen Modi $q_Diener.\n<i>(das Schwarze Imperium_+1, Wildtier_+1, gewerteter Modus_+1)</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "Auge des Schwarms"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sammelt $q_Skarabäenpanzer.\n<i>(Chance darauf mit jedem Spiel im gewerteten Modus und Kartenchaos.)</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "Maske des Gesichtlosen"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_Karten aus.\n<i>(das Schwarze Imperium_+1, Schauplatz +1, gewerteter Modus_+1)</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "Die Tore von Ny’alotha"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zieht oder entdeckt $q_Karten des Schwarzen Imperiums.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "Vollkommen verderbt"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Verbraucht $q_Mana.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "Schrein der abyssischen Priesterin"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Greift in traditionellen Modi $q-mal an.\n<i>(Held_+1, gewerteter Modus_+1)</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "Spielt in traditionellen Modi $q_Priesterkarten aus.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "Ein monströses Opfer"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Vernichtet in traditionellen Modi $q_Diener.\n<i>(Schwarzes Imperium_+1, Elementare_+1, gewerteter Modus_+1)</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "Der Überraschungselementar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sammelt $q_Phiolen Blut der Alten Götter.\n<i>(Chance darauf mit jedem Spiel im gewerteten Modus.)</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "Altes Blutgeld"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_Münzen aus.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "Ein kleiner Anreiz"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Ruft in traditionellen Modi $q_flüchtige, verstohlene oder Spott-Diener herbei.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "Bleibt bedeckt"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Stellt in traditionellen Modi $q_Leben wieder her.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "Erhaltet in traditionellen Modi $q_Rüstung.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "Lokale Delikatesse"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Beschwört oder vernichtet in traditionellen Modi $q_Diener mit Todesröcheln.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "Ritual der K’thir: Verderbnis"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Fügt den Tempelwachen von C’Thun Schaden zu.\n<i>(Fügt Dienern im gewerteten Modus $q_Schaden zu.)</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "Ritual der K’thir: Chaos"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gewinnt in traditionellen Modi $q_Spiele mit 30 oder mehr Leben.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "Gewinnt in traditionellen Modi $q-mal bis zum 8. Zug\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "Ritual der K’thir: Hoffnungsende"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q-mal Karten aus, die 7 kosten.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "Ruft in traditionellen Modi $q_Diener mit 7_Angriff oder Leben herbei.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "Ritual der K’thir: Entweihen"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Erreicht im gewerteten Modus den Rang Silber 10 oder höher.",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "Absolviert $q_Spiele in traditionellen Modi.\n<i>(Gewertet_+1, Siege_+1)</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "Ritual der K’thir: Finaler Eindruck"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Erleidet mit Eurem Helden in traditionellen Modi $q_Schaden.\n<i>(gewerteter Modus_+1, Euer Zug_+1)</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "Reinigungsritual"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ruft $q_Diener mit Todesröcheln des Schwarzen Imperiums herbei oder vernichtet sie.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "Spielt im gewerteten Modus $q_Alte Götter des Schwarzen Imperiums aus.",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "Der Tiefenherr"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sammelt $q_Verderberschriftrollen.\n<i>(Chance darauf mit jedem Spiel im gewerteten Modus.)</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "N’Zoths Geheimnisse"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Entdeckt $q_Karten, die 4 oder mehr kosten.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "Hoch-Shath’Yar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Verbraucht $q_Mana für Karten, die 4 oder weniger kosten.\n<i>(das Schwarze Imperium_+1, Schauplatz +1, gewerteter Modus_+1)</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "Labyrinth des Sanktums"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Besiegt die patrouillierenden Tempelwachen.\n<i>(Vernichtet im gewerteten Modus $q_feindliche Diener.)</i>",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "Alte Wächter"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Ruft in traditionellen Modi $q_Diener durch Todesröcheln herbei.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "Prüfung der Verderbnis"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_legendäre Karten.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_ +1)</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "Spielt „N’Zoth, Ende des Traums“ im gewerteten Modus aus.",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "Der Segen von N’Zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Fügt Gegnern $q_Schaden mit Karten des Schwarzen Imperiums zu.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "Spielt im gewerteten Modus $q_Alte Götter des Schwarzen Imperiums aus.",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "Von Wahnsinn und Chaos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt $q_Schauplätze aus.\n<i>(das Schwarze Imperium +1, Gewertet +1)</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "Schneise der Verwüstung"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Besiegt die Streitkräfte der Aqir.\n<i>(Vernichtet im gewerteten Modus $q_feindliche Diener.)</i>",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "Was würde C’Thun tun?"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Absolviert $q_Spiele in traditionellen Modi.\n<i>(Gewertet_+1, Siege_+1)</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "Spielt in traditionellen Modi $q_Züge.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "Ein wachsames Auge"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Verbraucht $q_Mana für Karten des Schwarzen Imperiums.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "Schrein des ewigen Chaos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Verursacht in einem Spiel $q-mal 100_Schaden oder mehr.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "Prüfung des Wahnsinns"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_legendäre Karten.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_ +1)</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "Spielt „C’Thun, Auge des Imperiums“ im gewerteten Modus aus.",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "Der Segen von C’Thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt $q_Karten, die zu Spielbeginn nicht in Eurem Deck waren.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "Spielt im gewerteten Modus $q_Alte Götter des Schwarzen Imperiums aus.",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "Der Klarträumer"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wirkt $q_Zauber des Schwarzen Imperiums.\n<i>(gewerteter Modus_+1, Schatten_+1)</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "Wirklichkeitsbruch"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Träumt die 4_Visionen von Yogg-Saron.\n<i>(Spielt im gewerteten Modus, um zufällig Credit von Yogg-Saron zu erhalten.)</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "Alptraumhafte Visionen"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Friert in traditionellen Modi $q-mal ein oder wirkt Frostzauber.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "Die bitteren Tiefen"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Beendet $q Eurer Züge im gewerteten Modus mit maximal 10 Leben.",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "Gewinnt im gewerteten Modus $q_Spiele mit 15 oder mehr Leben.",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "Prüfung des Todes"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Erleidet $q-mal Erschöpfungsschaden.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "Erleidet $q_Erschöpfungsschaden in Spielen im gewerteten Modus.",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "Am Rande des Todes"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_legendäre Karten.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_ +1)</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "Spielt „Strippenzieher Yogg-Saron“ im gewerteten Modus aus.",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "Der Segen von Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Habt in traditionellen Modi $q-mal genau 7 Karten auf Eurer Hand.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "Spielt im gewerteten Modus $q_Alte Götter des Schwarzen Imperiums aus.",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "Der Gott mit den sieben Köpfen"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_Diener mit Kampfschrei oder Schauplätze aus.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_ +1)</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "Das erste Schlachtfeld"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Vernichtet in traditionellen Modi $q_Diener.\n<i>(Blutunhold_+2, gewerteter Modus_+1)</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "Rasende Blutunholde"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Verbraucht in einem Zug $q-mal 7_Mana oder mehr.\n<i>(gewerteter Modus_+1)</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "Prüfung des Unbändigen"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zerstört blindlings alles um Euch herum.\n<i>(Vernichtet im gewerteten Modus $q_Karten oder werft sie ab.)</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "Endlose Wut"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Verbraucht $q_Mana für Diener.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_+1)</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "Bietet die Klaue von Y’Shaarj dar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Fügt Gegnern mit Karten, die Lebensentzug oder Giftig besitzen, $q_Schaden zu.\n<i>(das Schwarze Imperium_+1, Waffe_+1, gewerteter Modus_+1)</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "Stecht Zathrax in den Rücken"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_legendäre Karten.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_ +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Spielt „Y’Shaarj, Titanenfluch“ im gewerteten Modus aus.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "Unbändiger Zorn"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Spiele gespielt",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt in traditionellen Modi $q_legendäre Karten.\n<i>(das Schwarze Imperium_+1, gewerteter Modus_ +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Spielt „Y’Shaarj, Titanenfluch“ im gewerteten Modus aus.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "Unbändiger Zorn"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Fügt dem feindlichen Helden im gewerteten Modus $q_Schaden zu.\n<i>(<b>Aktives Ereignis:</b> \"Y’Shaarjs Kampf\" +4)</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "Eindringlinge"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Greift im gewerteten Modus $q-mal mit einer Waffe an.\n<i>(<b>Aktives Ereignis:</b> \"Y’Shaarjs Kampf\" +4)</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "Fügt dem Gegnern im gewerteten Modus $q_Schaden zu.\n<i>(<b>Aktives Ereignis:</b> \"Y’Shaarjs Kampf\" +4, Waffe +2)</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "Übergabe des Hammers"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spielt $q-mal 2v2 Kartenchaos.\n<i>(Siege +1)</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "Gewinnt $q_Kartenchaos-Partien.",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "Beobachterflanke"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Fängt $q-mal Blitze in einer Flasche.\n<i>(Chance, im gewerteten Modus und in 2x2 Kartenchaos-Partien ausgelöst zu werden.)</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "Ein Funke der Macht"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Erleidet $q_Schaden von Alten Göttern, Elementaren oder Naturzaubern.\n<i>(Y’Shaarj +3, Gewertet +1, Kartenchaos +1)</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "7-köpfiger Stoß"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Vernichtet $q_feindliche Diener im gewerteten Modus oder Kartenchaos.\n<i>(Chance, im 2v2 Kartenchaos extra Kill Credit zu erhalten.)</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "Aqir Royale"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Erhaltet, überladet oder vernichtet $q_Manakristalle aus Karten im gewerteten Modus oder 2v2 Kartenchaos.",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "Greift im selben Zug $q-mal mit einer Waffe an und zerstört einen Manakristall.\n<i>(Gewertet+1, Kartenchaos +1)</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "Krolmir-Schmettern"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Ruft $q_Diener im gewerteten Modus oder 2v2 herbei oder vernichtet sie.\n<i>(Chance auf +1, wenn mehrmals in einem Zug ausgelöst.)</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "Verwundbar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>Co-Op:</b> Vernichtet $q_Alte Götter des Schwarzen Imperiums im gewerteten Modus oder 2v2.\n<i>(<b>Aktives Ereignis:</b> \"Y’Shaarjs Kampf\" +4, Y’Shaarj +2)</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "Gottschlächter"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Ruft und vernichtet denselben Diener in einem Zug.\n<i>(<b>Anforderung:</b> Diener des Schwarzen Imperiums, Gewertet +1)</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "Ein Frage des Vertrauens"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wirkt $q_Heiligzauber.\n<i>(Schwarzes Imperium +1, Gewertet +1)</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "Wirkt 'Heilig', um die Verderbnis zu vertreiben"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wirkt $q_Schattenzauber.\n<i>(Schwarzes Imperium +1, Gewertet +1)</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "Wirkt 'Schatten', um die Verderbnis zu kontrollieren"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sammelt $q_Schriftrollen von Y’Shaarj.\n<i>(Chance darauf mit jedem Spiel im gewerteten Modus.)</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "Die Geheimnisse von Y’Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Entdeckt $q-mal eine Karte und spielt sie im selben Zug im gewerteten Modus.",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "Verloren in der Übersetzung"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Erlaubt N’Zoth, Euren Geist zu verderben.\n<i>(Spielt im gewerteten Modus - Chance erhöht, wenn die Lehren von N’Zoth angewendet werden.)</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "Aktiviert $q-mal Fähigkeiten von \"N’Zoth, Ende des Traums\".\n<i>(Gewertet +1)</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "Zwiesprache halten: N’Zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Seht durch das Auge von C’Thun.\n<i>(Spielt im gewerteten Modus - Chance erhöht, wenn die Lehren von C’Thun angewendet werden.)</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "Aktiviert $q-mal Fähigkeiten von \"C’Thun, Auge des Imperiums\".\n<i>(Gewertet +1)</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "Zwiesprache halten: C’Thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Wacht in Yogg-Sarons Traum auf.\n<i>(Spielt im gewerteten Modus - Chance erhöht, wenn die Lehren von C’Thun angewendet werden.)</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "Aktiviert $q-mal Fähigkeiten von \"Strippenzieher Yogg-Saron\".\n<i>(Gewertet +1)</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "Zwiesprache halten: Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Entdeckt $q_Karten des Schwarzen Imperiums.\n<i>(Ort +1, Gewertet +1)</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "Stellt $q_Diener zusammen.\n<i>(Gewertet +1)</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "Gedächtniskarte"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gebt $q_Mana für Schauplatzkarten aus.\n<i>(Schwarzes Imperium +1, Gewertet +1)</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "Altäre von Y’Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Fügt Gegnern $q-mal exakt tödlichen Schaden zu.\n<i>(Nur in traditionellen Modi, Gewertet +1)</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "Kristallzerstörer"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sammelt $q_unverderbte Steine.\n<i>(Chance darauf mit jedem Spiel im gewerteten Modus.)</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "Mimirons Plan"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Entdeckt $q_legendäre Karten im gewerteten Modus.\n<i>(Y’Shaarj +4, Schwarzes Imperium +1)</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "Die Überreste von Y’Shaarj"
+		}
+	],
 	"quests": [
 		{
 			"description": "Ziel für tägliche Quest 1.",

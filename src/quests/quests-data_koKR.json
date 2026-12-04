@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "플레이한 게임",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1. 게임 3회 이상 완료"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "플레이한 게임",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "상대편에게 피해 $q 주기",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2. 둘 중 하나"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "하수인 $q장 내기 ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "하수인 5장 내기"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "이긴 횟수",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "1승 달성"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "이긴 횟수",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "상대편에게 피해 $q 주기",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "3승 달성 및 피해 10 주기"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "플레이한 선술집 난투 게임",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. 2v2 선술집 난투 임무"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "아무 게임이나 플레이하기",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "기본 임무"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "적 영웅에게 피해 주기: 피해를 많이 줄수록 커지는 보상",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "초과 채우기 관련 임무"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "아무 게임이나 플레이하기",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "하수인 카드 $q장 내기",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "다중 능력치 임무 - 전부"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "하수인 카드 $q장 내기",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "주문 카드 $q장 내기",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "다중 능력치 임무 - 아무거나"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "게임이 시작됐을 때 내 덱에 없던 카드 $q장을 내 손으로 가져오기\n<i>(검은 제국 +1, 선술집 난투 +1, 등급전 +1)</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "카드 $q장 뽑기\n<i>(검은 제국 +1, 선술집 난투 +1, 등급전 +1)</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "경쟁자 습격"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 손 $q번 가득 채우기\n<i>(선술집 난투 +1, 등급전 +1)</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "기본 모드에서 전장에 하수인 7마리 보유 $q회\n<i>(선술집 난투 +1, 등급전 +1)</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "완전 무장 완료"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "아무 게임이나 플레이하기",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "상대편에게 피해 $q 주기",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "하수인 카드 $q장 내기",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "주문 카드 $q장 내기",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "카드를 얻는 턴에 카드에 마나 $q개 사용\n<i>(검은 제국 +1, 선술집 난투 +1, 등급전 +1)</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "사업은 사업이지"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 적 영웅 $q회 공격하기\n<i>(무기 +1, 영웅 +1, 등급전 +1)</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "무법천지의 바보"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 하수인 $q마리 처치\n<i>(검은 제국 +1, 야수 +1, 등급전 +1)</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "무리의 눈"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "딱정벌레의 껍질 $q개 획득\n<i>(등급전 및 선술집 난투 게임에서 일정 확률로 획득)</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "얼굴 없는 자의 가면"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 카드 $q장 내기\n<i>(검은 제국 +1, 장소 +1, 등급전 +1)</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "나이알로사의 문"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "검은 제국 카드 $q장 뽑거나 발견\n<i>(등급전 +1)</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "인증 받은 타락"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "마나 $q개 사용\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "심연 여사제의 제단"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 $q회 공격하기\n<i>(영웅 +1, 등급전 +1)</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "기본 모드에서 사제 카드 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "거수 제물"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 하수인 $q마리 처치\n<i>(검은 제국 +1, 정령 +1, 등급전 +1)</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "뜻밖의 정령 출현"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "고대 신의 피 약병 $q개 획득\n<i>(등급전 게임에서 일정 확률로 획득)</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "고대의 피는 돈이다"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 동전 $q개 내기\n<i>(등급전 +1)</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "약간의 동기 부여"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 모면 또는 은신 또는 도발 하수인 $q마리 소환\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "등하불명"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 생명력 $q 회복\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "기본 모드에서 방어도 $q 획득\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "현지 별미"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 죽음의 메아리 하수인 $q마리 소환 또는 파괴\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "크시르의 의식: 타락"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "크툰 사원 경비병에게 피해 주기\n<i>(등급전에서 하수인에게 피해 $q 주기)</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "크시르의 의식: 혼돈"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 생명력이 30 이상인 상태로 $q승 달성\n<i>(등급전 +1)</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "기본 모드에서 8턴 이내에 승리 $q회\n<i>(등급전 +1)</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "크시르의 의식: 희망의 끝"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 비용이 7인 카드 $q회 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "기본 모드에서 공격력 또는 생명력이 7인 하수인 $q마리 소환\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "크시르의 의식: 모독"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "정규 등급전에서 실버 10등급 이상 달성",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "기본 모드에서 게임 $q회 완료\n<i>(등급전 +1, 승리 시 +1)</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "크시르의 의식: 마지막 인상"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 영웅 피해 $q 받기\n<i>(등급전 +1, 내 턴 +1)</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "정화 의식"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "검은 제국 죽음의 메아리 하수인 $q마리 소환 또는 파괴\n<i>(등급전 +1)</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "등급전에서 검은 제국 고대 신 $q장 내기",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "심연의 존재"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "타락자 두루마리 $q개 획득\n<i>(등급전 게임에서 일정 확률로 획득)</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "느조스의 비밀"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "비용이 4 이상인 카드 $q장 발견\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "고등 샤스야르"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "비용이 4 이하인 카드에 마나 $q개 사용\n<i>(검은 제국 +1, 장소 +1, 등급전 +1)</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "성소의 미궁"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "순찰하는 사원 경비병 처치\n<i>(등급전에서 적 하수인 $q장 파괴)</i>",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "고대의 수호자들"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 죽음의 메아리로 하수인 $q마리 소환\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "타락의 시험"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 전설 카드 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "등급전에서 \"꿈의 끝, 느조스\" 내기",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "느조스의 축복"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "검은 제국 카드로 적에게 피해 $q 주기\n<i>(등급전 +1)</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "등급전에서 검은 제국 고대 신 $q장 내기",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "광기와 혼돈에 대하여"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "장소 $q개 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "황폐가 지나간 자리"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "아퀴르 병력 처치\n<i>(등급전에서 적 하수인 $q장 파괴)</i>",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "크툰이라면 어떻게 할까?"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 게임 $q회 완료\n<i>(등급전 +1, 승리 시 +1)</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "기본 모드에서 $q턴 동안 게임 진행\n<i>(등급전 +1)</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "감시하는 눈"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "검은 제국 카드에 마나 $q개 사용\n<i>(등급전 +1)</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "영원한 혼돈의 제단"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "게임에서 100 이상의 피해 주기 $q회\n<i>(등급전 +1)</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "광기의 시험"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 전설 카드 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "등급전에서 \"제국의 눈, 크툰\" 내기",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "크툰의 축복"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "게임이 시작됐을 때 내 덱에 없던 카드 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "등급전에서 검은 제국 고대 신 $q장 내기",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "살아 있는 꿈"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "검은 제국 주문 $q회 시전\n<i>(등급전 +1, 암흑 +1)</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "왜곡되는 현실"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "요그사론의 환영 4개 꿈꾸기\n<i>(등급전을 플레이하면 요그사론이 무작위로 진척도를 부여합니다.)</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "악몽의 환영"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 냉기 주문 시전 또는 빙결 $q회\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "통렬한 심연"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "등급전에서 생명력 10 이하로 내 턴 $q회 끝내기",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "생명력이 15 이상인 상태로 등급전에서 $q번 승리",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "죽음의 시험"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "탈진 피해 $q번 받기\n<i>(등급전 +1)</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "등급전에서 탈진 피해 $q 받기",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "아슬아슬"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 전설 카드 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "등급전에서 \"흑막 요그사론\" 내기",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "요그사론의 축복"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 손에 카드 정확히 7장 들고 있기 $q회\n<i>(등급전 +1)</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "등급전에서 검은 제국 고대 신 $q장 내기",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "머리 일곱 달린 신"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 전투의 함성 하수인이나 장소 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "최초의 전장"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "기본 모드에서 하수인 $q마리 처치\n<i>(피마귀 +2, 등급전 +1)</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "피마귀의 광란"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "한 턴에 마나 7개 이상 사용 $q회\n<i>(등급전 +1)</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "해방자의 시험"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "주위의 모든 것을 마구잡이로 파괴하기\n<i>(등급전에서 카드 $q장을 파괴하거나 버리기)</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "끝없는 분노"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "하수인에게 마나 $q개 사용\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "이샤라즈의 발톱 바치기"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "생명력 흡수 또는 독성이 있는 카드를 사용해 적에게 피해 $q 주기\n<i>(검은 제국 +1, 무기 +1, 등급전 +1)</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "자스락스의 등 찌르기"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 전설 카드 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "등급전에서 \"티탄의 천적, 이샤라즈\" 내기",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "해방된 분노"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "플레이한 게임",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "기본 모드에서 전설 카드 $q장 내기\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "등급전에서 \"티탄의 천적, 이샤라즈\" 내기",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "해방된 분노"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "등급전에서 적 영웅에게 피해 $q주기\n<i>(<b>진행 중인 이벤트:</b> \"이샤라즈의 전투\" +4)</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "침입자들"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "등급전에서 무기를 장착하고 $q번 공격\n<i>(<b>진행 중인 이벤트:</b> \"이샤라즈의 전투\" +4)</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "등급전에서 적에게 피해 $q 주기\n<i>(<b>진행 중인 이벤트:</b> \"이샤라즈의 전투\" +4, 무기 +2)</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "망치 나가신다!"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "2v2 선술집 난투 $q회 완료\n<i>(승리 +1)</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "선술집 난투에서 $q승 달성",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "후방 감시"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "병 속에 번개 $q번 담기\n<i>(등급전과 2v2 선술집 난투에서 일정 확률로 발생)</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "힘의 불꽃"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "고대 신, 자연, 정령에게 피해 $q 받기\n<i>(이샤라즈 +3, 등급전 +1, 선술집 난투 +1)</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "머리 일곱 달린 타격"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "등급전 또는 선술집 난투에서 적 하수인 $q마리 처치\n<i>(2v2 선술집 난투에서 일정 확률로 추가 처치 점수 획득)</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "아퀴르 솎기"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "등급전 또는 2v2 선술집 난투에서 카드로부터 마나 수정 $q개 획득, 과부하 또는 파괴하기",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "같은 턴에 무기로 공격 및 마나 수정 파괴 $q번\n<i>(등급전 +1, 선술집 난투 +1)</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "크롤미르 강타"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "등급전 또는 2v2 선술집 난투에서 하수인 $q마리 소환 또는 처치\n<i>(한 턴에 여러 번 발동 시 일정 확률로 +1)</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "취약점"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>협동:</b> 등급전 또는 2v2에서 검은 제국 고대 신 $q마리 처치\n<i>(<b>진행 중인 이벤트:</b> \"이샤라즈의 전투\" +4, 이샤라즈 +2)</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "신 학살자"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "한 턴에 같은 하수인을 소환하여 처치\n<i>(<b>조건:</b> 검은 제국 하수인, 등급전 +1)</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "신뢰의 문제"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "신성 주문 $q회 시전\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "신성 주문을 시전해 타락 물리치기"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "암흑 주문 $q회 시전\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "암흑 주문을 시전해 타락 통제하기"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "이샤라즈의 두루마리 $q개 획득\n<i>(등급전 게임에서 일정 확률로 획득)</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "이샤라즈의 비밀"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "등급전에서 같은 턴에 카드를 발견하여 내기 $q회",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "번역으로 전해지지 않는 것"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "정신을 느조스의 타락에 내맡기기\n<i>(등급전 플레이하기 - 느조스의 가르침 응용 시 확률 증가)</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "\"꿈의 끝, 느조스\" 능력 $q회 사용\n<i>(등급전 +1)</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "교감: 느조스"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "크툰의 눈을 통해 보기\n<i>(등급전 플레이하기 - 크툰의 가르침 응용 시 확률 증가)</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "\"제국의 눈, 크툰\" 능력 $q번 사용\n<i>(등급전 +1)</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "교감: 크툰"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "요그사론의 꿈 안에서 깨어나기\n<i>(등급전 플레이하기 - 요그사론의 가르침 응용 시 확률 증가)</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "\"흑막 요그사론\" 능력 $q번 사용\n<i>(등급전 +1)</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "교감: 요그사론"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "검은 제국 카드 $q장 발견\n<i>(장소 +1, 등급전 +1)</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "조합 하수인 $q장 내기\n<i>(등급전 +1)</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "정신의 지도"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "장소 카드에 마나 $q개 사용\n<i>(검은 제국 +1, 등급전 +1)</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "이샤라즈의 제단"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "정확한 피해를 주어 상대 처치하기 $q회\n<i>(기본 모드만, 등급전 +1)</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "수정의 파괴자"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "타락하지 않은 돌 $q개 획득\n<i>(등급전 게임에서 일정 확률로 획득)</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "미미론의 계획"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "등급전에서 전설 카드 $q장 발견\n<i>(이샤라즈 +4,검은 제국 +1)</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "이샤라즈의 유해"
+		}
+	],
 	"quests": [
 		{
 			"description": "일일 퀘스트 1 목표",

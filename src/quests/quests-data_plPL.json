@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zagrane partie",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1. Rozegraj 3 lub więcej partii"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagrane partie",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "Zadaj $q_pkt._obrażeń swojemu wrogowi",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2. Jedno albo drugie"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(stronnika,stronników,stronników) ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "Zagraj 5 stronników"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wygrane partie",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "Wygraj partię"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wygrane partie",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "Zadaj $q_pkt._obrażeń swojemu wrogowi",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "Wygraj 3 partie i zadaj 10_pkt._obrażeń"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rozegrane partie Karczemnej bójki",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. Misja Karczemna bójka 2 na 2"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rozegraj dowolną partię",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "Podstawowa misja"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zadaj obrażenia wrogim bohaterom: im więcej obrażeń, tym więcej nagród",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "Przepełniona misja"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rozegraj dowolną partię",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart) stronników",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "Misja z mnoż. statystyk – WSZYSTKIE"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart) stronników",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart) zaklęć",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "Misja z mnoż. statystyk – DOWOLNA"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Dodaj do twojej ręki $q_|4(kartę,karty,kart), których nie_było w_twojej talii na_początku gry.\n<i>(Czarne Imperium_+1, Karczemna bójka_+1, gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "Dobierz $q_|4(kartę,karty,kart).\n<i>(Czarne Imperium_+1, Karczemna bójka_+1, gra rankingowa_+1)</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "Zaatakuj konkurencję"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Miej pełną rękę $q_razy w_tradycyjnych trybach.\n<i>(Karczemna bójka_+1, gra rankingowa_+1)</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "Miej w grze 7_stronników $q_razy w_tradycyjnych trybach.\n<i>(Karczemna bójka_+1, gra rankingowa_+1)</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "Pełne wyposażenie"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rozegraj dowolną partię",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zadaj $q_pkt._obrażeń swojemu wrogowi",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart) stronników",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart) zaklęć",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wydaj $q_pkt._many na_karty w_turze, w_której je_otrzymasz.\n<i>(Czarne Imperium_+1, Karczemna bójka_+1, gra rankingowa_+1)</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "To dobry interes"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zaatakuj wrogiego bohatera $q_razy w_tradycyjnych trybach.\n<i>(Broń_+1, bohater_+1, gra rankingowa_+1)</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "Cena naiwności"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zniszcz $q_|4(stronnika,stronników,stronników) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, Bestia_+1, gra rankingowa_+1)</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "Serce roju"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zbierz $q_|4(pancerz skarabeusza,pancerze skarabeuszy,pancerzy skarabeuszy).\n<i>(Szansa na wypadnięcie w grze rankingowej i Karczemnej bójce).</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "Maska beztwarzowego"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, Lokacja_+1, gra rankingowa_+1)</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "Bramy Ny’alothy"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Dobierz lub odkryj $q_|4(kartę,karty,kart) z_Czarnego_Imperium.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "Poświadczone zepsucie"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wydaj $q_pkt._many.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "Kaplica kapłanki otchłani"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zaatakuj $q_razy w_tradycyjnych trybach.\n<i>(Bohater_+1, gra rankingowa_+1)</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart) kapłana w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "Ofiara z behemota"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zniszcz $q_|4(stronnika,stronników,stronników) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, Żywioły_+1, gra rankingowa_+1)</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "Żywiołowa niespodzianka"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zbierz $q_|4(fiolkę,fiolki,fiolek) krwi Przedwiecznych Bogów.\n<i>(Szansa na wypadnięcie w grze rankingowej).</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "Krwawa waluta"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(monetę,monety,monet) w_tradycyjnych trybach.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "Coś na zachętę"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Przyzwij $q_|4(stronnika,stronników,stronników) z Nieuchwytnością, Ukryciem lub Prowokacją w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "Pod nosem straży"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Przywróć $q_pkt._zdrowia w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "Zyskaj $q_pkt. pancerza w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "Lokalne przysmaki"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Przyzwij lub zniszcz $q_|4(stronnika,stronników,stronników) z Agonią w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "Rytuał k’thirów: Zepsucie"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zadaj obrażenia strażnikom świątyni C’Thuna.\n<i>(Zadaj $q pkt. obrażeń stronnikom w grze rankingowej).</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "Rytuał k’thirów: Chaos"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Wygraj $q_|4(partię,partie,partii), mając co_najmniej 30_pkt._zdrowia w_tradycyjnych trybach.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "Wygraj najpóźniej w_8._turze w_tradycyjnych trybach $q_|4(raz,razy,razy).\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "Rytuał k’thirów: Kres nadziei"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(raz,razy,razy) karty o koszcie wynoszącym_7 w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "Przyzwij $q_stronników z_7_pkt._ataku lub_zdrowia w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "Rytuał k’thirów: Profanacja"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Osiągnij rangę Srebro_10 lub wyższą w_grze_rankingowej.",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "Rozegraj $q_|4(partię,partie,partii) w_tradycyjnych trybach.\n<i>(Gra rankingowa_+1, zwycięstwa_+1)</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "Rytuał k’thirów: Ostatni popis"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Niech twój bohater otrzyma $q_pkt._obrażeń w_tradycyjnych trybach.\n<i>(Gra rankingowa_+1, twoja tura_+1)</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "Rytuał oczyszczenia"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Przyzwij lub zniszcz $q_stronników z_Czarnego_Imperium z_Agonią.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "Zagraj $q_Przedwiecznych_Bogów z_Czarnego_Imperium w_grze_rankingowej.",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "Pan Głębin"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zbierz $q_|4(zwój,zwoje,zwojów) Skaziciela.\n<i>(Szansa na wypadnięcie w grze rankingowej).</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "Tajemnice N’Zotha"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Odkryj $q_|4(kartę,karty,kart) o_koszcie_(4) lub_większym.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "Wysoki shath’yar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wydaj $q_pkt._many na karty o_koszcie_(4) lub_mniejszym.\n<i>(Czarne Imperium_+1, Lokacja_+1, gra rankingowa_+1)</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "Przez labirynt do sanktuarium"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Pokonaj patrolujących strażników świątynnych.\n<i>(Zniszcz $q wrogich stronników w grze rankingowej).",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "Pradawni strażnicy"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Przyzwij $q_stronników za pomocą efektów Agonii w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "Próba zepsucia"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę legendarną,karty legendarne,kart legendarnych) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "Zagraj kartą „N'Zoth, Koniec Snu” w_grze_rankingowej.",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "Błogosławieństwo N’Zotha"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zadaj $q_pkt._obrażeń wrogom kartami z_Czarnego_Imperium.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "Zagraj $q_Przedwiecznych_Bogów z_Czarnego_Imperium w_grze_rankingowej.",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "Szaleństwo i Chaos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(Lokację,Lokacje,Lokacji).\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "Szlak spustoszenia"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Pokonaj siły aqirów.\n<i>(Zniszcz $q wrogich stronników w grze rankingowej).",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "Co zrobiłby C’Thun?"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Rozegraj $q_|4(partię,partie,partii) w_tradycyjnych trybach.\n<i>(Gra rankingowa_+1, zwycięstwa_+1)</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "Rozegraj $q_|4(turę,tury,tur) w_tradycyjnych trybach.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "Czujne oko"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wydaj $q_pkt._many na karty z Czarnego Imperium.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "Kaplica wiecznego chaosu"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zadaj co najmniej 100_pkt._obrażeń w_jednej_partii $q_|4(raz,razy,razy).\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "Próba szaleństwa"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę legendarną,karty legendarne,kart legendarnych) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "Zagraj C'Thuna, Oko Imperium, w_grze_rankingowej.",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "Błogosławieństwo C’Thuna"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę,karty,kart), których nie_było w_twojej talii na_początku_gry.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "Zagraj $q_Przedwiecznych_Bogów z_Czarnego_Imperium w_grze_rankingowej.",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "Świadomy Śniący"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rzuć $q_|4(zaklęcie,zaklęcia,zaklęć) z Czarnego Imperium.\n<i>(Gra rankingowa_+1, Cień_+1)</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "Naginanie rzeczywistości"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wyśnij 4_wizje Yogg-Sarona.\n<i>(Zagraj w grze rankingowej, aby Yogg-Saron losowo przyznawał postęp w tym zadaniu).</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "Koszmarne wizje"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zamroź lub rzuć zaklęcia Lodu $q_razy w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "Bezlitosne głębiny"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zakończ $q |4(swoją turę,swoje tury,swoich tur) z 10 pkt. zdrowia lub mniej w grach rankingowych.",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "Wygraj $q_|4(partię,partie,partii) w grze rankingowej, mając co_najmniej 15_pkt._zdrowia.",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "Próba śmierci"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Otrzymaj obrażenia od zmęczenia $q_razy.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "Otrzymaj $q_pkt._obrażeń od zmęczenia w grach rankingowych.",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "Na progu zguby"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę legendarną,karty legendarne,kart legendarnych) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "Zagraj kartę „Arcymózg Yogg-Saron” w grze rankingowej.",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "Błogosławieństwo Yogg-Sarona"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Miej w ręku dokładnie 7_kart $q_|4(raz,razy,razy) w_tradycyjnych trybach gry.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "Zagraj $q_Przedwiecznych_Bogów z_Czarnego_Imperium w_grze_rankingowej.",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "Bóg o Siedmiu Głowach"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(stronnika,stronników,stronników) z_Okrzykiem bojowym lub |4(lokację,lokacje,lokacji) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "Pierwsze pole bitwy"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zniszcz $q_|4(stronnika,stronników,stronników) w_tradycyjnych trybach.\n<i>(Krwawy bies_+2, gra rankingowa_+1)</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "Szał krwawych biesów"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wydaj co najmniej 7_pkt._many w_jednej_turze $q_razy.\n<i>(Gra rankingowa_+1)</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "Próba uwolnionej potęgi"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zniszcz wszystko wokół siebie jak popadnie.\n<i>(Zniszcz lub odrzuć karty $q razy w grze rankingowej).</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "Niegasnący gniew"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wydaj $q_pkt._many na_stronników.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "Złóż w ofierze Pazur Y’Shaarja"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zadaj $q_pkt._obrażeń wrogom kartami z_Kradzieżą_życia lub_Trucizną.\n<i>(Czarne Imperium_+1, broń_+1, gra rankingowa_+1)</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "Zdradź Zathraxa"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę legendarną,karty legendarne,kart legendarnych) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Zagraj kartę „Y'Shaarj, Zguba Tytanów” w_grze_rankingowej.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "Nieokiełznana wściekłość"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zagrane partie",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zagraj $q_|4(kartę legendarną,karty legendarne,kart legendarnych) w_tradycyjnych trybach.\n<i>(Czarne Imperium_+1, gra rankingowa_+1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Zagraj kartę „Y'Shaarj, Zguba Tytanów” w_grze_rankingowej.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "Nieokiełznana wściekłość"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zadaj $q_pkt._obrażeń wrogiemu bohaterowi w_trybie rankingowym.\n<i>(<b>Aktywne wydarzenie:</b> „Bitwa z Y'Shaarjem”_+4)</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "Intruzi"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Zaatakuj bronią $q_razy w_trybie rankingowym.\n<i>(<b>Aktywne wydarzenie:</b> „Bitwa z Y'Shaarjem”_+4)</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "Zadaj $q_pkt._obrażeń wrogom w_trybie rankingowym.\n<i>(<b>Aktywne wydarzenie:</b> „Bitwa z Y'Shaarjem”_+4, broń_+2)</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "Z młota go!"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Rozegraj $q_|4(partię,partie,partii) w_Karczemnej_bójce 2_na_2.\n<i>(Zwycięstwa_+1)</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "Wygraj $q_|4(Karczemną bójkę,Karczemne bójki,Karczemnych bójek).",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "Wartownicy na skrzydle"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Złap błyskawicę w_słoiku $q_razy.\n<i>(Szansa na wystąpienie w_trybie rankingowym i_Karczemnej_bójce 2_na_2).</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "Iskra mocy"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Otrzymaj $q_pkt._obrażeń od_Przedwiecznych Bogów, Natury lub_Żywiołaków.\n<i>(Y’Shaarj_+3, gra_rankingowa_+1, Karczemna_bójka_+1)</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "Atak siedmiu łbów"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zniszcz $q_wrogich stronników w_trybie rankingowym lub_Karczemnej_bójce.\n<i>(Szansa na premię za zabitych stronników w_Karczemnej_bójce 2_na_2).</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "Bitwa aqirów"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Otrzymaj, przeciąż lub zniszcz $q_|4(kryształ many,kryształy many,kryształów many) dzięki kartom w_grze rankingowej lub_Karczemnej_bójce 2_na_2.",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "Zaatakuj bronią i_zniszcz kryształ_many w_tej_samej_turze $q_razy.\n<i>(Gra_rankingowa_+1, Karczemna_bójka_+1)</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "Rąbnięcie Krolmira"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Przyzwij lub zniszcz $q_stronników w_grze rankingowej lub_2_na_2.\n<i>(Szansa na_+1 przy wielokrotnym zaliczeniu w_jednej turze).</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "Osłabienie"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>Kooperacja:</b> Zniszcz $q_Przedwiecznych Bogów z_Czarnego_Imperium w_grze rankingowej lub_2_na_2.\n<i>(<b>Aktywne wydarzenie:</b> „Bitwa_z_Y’Shaarjem”_+4, Y’Shaarj_+2)</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "Bogobójca"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Przyzwij i_zniszcz tego samego stronnika w_jednej turze.\n<i>(<b>Wymagania:</b> stronnik z_Czarnego Imperium, gra_rankingowa_+1)</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "Kwestia zaufania"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rzuć $q_|4(zaklęcie,zaklęcia,zaklęć) Świętości.\n<i>(Czarne_Imperium_+1, gra_rankingowa_+1)</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "Posłuż się Świętością, by odrzucić splugawienie"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Rzuć $q_|4(zaklęcie,zaklęcia,zaklęć) Cienia.\n<i>(Czarne_Imperium_+1, gra_rankingowa_+1)</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "Posłuż się Cieniem, by kontrolować splugawienie"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zbierz $q_|4(zwój,zwoje,zwojów) Y'Shaarja.\n<i>(Szansa na wypadnięcie w grze rankingowej).</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "Tajemnice Y’Shaarja"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Odkryj kartę i_zagraj_ją w_tej samej turze $q_razy w_trybie rankingowym.",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "Między wierszami"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Pozwól, by N'Zoth spaczył twój umysł.\n<i>(Graj w_trybie rankingowym – szansa rośnie, gdy_stosujesz nauki_N'Zotha).</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "Aktywuj zdolności „N'Zotha, Końca Snu” $q_razy.\n<i>(Gra_rankingowa_+1)</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "Połączenie z N’Zothem"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Spójrz przez oko C'Thuna.\n<i>(Graj w_trybie rankingowym – szansa rośnie, gdy_stosujesz nauki_C'Thuna).</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "Aktywuj zdolności „C'Thuna, Oka Imperium” $q_razy.\n<i>(Gra_rankingowa_+1)</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "Połączenie z C’Thunem"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Obudź się we śnie Yogg-Sarona.\n<i>(Graj w_trybie rankingowym – szansa rośnie, gdy_stosujesz nauki Yogg-Sarona).</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "Aktywuj zdolności „Arcymózga Yogg-Sarona” $q_razy.\n<i>(Gra_rankingowa_+1)</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "Połączenie z Yogg-Saronem"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Odkryj $q_|4(kartę,karty,kart) z_Czarnego_Imperium.\n<i>(Lokacja_+1, gra_rankingowa_+1)</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "Zagraj $q_stronników ze_Składaniem.\n<i>(Gra_rankingowa_+1)</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "Mapa myśli"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Wydaj $q_pkt._many na_karty_Lokacji.\n<i>(Czarne_Imperium_+1, gra_rankingowa_+1)</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "Ołtarze Y’Shaarja"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zadaj wrogom dokładne wymagane zabójcze obrażenia $q_razy.\n<i>(Tylko tryby tradycyjne, gra_rankingowa_+1)</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "Niszczyciel kryształów"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Zbierz $q_|4(Niespaczony_Kamień,Niespaczone_Kamienie,Niespaczonych_Kamieni).\n<i>(Szansa na wypadnięcie w grze rankingowej).</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "Plan Mimirona"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Odkryj $q_|4(kartę legendarną,karty legendarne,kart legendarnych) w_trybie rankingowym.\n<i>(Y’Shaarj_+4, Czarne_Imperium_+1)</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "Szczątki Y’Shaarja"
+		}
+	],
 	"quests": [
 		{
 			"description": "Cel codziennego zadania 1.",

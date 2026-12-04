@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "賽局場數",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1.進行3場以上賽局"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "賽局場數",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "對你的對手造成$q點傷害",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2.其中之一"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "打出$q個手下 ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "打出5個手下"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "賽局勝場數",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "贏得一場賽局"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "賽局勝場數",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "對你的對手造成$q點傷害",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "贏得3場賽局並造成10點傷害"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "旅店大亂鬥賽局場數",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. 2v2旅店大亂鬥任務"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "進行任何賽局",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "基本任務"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "對敵方英雄造成傷害：傷害越多、獎勵越多",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "滿載任務"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "進行任何賽局",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "打出$q張手下牌",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "多屬性任務：全部"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "打出$q張手下牌",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "打出$q張法術牌",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "多屬性任務：任意"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "放$q張非起始套牌的卡牌到你的手中\n<i>(黑暗帝國+1、旅店大亂鬥+1、排名模式+1)</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "抽$q張牌\n<i>(黑暗帝國+1、旅店大亂鬥+1、排名模式+1)</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "團隊戰比賽"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式讓手牌滿$q次\n<i>(旅店大亂鬥+1、排名模式+1)</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "在傳統模式讓場上有7個手下$q次\n<i>(旅店大亂鬥+1、排名模式+1)</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "裝填、鎖定、上膛"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "進行任何賽局",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "對你的對手造成$q點傷害",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "打出$q張手下牌",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "打出$q張法術牌",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "將$q點法力花費在當回合你獲得的卡牌上\n<i>(黑暗帝國+1、旅店大亂鬥+1、排名模式+1)</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "這只是合理的生意"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式攻擊敵方英雄$q次\n<i>(武器+1、英雄+1、排名模式+1)</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "不法之地的冤大頭"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式摧毀$q個手下\n<i>(黑暗帝國+1、野獸+1、排名模式+1)</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "蟲群之眼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q個甲蟲硬殼\n<i>(在排名模式和旅店大亂鬥賽局有機率掉落)</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "無面者面具"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q張卡牌\n<i>(黑暗帝國+1、地點+1、排名模式+1)</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "奈奧羅薩大門"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "抽出或發現$q張黑暗帝國卡牌\n<i>(排名模式+1)</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "腐化認證"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "花費$q點法力\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "深淵女祭司神殿"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式攻擊$q次\n<i>(英雄+1、排名模式+1)</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "在傳統模式打出$q張牧師卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "巨獸獻祭"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式摧毀$q個手下\n<i>(黑暗帝國+1、元素+1、排名模式+1)</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "驚喜元素"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q瓶古神之血\n<i>(在排名模式賽局有機率掉落)</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "古神血錢"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q張幸運幣\n<i>(排名模式+1)</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "一點小小的心意"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式召喚$q個飄渺、潛行或嘲諷手下\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "裝作沒事躲起來"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式恢復$q點生命值\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "在傳統模式獲得$q點護甲值\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "在地美食"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式召喚或摧毀$q個死亡之聲手下\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "克西爾儀式：腐化"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "對克蘇恩神殿守衛造成傷害\n<i>(在排名模式對手下造成$q點傷害)</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "克西爾儀式：混沌"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式以30點以上的生命值贏得$q場賽局\n<i>(排名模式+1)</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "在傳統模式於第8回合之前獲勝$q次\n<i>(排名模式+1)</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "克西爾儀式：絕望之境"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q次消耗為7的牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "在傳統模式召喚$q個有7點攻擊力或生命值的手下\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "克西爾儀式：褻瀆"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名模式達到白銀10以上",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "在傳統模式進行$q場賽局\n<i>(排名模式+1、勝場+1)</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "克西爾儀式：最後考驗"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式讓你的英雄受到$q點傷害\n<i>(排名模式+1、你的回合+1)</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "淨化儀式"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "召喚或摧毀$q個黑暗帝國死亡之聲手下\n<i>(排名模式+1)</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "在排名模式打出$q個黑暗帝國古神",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "深淵之主"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q份墮落者卷軸\n<i>(在排名模式賽局有機率掉落)</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "恩若司的秘密"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "發現$q張消耗為4以上的卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "高等古神語"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在消耗為4以下的卡牌花費$q點法力\n<i>(黑暗帝國+1、地點+1、排名模式+1)</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "聖所的迷宮"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "擊敗巡邏中的神殿守衛\n<i>(在排名模式摧毀$q個敵方手下)</i>",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "遠古守護者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式透過死亡之聲效果召喚$q個手下\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "腐化試煉"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q張傳說卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "在排名模式打出「『夢境終結』恩若司」",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "恩若司的祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "以黑暗帝國卡牌對敵人造成$q點傷害\n<i>(排名模式+1)</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "在排名模式打出$q個黑暗帝國古神",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "瘋狂與混沌"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "打出$q張地點\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "荒蕪足跡"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "擊敗亞基蟲族部隊\n<i>(在排名模式摧毀$q個敵方手下)</i>",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "如果是克蘇恩會怎麼做？"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式進行$q場賽局\n<i>(排名模式+1、勝場+1)</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "在傳統模式進行$q個回合\n<i>(排名模式+1)</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "警戒之眼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在黑暗帝國卡牌花費$q點法力\n<i>(排名模式+1)</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "永恆混沌神殿"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在一場賽局造成100點以上的傷害$q次\n<i>(排名模式+1)</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "瘋狂試煉"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q張傳說卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "在排名模式打出「『帝國之眼』克蘇恩」",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "克蘇恩的祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "打出$q張非起始套牌的卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "在排名模式打出$q個黑暗帝國古神",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "清醒夢旅者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "施放$q個黑暗帝國法術\n<i>(排名模式+1、暗影+1)</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "扭曲現實"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "夢見4個尤格薩倫的幻象\n<i>(進行排名模式賽局，讓尤格薩倫隨機賜予你進度)</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "夢魘幻象"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式凍結或施放冰霜法術$q次\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "苦痛深淵"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名模式賽局以生命值10點以下結束$q個回合",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "以15點以上的生命值贏得$q場排名模式賽局",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "死亡試煉"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "受到疲倦傷害$q次\n<i>(排名模式+1)</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "在排名模式賽局受到疲倦傷害$q次",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "命懸一線"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q張傳說卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "在排名模式打出「主宰者尤格薩倫」",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "尤格薩倫的祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式賽局中擁有剛好7張手牌$q次\n<i>(排名模式+1)</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "在排名模式打出$q個黑暗帝國古神",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "七首之神"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q個戰吼手下或地點\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "最初的戰場"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在傳統模式摧毀$q個手下\n<i>(嗜血魔+2、排名模式+1)</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "嗜血魔狂潮"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在一回合中花費7點以上法力$q次\n<i>(排名模式+1)</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "無縛試煉"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "盲目摧毀你周遭的一切\n<i>(在排名模式摧毀或捨棄$q張卡牌)</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "無盡怒火"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "花費$q點法力在手下上\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "獻上亞煞拉懼之爪"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "使用生命竊取或致命劇毒的卡牌對敵人造成$q點傷害\n<i>(黑暗帝國+1、武器+1、排名模式+1)</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "背刺薩斯拉克斯"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q張傳說卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "在排名模式打出「『泰坦剋星』亞煞拉懼」",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "無縛怒火"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "賽局場數",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在傳統模式打出$q張傳說卡牌\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "在排名模式打出「『泰坦剋星』亞煞拉懼」",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "無縛怒火"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名模式對敵方英雄造成$q點傷害\n<i>(<b>進行中的事件：</b>「亞煞拉懼之戰」+4)</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "闖入者"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名模式使用武器攻擊$q次\n<i>(<b>進行中的事件：</b>「亞煞拉懼之戰」+4)</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "在排名模式對敵人造成$q點傷害\n<i>(<b>進行中的事件：</b>「亞煞拉懼之戰」+4、武器+2)</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "千錘百鍊！"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "遊玩2v2旅店大亂鬥$q次\n<i>(勝場+1)</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "贏得$q場旅店大亂鬥賽局",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "看守者側翼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "把雷電裝進罐子$q次\n<i>(在排名模式和2v2旅店大亂鬥賽局中有機率發生)</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "能量火花"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "受到來自古神、自然或元素的$q點傷害\n<i>(亞煞拉懼+3、排名模式+1、旅店大亂鬥+1)</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "七首打擊"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名模式或旅店大亂鬥摧毀$q個敵方手下\n<i>(在2v2旅店大亂鬥有機率獲得額外擊殺獎勵)</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "亞基大混戰"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名模式或2v2旅店大亂鬥，透過卡牌獲得、超載或摧毀$q個法力水晶",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "在同一回合，使用武器攻擊並摧毀法力水晶$q次\n<i>(排名模式+1、旅店大亂鬥+1)</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "克洛米爾重擊"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名模式或2v2召喚或摧毀$q個手下\n<i>(在一個回合內觸發多次時，有機率獲得+1)</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "脆弱"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>合作：</b>在排名模式或2v2摧毀$q個黑暗帝國古神\n<i>(<b>進行中的事件：</b>「亞煞拉懼之戰」+4、亞煞拉懼+2)</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "屠神者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在一回合召喚並摧毀相同的手下\n<i>(<b>條件</b>：黑暗帝國手下、排名模式+1)</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "信任問題"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "施放$q個神聖法術\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "施展聖光驅散腐化"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "施放$q個暗影法術\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "施展暗影控制腐化"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q個亞煞拉懼的卷軸\n<i>(排名模式賽局有機率掉落)</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "亞煞拉懼的秘密"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名模式同一回合內發現卡牌並將其打出$q次",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "譯在言外"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "讓恩若司腐化你的心智\n<i>(遊玩排名模式：使用恩若司的教誨能提升機率)</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "啟動『夢境終結』恩若司的技能$q次\n<i>(排名模式+1)</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "通靈：恩若司"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "看穿克蘇恩的眼睛\n<i>(遊玩排名模式：使用克蘇恩的教誨能提升機率)</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "啟動『帝國之眼』克蘇恩的技能$q次\n<i>(排名模式+1)</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "通靈：克蘇恩"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在尤格薩倫的夢中醒來\n<i>(遊玩排名模式：使用尤格薩倫的教誨能提升機率)</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "啟動主宰者尤格薩倫的技能$q次\n<i>(排名模式+1)</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "通靈：尤格薩倫"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "發現$q張黑暗帝國卡牌\n<i>(地點+1、排名模式+1)</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "打出$q個組裝手下\n<i>(排名模式+1)</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "心靈地圖"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在地點卡牌上花費$q點法力\n<i>(黑暗帝國+1、排名模式+1)</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "亞煞拉懼祭壇"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "造成剛剛好的傷害擊殺敵人$q次\n<i>(傳統模式限定，排名模式+1)</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "水晶破壞者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q個未腐化之石\n<i>(排名模式賽局有機率掉落)</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "彌米倫的計畫"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名模式發現$q張傳說卡牌\n<i>(亞煞拉懼+4、黑暗帝國+1)</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "亞煞拉懼的遺骸"
+		}
+	],
 	"quests": [
 		{
 			"description": "每日目標1",

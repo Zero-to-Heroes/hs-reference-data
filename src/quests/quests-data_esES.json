@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas jugadas",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1. Juega 3 o más partidas"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Partidas jugadas",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "Inflige $q p. de daño a tu oponente",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2. La una o la otra"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega $q esbirros ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "Juega 5 esbirros"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas ganadas",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "Gana una partida"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas ganadas",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "Inflige $q p. de daño a tu oponente",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "Gana 3 partidas e inflige 10 p. de daño"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas de pelea de taberna jugadas",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1. Misión de pelea de taberna 2c2"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega cualquier partida",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "Una misión básica"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Inflige daño a héroes enemigos: cuanto más daño, más recompensas",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "Una misión con desborde"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega cualquier partida",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "Juega $q cartas de esbirros",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "Una misión de multiestadísticas - TODAS"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q cartas de esbirros",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "Juega $q cartas de hechizos",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "Una misión de multiestadísticas - CUALQUIERA"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Añade $q cartas a tu mano que no estuvieran en tu mazo inicial.\n<i>(Imperio Negro +1, pelea de taberna +1, con rango +1)</i>.",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "Roba $q cartas.\n<i>(Imperio Negro +1, pelea de taberna +1, con rango +1)</i>.",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "Asalto a la competencia"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ten la mano llena $q veces en los modos tradicionales.\n<i>(Pelea de taberna +1, con rango +1)</i>.",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "Ten 7 esbirros en juego $q veces en los modos tradicionales.\n<i>(Pelea de taberna +1, con rango +1)</i>.",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "Aprovisionado, cargado y embarrilado"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega cualquier partida",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Inflige $q p. de daño a tu oponente",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q cartas de esbirros",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "Juega $q cartas de hechizos",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gasta $q cristales en cartas en el turno que las obtengas.\n<i>(Imperio Negro +1, pelea de taberna +1, con rango +1)</i>.",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "Buenos negocios"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Ataca al héroe enemigo $q veces en los modos tradicionales.\n<i>(Arma +1, héroe +1, con rango +1)</i>.",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "Insensatez en la tierra sin ley"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruye $q esbirros en los modos tradicionales.\n<i>(Imperio Negro +1, bestia +1, con rango +1)</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "Ojo del enjambre"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consigue $q caparazones de alfazaque.\n<i>(Probabilidad de conseguirse en partidas con rango y peleas de taberna)</i>.",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "Máscara sin cara"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega $q cartas en los modos tradicionales.\n<i>(Imperio Negro +1, ubicación +1, con rango +1)</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "Las puertas de Ny'alotha"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Roba o descubre $q cartas del Imperio Negro.\n<i>(Con rango +1)</i>.",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "Corrupción certificada"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gasta $q cristales.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "Santuario de la Sacerdotisa Abisal"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ataca $q veces en los modos tradicionales.\n<i>(Héroe +1, con rango +1)</i>.",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "Juega $q cartas de sacerdote en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "El sacrificio de un behemoth"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruye $q esbirros en los modos tradicionales.\n<i>(Imperio Negro +1, elemental +1, con rango +1)</i>.",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "El elemental de sorpresa"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consigue $q viales de sangre de Dios Antiguo.\n<i>(Probabilidad de conseguirse en partidas con rango)</i>.",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "Pago en sangre antigua"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega $q monedas en los modos tradicionales.\n<i>(Con rango +1)</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "Un pequeño incentivo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Invoca $q esbirros con Esquivo, Sigilo o Provocar en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "Al escondite"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Restaura $q p. de salud en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "Obtén $q p. de armadura en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "Manjares típicos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Invoca o destruye $q esbirros con Último aliento en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "Rito de k'thir: Corrupción"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Inflige daño a los guardias del templo de C'Thun.\n<i>(Inflige $q p. de daño a esbirros en partidas con rango)</i>.",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "Rito de k'thir: Caos"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Gana $q partidas con 30 p. de salud o más en los modos tradicionales.\n<i>(Con rango +1)</i>.",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "Gana en el turno 8 o antes en los modos tradicionales $q veces.\n<i>(Con rango +1)</i>.",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "Rito de k'thir: Fin de la Esperanza"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega cartas de coste 7 $q veces en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "Invoca $q esbirros con 7 p. de ataque o de salud en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "Rito de k'thir: Profanación"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Alcanza Plata 10 o más en el modo con rango.",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "Juega $q partidas en los modos tradicionales.\n<i>(Con rango +1, victorias +1)</i>.",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "Rito de k'thir: Impresión final"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Recibe $q p. de daño con tu héroe en los modos tradicionales.\n<i>(Con rango +1, en tu turno +1)</i>.",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "Ritual de purificación"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Invoca o destruye $q esbirros con Último aliento del Imperio Negro.\n<i>(Con rango +1)</i>.",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "Juega $q Dioses Antiguos del Imperio Negro en el modo con rango.",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "El Profundo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consigue $q pergaminos de corruptor.\n<i>(Probabilidad de conseguirse en partidas con rango)</i>.",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "Secretos de N'Zoth"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Descubre $q cartas que cuesten 4 cristales o más.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "Alto shath'yar"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gasta $q cristales en cartas que cuesten 4 cristales o menos.\n<i>(Imperio Negro +1, ubicación +1, con rango +1)</i>.",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "Laberinto del sagrario"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Derrota a los guardias del templo que están de patrulla.\n<i>(Destruye $q esbirros enemigos en partidas con rango)</i>.",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "Guardianes de lo antiguo"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Invoca $q esbirros mediante Último aliento en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "Prueba de corrupción"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q legendarias en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "Juega a N'Zoth Fin del Sueño en el modo con rango.",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "La bendición de N'Zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Inflige $q p. de daño a enemigos con cartas del Imperio Negro.\n<i>(Con rango +1)</i>.",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "Juega $q Dioses Antiguos del Imperio Negro en el modo con rango.",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "Locura y caos"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega $q ubicaciones.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "Estela de desolación"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Derrota a las fuerzas aqir.\n<i>(Destruye $q esbirros enemigos en partidas con rango)</i>.",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "¿Qué haría C'Thun?"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q partidas en los modos tradicionales.\n<i>(Con rango +1, victorias +1)</i>.",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "Juega $q turnos en los modos tradicionales.\n<i>(Con rango +1)</i>.",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "Un ojo avizor"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gasta $q cristales en cartas del Imperio Negro.\n<i>(Con rango +1)</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "Santuario del Caos Eterno"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Inflige 100 p. de daño o más en una partida $q veces.\n<i>(Con rango +1)</i>.",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "La prueba de la locura"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q legendarias en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "Juega a C'Thun Ojo del Imperio en el modo con rango.",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "La bendición de C'Thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q cartas que no estuvieran en tu mazo inicial.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "Juega $q Dioses Antiguos del Imperio Negro en el modo con rango.",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "El Soñador Lúcido"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lanza $q hechizos del Imperio Negro.\n<i>(Con rango +1, Sombra +1)</i>.",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "Distorsión de la realidad"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Sueña las 4 visiones de Yogg-Saron.\n<i>(Juega en el modo con rango para que Yogg-Saron te conceda crédito aleatoriamente)</i>.",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "La más vívida de las pesadillas"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Congela o lanza hechizos de Escarcha $q veces en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "Las penosas profundidades"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Termina $q turnos con 10 p. de salud o menos en partidas con rango.",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "Gana $q partidas con rango con 15 p. de salud o más.",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "La prueba de la muerte"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Recibe daño de fatiga $q veces.\n<i>(Con rango +1)</i>.",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "Recibe $q p. de daño de fatiga en partidas con rango.",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "A las puertas de la muerte"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q legendarias en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "Juega a Yogg-Saron mente maestra en el modo con rango.",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "La bendición de Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ten exactamente 7 cartas en la mano $q veces en partidas de los modos tradicionales.\n<i>(Con rango +1)</i>.",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "Juega $q Dioses Antiguos del Imperio Negro en el modo con rango.",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "El dios de las siete cabezas"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Juega $q esbirros con Grito de batalla o ubicaciones en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "El primer campo de batalla"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruye $q esbirros en los modos tradicionales.\n<i>(Malasangre +2, con rango +1)</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "Frenesí de malasangre"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gasta 7 cristales o más en un turno $q veces.\n<i>(Con rango +1)</i>.",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "La prueba del Desatado"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruye a ciegas todo lo que te rodea.\n<i>(Destruye o descarta $q cartas en partidas con rango)</i>.",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "Ira sin límite"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gasta $q cristales en esbirros.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "Ofrecer la garra de Y'Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Inflige $q p. de daño a enemigos con cartas con Robo de vida o Veneno.\n<i>(Imperio Negro +1, arma +1, con rango +1)</i>.",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "Apuñalar a Zathrax por la espalda"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q legendarias en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Juega a Y'Shaarj Perdición de los Titanes en el modo con rango.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "Cólera desatada"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Partidas jugadas",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega $q legendarias en los modos tradicionales.\n<i>(Imperio Negro +1, con rango +1)</i>.",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "Juega a Y'Shaarj Perdición de los Titanes en el modo con rango.",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "Cólera desatada"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Inflige $q p. de daño al héroe enemigo en partidas con rango.\n<i>(<b>Evento activo:</b> «La Batalla de Y'Shaarj» +4)</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "Intrusos"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Ataca con un arma $q veces en partidas con rango.\n<i>(<b>Evento activo:</b> «La Batalla de Y'Shaarj» +4)</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "Inflige $q p. de daño a enemigos en partidas con rango.\n<i>(<b>Evento activo:</b> «La Batalla de Y'Shaarj» +4, arma +2)</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "¡A martillazos!"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Juega la pelea de taberna 2c2 $q veces.\n<i>(Victorias +1)</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "Gana $q partidas de la pelea de taberna.",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "Apoyo de los vigías"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Atrapa un rayo en un frasco $q veces.\n<i>(Puede ocurrir en partidas de la pelea de taberna 2c2 y en partidas con rango)</i>.",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "Una chispa de poder"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Recibe $q p. de daño de Dioses Antiguos, hechizos de Naturaleza o elementales.\n<i>(Y'Shaarj +3, con rango +1, pelea de taberna +1)</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "Golpe de 7 cabezas"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Destruye $q esbirros enemigos en partidas con rango o en la pelea de taberna.\n<i>(Puede otorgar crédito de muerte adicional en la pelea de taberna 2c2)</i>.",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "Masacre de aqir"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Obtén, sobrecarga o destruye $q cristales de maná de cartas en partidas con rango o en la pelea de taberna 2c2.",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "Ataca con un arma y destruye un cristal de maná en el mismo turno $q veces.\n<i>(Con rango +1, pelea de taberna +1)</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "Machaque de Krolmir"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Invoca o destruye $q esbirros en partidas con rango o 2c2.\n<i>(Puede otorgar +1 al activarse varias veces en un turno)</i>.",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "Vulnerable"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>Cooperativa:</b> Destruye $q Dioses Antiguos del Imperio Negro en partidas con rango o 2c2.\n<i>(<b>Evento activo:</b> «La Batalla de Y'Shaarj» +4, Y'Shaarj +2)</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "Matadioses"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Invoca o destruye al mismo esbirro en un turno.\n<i>(<b>Requisito:</b> esbirro del Imperio Negro, con rango +1)</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "Cuestión de confianza"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lanza $q hechizos Sagrados.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "Lanzar hechizos Sagrados para combatir la corrupción"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Lanza $q hechizos de las Sombras.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "Lanzar hechizos de Sombra para controlar la corrupción"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consigue $q pergaminos de Y'Shaarj.\n<i>(Probabilidad de conseguirse en partidas con rango)</i>.",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "Los secretos de Y'Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Descubre una carta y juégala en el mismo turno $q veces en partidas con rango.",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "Palabras extrañas"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Deja que N'Zoth te corrompa la mente.\n<i>(Juega partidas con rango: la probabilidad aumenta al aplicar las enseñanzas de N'Zoth)</i>.",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "Activa las facultades de N'Zoth Fin del Sueño $q veces.\n<i>(Con rango +1)</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "Contactar con N'Zoth"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Mira a través del ojo de C'Thun.\n<i>(Juega partidas con rango: la probabilidad aumenta al aplicar las enseñanzas de C'Thun)</i>.",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "Activa las facultades de C'Thun Ojo del Imperio $q veces.\n<i>(Con rango +1)</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "Contactar con C'Thun"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Despierta dentro del sueño de Yogg-Saron.\n<i>(Juega partidas con rango: la probabilidad aumenta al aplicar las enseñanzas de Yogg-Saron)</i>.",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "Activa las facultades de Yogg-Saron mente maestra $q veces.\n<i>(Con rango +1)</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "Contactar con Yogg-Saron"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "Descubre $q cartas del Imperio Negro.\n<i>(Ubicación +1, con rango +1)</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "Juega $q esbirros de Reunión.\n<i>(Con rango +1)</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "Mapa mental"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Gasta $q cristales en cartas de ubicación.\n<i>(Imperio Negro +1, con rango +1)</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "Los altares de Y'Shaarj"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Inflige daño letal exacto a enemigos $q veces.\n<i>(Solo en los modos tradicionales, con rango +1)</i>.",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "Destrucción de cristales"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Consigue $q piedras inmaculadas.\n<i>(Probabilidad de conseguirse en partidas con rango)</i>.",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "El plan de Mimiron"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "Descubre $q cartas legendarias en partidas con rango.\n<i>(Y'Shaarj +4, Imperio Negro +1)</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "Los restos de Y'Shaarj"
+		}
+	],
 	"quests": [
 		{
 			"description": "Objetivo de la diaria 1.",

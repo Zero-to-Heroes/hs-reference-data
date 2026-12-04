@@ -1,4 +1,1205 @@
 {
+	"journeyQuests": [
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "对战场数",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 20,
+			"name": "1.完成3场或以上对战"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "对战场数",
+					"quota": 5,
+					"statId": 1
+				},
+				{
+					"description": "对你的对手造成$q点伤害",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 21,
+			"name": "2.或此或彼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "使用$q张随从牌 ",
+					"quota": 5,
+					"statId": 4
+				}
+			],
+			"id": 22,
+			"name": "使用5张随从牌"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "胜利场数",
+					"quota": 1,
+					"statId": 5
+				}
+			],
+			"id": 24,
+			"name": "赢得一场对战"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "胜利场数",
+					"quota": 3,
+					"statId": 5
+				},
+				{
+					"description": "对你的对手造成$q点伤害",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 25,
+			"name": "赢得3场对战并造成10点伤害"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "乱斗对战场数",
+					"quota": 5,
+					"statId": 11
+				}
+			],
+			"id": 27,
+			"name": "1.2v2乱斗模式任务"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "完成对战",
+					"quota": 5,
+					"statId": 12
+				}
+			],
+			"id": 29,
+			"name": "基础任务"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "对敌方英雄造成伤害：伤害越多，奖励越多",
+					"quota": 5,
+					"statId": 13
+				}
+			],
+			"id": 30,
+			"name": "过度填充的任务"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "完成对战",
+					"quota": 3,
+					"statId": 12
+				},
+				{
+					"description": "使用$q张随从牌",
+					"quota": 25,
+					"statId": 14
+				}
+			],
+			"id": 31,
+			"name": "多重任务 - 全部"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "使用$q张随从牌",
+					"quota": 20,
+					"statId": 14
+				},
+				{
+					"description": "使用$q张法术牌",
+					"quota": 20,
+					"statId": 15
+				}
+			],
+			"id": 32,
+			"name": "多重任务 - 任意"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "将$q张套牌之外的牌置入你的手牌。\n<i>（计数加成：黑暗帝国+1，乱斗模式+1，排名对战+1）</i>",
+					"quota": 10,
+					"statId": 16
+				},
+				{
+					"description": "抽$q张牌。\n<i>（计数加成：黑暗帝国+1，乱斗模式+1，排名对战+1）</i>",
+					"quota": 40,
+					"statId": 17
+				}
+			],
+			"id": 34,
+			"name": "荡平战场"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中拥有满手手牌，完成$q次。\n<i>（计数加成：乱斗模式+1，排名对战+1）</i>",
+					"quota": 8,
+					"statId": 20
+				},
+				{
+					"description": "在卡牌对战各模式中拥有7个场上随从，完成$q次。\n<i>（计数加成：乱斗模式+1，排名对战+1）</i>",
+					"quota": 20,
+					"statId": 21
+				}
+			],
+			"id": 38,
+			"name": "装载待发"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "完成对战",
+					"quota": 10,
+					"statId": 12
+				}
+			],
+			"id": 39,
+			"name": "Branch Selection"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "对你的对手造成$q点伤害",
+					"quota": 10,
+					"statId": 2
+				}
+			],
+			"id": 40,
+			"name": "Branch A - Mission 1"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "使用$q张随从牌",
+					"quota": 15,
+					"statId": 14
+				},
+				{
+					"description": "使用$q张法术牌",
+					"quota": 25,
+					"statId": 15
+				}
+			],
+			"id": 41,
+			"name": "Branch B - Mission 1"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "消耗$q点法力值用于当回合获取的卡牌上。\n<i>（计数加成：黑暗帝国+1，乱斗模式+1，排名对战+1）</i>",
+					"quota": 30,
+					"statId": 22
+				}
+			],
+			"id": 42,
+			"name": "都是好事"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中攻击敌方英雄$q次。\n<i>（计数加成：武器+1，英雄+1，排名对战+1）</i>",
+					"quota": 200,
+					"statId": 23
+				}
+			],
+			"id": 43,
+			"name": "荒野愚徒"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中消灭$q个随从。<i>（计数加成：黑暗帝国+1，野兽+1，排名对战+1）</i>",
+					"quota": 150,
+					"statId": 24
+				}
+			],
+			"id": 44,
+			"name": "群虫之眼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q枚甲虫壳。\n<i>（排名对战或乱斗模式有几率掉落。）</i>",
+					"quota": 3,
+					"statId": 25
+				}
+			],
+			"id": 45,
+			"name": "无面者面具"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张牌。<i>（计数加成：黑暗帝国+1，地标+1，排名对战+1）</i>",
+					"quota": 50,
+					"statId": 26
+				}
+			],
+			"id": 46,
+			"name": "尼奥罗萨之门"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "抽取或发现$q张黑暗帝国卡牌。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 10,
+					"statId": 27
+				}
+			],
+			"id": 47,
+			"name": "腐蚀无疑"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "消耗$q点法力值。<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 75,
+					"statId": 28
+				}
+			],
+			"id": 48,
+			"name": "深渊祭司神坛"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中攻击$q次。\n<i>（计数加成：英雄+1，排名对战+1）</i>",
+					"quota": 100,
+					"statId": 29
+				},
+				{
+					"description": "在卡牌对战各模式中使用$q张牧师卡牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 65,
+					"statId": 30
+				}
+			],
+			"id": 49,
+			"name": "巨兽祭品"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中消灭$q个随从。\n<i>（计数加成：黑暗帝国+1，元素+1，排名对战+1）</i>",
+					"quota": 75,
+					"statId": 31
+				}
+			],
+			"id": 50,
+			"name": "意外元素"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q瓶古神之血。\n<i>（排名对战有几率掉落。）</i>",
+					"quota": 3,
+					"statId": 32
+				}
+			],
+			"id": 51,
+			"name": "古神之血"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张幸运币。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 10,
+					"statId": 33
+				}
+			],
+			"id": 52,
+			"name": "小小意思"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中召唤$q个扰魔，潜行或嘲讽随从。<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 35,
+					"statId": 34
+				}
+			],
+			"id": 53,
+			"name": "东躲西藏"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中恢复$q点生命值。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 20,
+					"statId": 35
+				},
+				{
+					"description": "在卡牌对战各模式中获得$q点护甲值。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 30,
+					"statId": 36
+				}
+			],
+			"id": 69,
+			"name": "当地美食"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中召唤或消灭$q个亡语随从。<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 40,
+					"statId": 37
+				}
+			],
+			"id": 70,
+			"name": "克熙尔的仪典：腐蚀"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "对克苏恩神殿卫士造成伤害。\n<i>（在排名对战中对随从造成$q点伤害。）</i>",
+					"quota": 75,
+					"statId": 38
+				}
+			],
+			"id": 71,
+			"name": "克熙尔的仪典：混乱"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中，在拥有30点或以上生命值的情况下赢得$q场对战。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 4,
+					"statId": 39
+				},
+				{
+					"description": "在卡牌对战各模式中，在第8回合前赢得对战，完成$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 2,
+					"statId": 40
+				}
+			],
+			"id": 72,
+			"name": "克熙尔的仪典：绝望"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张法力值消耗为（7）的卡牌。<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 20,
+					"statId": 41
+				},
+				{
+					"description": "在卡牌对战各模式中召唤$q个攻击力或生命值为7的随从。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 50,
+					"statId": 42
+				}
+			],
+			"id": 73,
+			"name": "克熙尔的仪典：亵渎"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名对战中等级达到白银10或以上。",
+					"quota": 1,
+					"statId": 43
+				},
+				{
+					"description": "在卡牌对战各模式中完成$q场对战。<i>（计数加成：排名对战+1，胜场+1）</i>",
+					"quota": 10,
+					"statId": 44
+				}
+			],
+			"id": 74,
+			"name": "克熙尔的仪典：自证"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使你的英雄受到$q点伤害。<i>（计数加成：排名对战+1，在你的回合+1）</i>",
+					"quota": 100,
+					"statId": 45
+				}
+			],
+			"id": 75,
+			"name": "净化仪式"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "召唤或消灭$q个黑暗帝国亡语随从。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 10,
+					"statId": 46
+				},
+				{
+					"description": "在排名对战中使用$q张黑暗帝国的古神牌。",
+					"quota": 2,
+					"statId": 47
+				}
+			],
+			"id": 76,
+			"name": "深渊之神"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q份腐化者卷轴。\n<i>（排名对战有几率掉落。）</i>",
+					"quota": 3,
+					"statId": 48
+				}
+			],
+			"id": 77,
+			"name": "恩佐斯的秘密"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "发现$q张消耗4点或以上的牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 30,
+					"statId": 49
+				}
+			],
+			"id": 78,
+			"name": "高阶密语"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "消耗$q点法力值，用于消耗4点或以下的牌上。\n<i>（计数加成：黑暗帝国+1，地标+1，排名对战+1）</i>",
+					"quota": 100,
+					"statId": 50
+				}
+			],
+			"id": 79,
+			"name": "圣地迷宫"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "击败巡逻的神殿守卫。\n<i>（在排名对战中消灭$q个敌方随从。）</i>",
+					"quota": 100,
+					"statId": 51
+				}
+			],
+			"id": 80,
+			"name": "古神的护卫"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中通过亡语召唤$q个随从。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 20,
+					"statId": 52
+				}
+			],
+			"id": 81,
+			"name": "腐蚀试炼"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张传说牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 10,
+					"statId": 53
+				},
+				{
+					"description": "在排名对战中使用恩佐斯，梦境之末。",
+					"quota": 1,
+					"statId": 54
+				}
+			],
+			"id": 82,
+			"name": "恩佐斯的祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "用黑暗帝国卡牌对敌人造成$q点伤害。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 40,
+					"statId": 55
+				},
+				{
+					"description": "在排名对战中使用$q张黑暗帝国的古神牌。",
+					"quota": 2,
+					"statId": 56
+				}
+			],
+			"id": 83,
+			"name": "疯狂与混乱"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "使用$q张地标牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 3,
+					"statId": 58
+				}
+			],
+			"id": 84,
+			"name": "荒芜觉醒"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "击败亚基部队。\n<i>（在排名对战中消灭$q个敌方随从。）</i>",
+					"quota": 100,
+					"statId": 59
+				}
+			],
+			"id": 85,
+			"name": "克苏恩的决定"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中完成$q场对战。<i>（计数加成：排名对战+1，胜场+1）</i>",
+					"quota": 10,
+					"statId": 60
+				},
+				{
+					"description": "在卡牌对战各模式中进行$q个回合。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 75,
+					"statId": 61
+				}
+			],
+			"id": 86,
+			"name": "警觉之眼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "消耗$q点法力值，用于黑暗帝国卡牌上。<i>（计数加成：排名对战+1）</i>",
+					"quota": 75,
+					"statId": 62
+				}
+			],
+			"id": 87,
+			"name": "混乱神坛"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在一局对战中总计造成100点或以上的伤害，完成$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 3,
+					"statId": 63
+				}
+			],
+			"id": 88,
+			"name": "疯狂试炼"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张传说牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 10,
+					"statId": 64
+				},
+				{
+					"description": "在排名对战中使用克苏恩，帝国之眼。",
+					"quota": 1,
+					"statId": 65
+				}
+			],
+			"id": 89,
+			"name": "克苏恩的祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "使用$q张套牌之外的牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 10,
+					"statId": 66
+				},
+				{
+					"description": "在排名对战中使用$q张黑暗帝国的古神牌。",
+					"quota": 2,
+					"statId": 67
+				}
+			],
+			"id": 90,
+			"name": "清醒的梦境"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "施放$q个黑暗帝国的法术。\n<i>（计数加成：黑暗帝国+1，暗影+1）</i>",
+					"quota": 25,
+					"statId": 68
+				}
+			],
+			"id": 91,
+			"name": "扭曲的现实"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "梦到尤格-萨隆的4个幻象。<i>（完成排名对战，尤格-萨隆会随机赐福）</i>",
+					"quota": 4,
+					"statId": 69
+				}
+			],
+			"id": 92,
+			"name": "梦魇的景象"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中冻结或施放冰霜法术，总计$q次。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 15,
+					"statId": 70
+				}
+			],
+			"id": 93,
+			"name": "苦难深渊"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名对战中，结束回合时生命值小于或等于10点，完成$q次。",
+					"quota": 10,
+					"statId": 71
+				},
+				{
+					"description": "在拥有15点或以上生命值的情况下赢得$q场排名对战。",
+					"quota": 5,
+					"statId": 72
+				}
+			],
+			"id": 94,
+			"name": "死亡试炼"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "受到疲劳伤害$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 15,
+					"statId": 73
+				},
+				{
+					"description": "在排名对战中受到$q点疲劳伤害。",
+					"quota": 25,
+					"statId": 74
+				}
+			],
+			"id": 95,
+			"name": "命悬一线"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张传说牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 10,
+					"statId": 75
+				},
+				{
+					"description": "在排名对战中使用古神主谋尤格-萨隆。",
+					"quota": 1,
+					"statId": 76
+				}
+			],
+			"id": 96,
+			"name": "尤格-萨隆的祝福"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中拥有恰好7张手牌，完成$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 7,
+					"statId": 77
+				},
+				{
+					"description": "在排名对战中使用$q张黑暗帝国的古神牌。",
+					"quota": 2,
+					"statId": 78
+				}
+			],
+			"id": 97,
+			"name": "七首之神"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张战吼随从牌或地标牌。<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 35,
+					"statId": 79
+				}
+			],
+			"id": 98,
+			"name": "最初的战场"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中消灭$q个随从。<i>（计数加成：鲜血邪魔+2，排名对战+1）</i>",
+					"quota": 50,
+					"statId": 80
+				}
+			],
+			"id": 99,
+			"name": "鲜血邪魔"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在一回合中消耗7点或以上的法力值，完成$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 15,
+					"statId": 81
+				}
+			],
+			"id": 100,
+			"name": "无羁试炼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "摧毁周围的所有事物。\n<i>（在排名对战中摧毁或弃掉$q张牌。）</i>",
+					"quota": 30,
+					"statId": 82
+				}
+			],
+			"id": 101,
+			"name": "无尽之怒"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "消耗$q点法力值用于随从牌上。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 200,
+					"statId": 83
+				}
+			],
+			"id": 102,
+			"name": "献上亚煞极之爪"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "用吸血或剧毒卡牌对敌人造成$q点伤害。\n<i>（计数加成：黑暗帝国+1，武器+1，排名对战+1）</i>",
+					"quota": 40,
+					"statId": 84
+				}
+			],
+			"id": 103,
+			"name": "背刺扎斯拉克斯"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张传说牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "在排名对战中使用亚煞极，泰坦杀神。",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 106,
+			"name": "无羁之怒"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "对战场数",
+					"quota": 3,
+					"statId": 1
+				}
+			],
+			"id": 107,
+			"name": "TLP Test to deeplink event"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在卡牌对战各模式中使用$q张传说牌。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 10,
+					"statId": 86
+				},
+				{
+					"description": "在排名对战中使用亚煞极，泰坦杀神。",
+					"quota": 1,
+					"statId": 87
+				}
+			],
+			"id": 117,
+			"name": "无羁之怒"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名对战中对敌方英雄造成$q点伤害。\n<i>（<b>当前活动：</b>亚煞极之战+4）</i>",
+					"quota": 275,
+					"statId": 146
+				}
+			],
+			"id": 179,
+			"name": "意外来客"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名对战中用武器攻击$q次。\n<i>（<b>当前活动：</b>亚煞极之战+4）</i>",
+					"quota": 30,
+					"statId": 147
+				},
+				{
+					"description": "在排名对战中对敌人造成$q点伤害。\n<i>（<b>当前活动：</b>亚煞极之战+4，武器+2）</i>",
+					"quota": 550,
+					"statId": 148
+				}
+			],
+			"id": 180,
+			"name": "挥动战锤"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "完成$q局2v2乱斗模式对战。\n<i>（计数加成：胜场+1）</i>",
+					"quota": 5,
+					"statId": 149
+				},
+				{
+					"description": "赢得$q场乱斗模式对战。",
+					"quota": 5,
+					"statId": 150
+				}
+			],
+			"id": 181,
+			"name": "守护侧翼"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "将闪电装入瓶中，总计$q次。\n<i>（在排名对战和2v2乱斗中有几率发生。）</i>",
+					"quota": 3,
+					"statId": 151
+				}
+			],
+			"id": 182,
+			"name": "威力火花"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "受到来自古神，自然法术或元素的伤害，总计$q点。\n<i>（亚煞极+3，排名对战+1，乱斗+1）</i>",
+					"quota": 30,
+					"statId": 152
+				}
+			],
+			"id": 183,
+			"name": "七首打击"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名对战或乱斗模式中消灭$q个敌方随从\n<i>（在2v2乱斗中有几率获得计数加成）</i>",
+					"quota": 20,
+					"statId": 153
+				}
+			],
+			"id": 184,
+			"name": "扫荡亚基"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在排名对战或2v2乱斗中用卡牌获得，过载或摧毁$q个法力水晶。",
+					"quota": 15,
+					"statId": 154
+				},
+				{
+					"description": "在同一回合中用武器攻击并摧毁法力水晶，总计$q次。\n<i>（计数加成：排名对战+1，乱斗模式+1）</i>",
+					"quota": 3,
+					"statId": 155
+				}
+			],
+			"id": 185,
+			"name": "科洛米尔重击"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名对战或2v2乱斗中召唤或消灭$q个随从。\n<i>（在一回合中完成多次则有几率计数+1）</i>",
+					"quota": 40,
+					"statId": 156
+				}
+			],
+			"id": 186,
+			"name": "破绽初现"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "<b>合作：</b>在排名对战或2v2乱斗中消灭$q个黑暗帝国古神。<i>（<b>当前活动：</b>亚煞极之战+4，亚煞极+2）</i>",
+					"quota": 8,
+					"statId": 157
+				}
+			],
+			"id": 187,
+			"name": "古神克星"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在一回合中召唤并消灭同一个随从。<i>（<b>要求：</b>黑暗帝国随从。排名对战+1）</i>",
+					"quota": 5,
+					"statId": 158
+				}
+			],
+			"id": 188,
+			"name": "信任之问"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "施放$q个神圣法术。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 25,
+					"statId": 159
+				}
+			],
+			"id": 189,
+			"name": "用圣光驱散腐蚀"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "施放$q个暗影法术。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 25,
+					"statId": 160
+				}
+			],
+			"id": 190,
+			"name": "用暗影操纵腐蚀"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q份亚煞极卷轴。\n<i>（排名对战有几率掉落。）</i>",
+					"quota": 3,
+					"statId": 161
+				}
+			],
+			"id": 191,
+			"name": "亚煞极的秘密"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名对战中发现卡牌并在同一回合使用该牌，总计$q次。",
+					"quota": 4,
+					"statId": 162
+				}
+			],
+			"id": 193,
+			"name": "解译迷途"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "让恩佐斯腐蚀你的心智。\n<i>（进行排名对战 - 遵从恩佐斯的教导，几率会有所提升。）</i>",
+					"quota": 1,
+					"statId": 163
+				},
+				{
+					"description": "触发恩佐斯，梦境之末的技能，总计$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 12,
+					"statId": 164
+				}
+			],
+			"id": 194,
+			"name": "感知：恩佐斯"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "用克苏恩的眼睛来观察。\n<i>（进行排名对战 - 遵从克苏恩的教导，几率会有所提升。）</i>",
+					"quota": 1,
+					"statId": 165
+				},
+				{
+					"description": "触发克苏恩，帝国之眼的技能，总计$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 12,
+					"statId": 166
+				}
+			],
+			"id": 195,
+			"name": "感知：克苏恩"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "在尤格-萨隆的梦境中苏醒。\n<i>（进行排名对战 - 遵从尤格-萨隆的教导，几率会有所提升。）</i>",
+					"quota": 1,
+					"statId": 167
+				},
+				{
+					"description": "触发古神主谋尤格-萨隆的技能，总计$q次。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 12,
+					"statId": 168
+				}
+			],
+			"id": 196,
+			"name": "感知：尤格-萨隆"
+		},
+		{
+			"goalRule": "any",
+			"goals": [
+				{
+					"description": "发现$q张黑暗帝国卡牌。\n<i>（计数加成：地标+1，排名对战+1）</i>",
+					"quota": 6,
+					"statId": 169
+				},
+				{
+					"description": "使用$q张拼装随从牌。\n<i>（计数加成：排名对战+1）</i>",
+					"quota": 5,
+					"statId": 170
+				}
+			],
+			"id": 197,
+			"name": "心灵地图"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "消耗$q点法力值用于地标牌上。\n<i>（计数加成：黑暗帝国+1，排名对战+1）</i>",
+					"quota": 15,
+					"statId": 171
+				}
+			],
+			"id": 198,
+			"name": "亚煞极的神坛"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "对敌人造成刚好消灭目标的伤害，总计$q次。<i>（仅限卡牌对战各模式，排名对战+1）</i>",
+					"quota": 5,
+					"statId": 172
+				}
+			],
+			"id": 199,
+			"name": "水晶毁灭者"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "收集$q份未腐之石。\n<i>（排名对战有几率掉落。）</i>",
+					"quota": 3,
+					"statId": 173
+				}
+			],
+			"id": 200,
+			"name": "米米尔隆的计划"
+		},
+		{
+			"goalRule": "all",
+			"goals": [
+				{
+					"description": "在排名对战中发现$q张传说牌。\n<i>（计数加成：亚煞极+4，黑暗帝国+1）</i>",
+					"quota": 12,
+					"statId": 174
+				}
+			],
+			"id": 201,
+			"name": "亚煞极的遗骸"
+		}
+	],
 	"quests": [
 		{
 			"description": "每日任务1的目标。",
