@@ -9771,7 +9771,8 @@
 		"text": "Si tienes un arma, le otorga +1/+1. Si no, equipa un arma 1/3.",
 		"flavor": "Eso valdrá unos 50 DKP.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Matt Cavotta",
 		"counterpartCards": [
@@ -10444,7 +10445,8 @@
 		"flavor": "¡Es una orca asesina!",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Samwise",
 		"counterpartCards": [
@@ -15183,7 +15185,9 @@
 		"flavor": "¡UN GNOMO INSIGNIFICANTE! ¡¡¡TU ARROGANCIA SERÁ TU PERDICIÓN!!!",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -17642,7 +17646,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"assembleHalves": {
@@ -34167,7 +34173,8 @@
 		"text": "Invoca a tres reclutas Mano de Plata {0}.\nEquipa un arma 1/4.",
 		"flavor": "«¡Yo preparo los tentempiés y tú el guacamole!». - El grito de batalla más temido de los Reinos del Este.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"counterpartCards": [
@@ -37366,7 +37373,8 @@
 		"flavor": "PREPARANDO SERVOMECANISMOS DE JUERGA PARA DESPLIEGUE INMEDIATO.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Jomaro Kindred",
 		"audio2": {
@@ -44192,7 +44200,8 @@
 		"cost": 1,
 		"text": "[x]Te equipas con un arma\nque crece a medida que\ntu oponente juega cartas.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -46436,7 +46445,8 @@
 		"set": "Brm",
 		"text": "[x]Te equipas con un arma\nque crece a medida que\ntu oponente juega cartas.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -53865,9 +53875,6 @@
 		"set": "Legacy",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"counterpartCards": [
 			2743,
 			68507
@@ -70835,7 +70842,8 @@
 		"flavor": "El mejor amigo de Garrosh. Es verdad. Compruébalo.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "E. Guiton & Nutchapol",
 		"audio2": {
@@ -73757,7 +73765,9 @@
 		"text": "<b>Grito de batalla:</b> Equipa un gancho oxidado 1/3.",
 		"flavor": "Odia cuando N'Zoth grita «¡Arr, grumete!», pero no puede hacer mucho al respecto.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Paul Mafayon",
 		"availableAsSignature": true,
@@ -76412,7 +76422,9 @@
 		"health": 3,
 		"text": "<b>Grito de batalla:</b> Equipa una hojarruna enorme 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -82876,7 +82888,8 @@
 		"text": "<b>Último aliento:</b> Añade un arma 3/2 a tu mano.",
 		"flavor": "En la disposición correcta, el tenedor letal va a la <i>izquierda</i> del tenedor de ensalada, pero <i>a la derecha</i> del tenedor de mesa.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Konstantin Turovec",
 		"relatedCardDbfIds": [
@@ -83123,7 +83136,9 @@
 		"text": "<b>Grito de batalla:</b> Te equipas con Atiesh, gran báculo del Guardián.",
 		"flavor": "¡Si la fiesta te parece buena ahora, espera a que invite a los orcos!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "James Ryman",
 		"relatedCardDbfIds": [
@@ -100920,6 +100935,9 @@
 		"durability": 1,
 		"text": "Cuando está en tu mano, se transforma en un arma nueva que cambia cada turno.",
 		"flavor": "¡Es una espada! ¡Es un cuchillo! ¡Es una sombrilla de cóctel!",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"artist": "James Ryman"
 	},
 	{
@@ -117377,7 +117395,8 @@
 		"flavor": "«Adelante. ¡Confiesa! En otro tiempo fui un mero sirviente de la Luz. Ahora yo soy el juez».",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -118277,7 +118296,9 @@
 		"text": "<b>Grito de batalla</b>: Equipa\nuna Agonía de Sombras 4/3\nque también inflige daño a los esbirros adyacentes.",
 		"flavor": "«¿Osas desafiarme? ¡Ven! Cuando exhales tu último aliento, me pertenecerás».",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -124662,7 +124683,8 @@
 		"text": "Obtienes 5 p. de armadura. Equipa un arma 5/2.",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -126884,9 +126906,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -129099,7 +129118,11 @@
 			"NEUTRAL"
 		],
 		"set": "Lootapalooza",
-		"text": "+4/+2. <b>Último aliento:</b> Equipa un Val'anyr 4/2."
+		"text": "+4/+2. <b>Último aliento:</b> Equipa un Val'anyr 4/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 46263,
@@ -137758,7 +137781,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Descubres</b> un arma legendaria y te la equipas.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 229
@@ -146048,6 +146072,10 @@
 		"cost": 2,
 		"text": "[x]Cada jugador equipa\nun arma 2/3 y obtiene\n6 p. de armadura.",
 		"flavor": "A Harrison Jones lo echaron de este proyecto.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "J. Paick & K. Turovec",
 		"relatedCardDbfIds": [
 			49473
@@ -146799,7 +146827,9 @@
 		"text": "<b>Pasivo</b>\nCada vez que se destruye tu arma, equipa un arma aleatoria.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Daria Tuzova",
 		"hideStats": true
@@ -159678,7 +159708,8 @@
 		"cost": 2,
 		"text": "<b>Descubre</b> una de las armas de Tess y te la equipa. Devuelve esta carta a tu mano.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			48452,
@@ -173277,7 +173308,8 @@
 		"flavor": "Es que Thrall no quiso <i>prestarle</i> el Martillo maldito.",
 		"mechanics": [
 			"DISCOVER",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		],
 		"artist": "L. Lullabi & K. Turovec"
 	},
@@ -183133,7 +183165,9 @@
 		"text": "[x]<b>Grito de batalla:</b>\nEquipa a Thori'dal,\nla furia de las estrellas.",
 		"flavor": "Las cosas buenas siempre vienen de tres en tres, como las hermanas Brisaveloz o las flechas que dispara Thori'dal.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "James Ryman",
 		"relatedCardDbfIds": [
@@ -184254,7 +184288,9 @@
 		"armor": 0,
 		"text": "<b>Grito de batalla:</b> Equipa\nuna Agonía de Sombras, 4/3\nque también inflige daño a los esbirros adyacentes.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -184531,7 +184567,8 @@
 		"text": "<b>Grito de batalla:</b>\nEquipa un arma 5/3\ncon <b>Robo de vida</b>.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -204350,6 +204387,9 @@
 		"cost": 3,
 		"text": "Añade a tu mano una bestia, un <b>secreto</b>\ny un arma aleatorios de cazador.",
 		"flavor": "¡Es una trampa!",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"referencedTags": [
 			"SECRET"
@@ -212610,6 +212650,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "Te equipas con\nuna hoja 3/2\ncon <b>Inmune</b> al atacar.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Konstantin Turovec",
 		"referencedTags": [
 			"IMMUNE"
@@ -214202,6 +214246,10 @@
 		"spellSchool": "SHADOW",
 		"text": "Cada jugador equipa\nun cuchillo 2/2\ncon <b>Veneno</b>.",
 		"flavor": "No lleves una vela a una pelea de cuchillos.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Matt Dixon",
 		"referencedTags": [
 			"POISONOUS"
@@ -214361,7 +214409,9 @@
 		"armor": 10,
 		"text": "<b>Grito de batalla:</b> Equipa\nuna Agonía de Sombras, 4/3\nque también inflige daño a los esbirros adyacentes.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -215219,7 +215269,8 @@
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
 			"HIDE_STATS",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -223442,7 +223493,9 @@
 		"text": "[x]<b>Grito de batalla:</b> Si tu mazo\nno tiene cartas neutrales,\nequipa un campeón\nde veraplata 4/2.",
 		"flavor": "Afiliado del Club de Paladines Exclusivo para Paladines.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Anton Zemskov",
 		"relatedCardDbfIds": [
@@ -226234,7 +226287,8 @@
 		"text": "[x]<b>Grito de batalla:</b> Equipa\nuna de tus armas destruidas.",
 		"flavor": "Nada mejor tras una dura jornada de saqueo que descansar sobre una montaña de monedas de oro.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "A. J. Nazzaro",
 		"audio2": {
@@ -238807,7 +238861,8 @@
 		"text": "Equipa un arma 1/4.\nCambia la salud\nde todos los esbirros enemigos a 1 p.",
 		"flavor": "«¡Yo imparto justicia de libro!».",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Wayne Wu",
 		"relatedCardDbfIds": [
@@ -240508,6 +240563,10 @@
 		"health": 2,
 		"text": "[x]En <b>Letargo</b> durante 2\nturnos. Cuando despierta,\nequipa un hacha 3/2.",
 		"flavor": "Hacha de guerra ígnea enviada directamente de fábrica. El pedido llegará en dos turnos.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Ivan Fomin",
 		"referencedTags": [
 			"DORMANT"
@@ -246561,7 +246620,8 @@
 		"mechanics": [
 			"HIDE_STATS",
 			"TRIGGER_VISUAL",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -251875,6 +251935,8 @@
 		"text": "<b>Grito de batalla:</b> Invoca a cuatro demonios aleatorios. Equipa una garra 5/2.",
 		"mechanics": [
 			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON",
 			"SUMMONS_DEMON"
 		],
 		"tags": {
@@ -254629,7 +254691,9 @@
 		"armor": 5,
 		"text": "<b>Grito de batalla:</b> Roba 4 esbirros. Les otorga +4/+4. Equipa una garra 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55805
@@ -255579,7 +255643,9 @@
 		"armor": 5,
 		"text": "<b>Grito de batalla:</b> Destruye a cuatro esbirros enemigos aleatorios. Equipa una garra 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55810
@@ -256206,7 +256272,9 @@
 		"armor": 5,
 		"text": "<b>Grito de batalla:</b>\nRoba 4 cartas.\nCuestan (0) cristales.\nEquipa una garra 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55806
@@ -257550,7 +257618,9 @@
 		"armor": 5,
 		"text": "[x]<b>Grito de batalla:</b> Invoca\ndos tormentas 8/8\ncon <b>Embestir</b>. Equipa\nuna garra 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55808
@@ -261406,7 +261476,8 @@
 		"cost": 2,
 		"text": "Equipa un arma aleatoria y establece su durabilidad en 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -266250,7 +266321,8 @@
 		"text": "[x]Te equipas con un arma\naleatoria. Si ya tienes una,\nle otorga +1 p. de ataque.",
 		"mechanics": [
 			"AI_MUST_PLAY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -269985,6 +270057,9 @@
 		"set": "Uldum",
 		"cost": 1,
 		"text": "<b>Descubre</b> un arma de cualquier clase. La añade a tu mazo de aventura con +2/+2.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DISCOVER"
 		]
@@ -302018,7 +302093,8 @@
 			"OUTCAST",
 			"RUSH",
 			"WINDFURY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -319441,7 +319517,9 @@
 		"flavor": "¿Qué si es un tío duro? ¡Se traga sables para desayunar! Y ni siquiera les pone leche.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Sass",
 		"counterpartCards": [
@@ -331966,7 +332044,8 @@
 		"health": 2,
 		"text": "[x]<b>Grito de batalla:</b> Añade\nun arma aleatoria\na tu mano.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -335638,6 +335717,7 @@
 		"text": "Añade a tu mano un esbirro, un hechizo\ny un arma aleatorios\nde guerrero.",
 		"flavor": "Mucho más ordenado que el trastero de Illidan.",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Jason Kang",
@@ -338524,7 +338604,8 @@
 		"flavor": "Está bien para un rato, pero luego te acaba cargando.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ware Lee",
 		"referencedTags": [
@@ -349024,7 +349105,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"FRENZY",
-			"GIVES_ARMOR"
+			"GIVES_ARMOR",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Daren Bader",
 		"relatedCardDbfIds": [
@@ -361457,7 +361540,9 @@
 		"flavor": "La fe no se pierde, solo se transforma.",
 		"mechanics": [
 			"QUESTLINE",
-			"QUESTLINE_PART"
+			"QUESTLINE_PART",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ursula Dorada",
 		"questRewardDbfId": 64309,
@@ -364958,7 +365043,8 @@
 		"text": "<b>Grito de batalla:</b> Equipa\nun arma aleatoria.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -371159,7 +371245,8 @@
 		"text": "<b>Descubre</b> un <b>secreto</b>, un arma o un esbirro con <b>Escudo divino</b>.",
 		"flavor": "Con la garantía de que no encontrarás muñecas embrujadas, anillos malditos ni hojarrunas corruptas. Si no, te devolvemos el dinero.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Akkapoj T.",
 		"referencedTags": [
@@ -371873,7 +371960,9 @@
 		"faction": "NEUTRAL",
 		"text": "Te equipas con una daga 1/2.\n<b>Combo:</b> Te equipas con una daga 2/2 en su lugar.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -373974,7 +374063,9 @@
 		"text": "[x]<b>Último aliento:</b> Si han muerto\n10 de tus jabalíes de Elwynn\ndurante la partida, equipa una\nEspada de las mil verdades 15/3.\n<i>(0/10)</i>",
 		"flavor": "No te quejes, que el requisito original eran trece mil y pico jabalíes.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Todd Harris",
 		"relatedCardDbfIds": [
@@ -387197,6 +387288,10 @@
 		"cost": 4,
 		"faction": "NEUTRAL",
 		"text": "[x]Te equipas con un martillo 3/4\nque otorga <b>Provocar</b> y <b>Escudo\ndivino</b> a un esbirro amistoso\ndespués de atacar.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -387215,6 +387310,10 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "[x]Te equipas con un martillo 3/4\nque otorga <b>Provocar</b> y <b>Escudo\ndivino</b> a un esbirro amistoso\ndespués de atacar.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -389677,7 +389776,9 @@
 		"text": "<b>Pasivo</b>\nCada vez que se destruye\ntu arma, equipa un arma\naleatoria del mismo coste.\nLe otorga +1 p. de ataque.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -390257,7 +390358,9 @@
 		"flavor": "Para sorpresa de nadie, el «marisco sorpresa» de Cocinitas no convenció.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"LIFESTEAL"
+			"LIFESTEAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ivan Fomin",
 		"relatedCardDbfIds": [
@@ -398708,7 +398811,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -398813,7 +398918,8 @@
 		"cost": 5,
 		"text": "Equipa un arma 1/4.\nCambia la salud\nde todos los esbirros enemigos a 1 p.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -399146,7 +399252,9 @@
 		"health": 2,
 		"text": "[x]<b>Grito de batalla:</b> Si tu mazo\nno tiene cartas neutrales,\nequipa un Campeón\nde veraplata 4/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -401542,7 +401650,9 @@
 		"text": "<b>Grito de batalla:</b> Equipa una Fuerza imparable 5/2.",
 		"flavor": "Rokara, fuerte y testaruda como en su primer día en la Horda, empuñaba ahora un arma a la altura de su tenacidad.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 66877
@@ -403128,9 +403238,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -404674,7 +404781,9 @@
 		"flavor": "Su fe, inquebrantable. Su escudo, inamovible. Sus enemigos, irredimibles.",
 		"mechanics": [
 			"BATTLECRY",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 67041
@@ -417022,7 +417131,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Te equipas con\nun hacha 3/1."
+		"text": "Te equipas con\nun hacha 3/1.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67672,
@@ -417203,7 +417316,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Te equipas con\nun hacha 4/2."
+		"text": "Te equipas con\nun hacha 4/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67691,
@@ -417608,7 +417725,8 @@
 		"flavor": "Los orcos no dicen adiós.",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -434946,9 +435064,6 @@
 		"set": "Vanilla",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"counterpartCards": [
 			2743,
 			68507
@@ -440227,7 +440342,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"assembleHalves": {
@@ -441482,7 +441599,9 @@
 		"flavor": "¡UN GNOMO INSIGNIFICANTE! ¡¡¡TU ARROGANCIA SERÁ TU PERDICIÓN!!!",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -444805,7 +444924,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "BEAST",
@@ -454327,7 +454446,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"counterpartCards": [
@@ -454673,7 +454794,8 @@
 		"flavor": "¡Es una orca asesina!",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Samwise",
 		"counterpartCards": [
@@ -454959,7 +455081,8 @@
 		"text": "Si tienes un arma, le otorga +1/+1. Si no, equipa un arma 1/3.",
 		"flavor": "Eso valdrá unos 50 DKP.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Matt Cavotta",
 		"counterpartCards": [
@@ -490388,7 +490511,8 @@
 			"TRIGGER_VISUAL",
 			"UNTOUCHABLE",
 			"DEAL_DAMAGE",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Jun Yan",
 		"hideStats": true,
@@ -507286,7 +507410,9 @@
 		"text": "[x]<b>Embestir</b>\n<b>Último aliento:</b> Equipa\nuna pinza 2/1.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -536213,7 +536339,11 @@
 		],
 		"set": "The_barrens",
 		"cost": 3,
-		"text": "Te equipas con Atiesh."
+		"text": "Te equipas con Atiesh.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 73931,
@@ -542745,7 +542875,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "[x]Te equipas con\nuna guja 2/2.\n(Mejora con cada uso\nhasta que se rompe)."
+		"text": "[x]Te equipas con\nuna guja 2/2.\n(Mejora con cada uso\nhasta que se rompe).",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74780,
@@ -542760,7 +542894,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "[x]Te equipas con\nuna guja 3/2.\n(Mejora con cada uso\nhasta que se rompe)."
+		"text": "[x]Te equipas con\nuna guja 3/2.\n(Mejora con cada uso\nhasta que se rompe).",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74781,
@@ -542775,7 +542913,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "[x]Te equipas con\nuna guja 4/2.\n(Mejora con cada uso\nhasta que se rompe)."
+		"text": "[x]Te equipas con\nuna guja 4/2.\n(Mejora con cada uso\nhasta que se rompe).",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74782,
@@ -542790,7 +542932,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "[x]Te equipas con\nuna guja 5/2.\n(Mejora con cada uso\nhasta que se rompe)."
+		"text": "[x]Te equipas con\nuna guja 5/2.\n(Mejora con cada uso\nhasta que se rompe).",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74783,
@@ -558374,7 +558520,8 @@
 		"flavor": "Todas las fiestas deberían ser fiestas de disfraces.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Caroline Gariba",
 		"counterpartCards": [
@@ -571851,7 +571998,8 @@
 		"mechanics": [
 			"DISCOVER",
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -571987,7 +572135,10 @@
 		],
 		"set": "Tb",
 		"faction": "NEUTRAL",
-		"text": "En tu primer turno, <b>Descubres</b> un arma <b>legendaria</b>. Cuesta\n(3) cristales menos."
+		"text": "En tu primer turno, <b>Descubres</b> un arma <b>legendaria</b>. Cuesta\n(3) cristales menos.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 76550,
@@ -593249,7 +593400,9 @@
 		"text": "[x]<b>Grito de batalla:</b> Equipa una\ndaga 1/3. <i>(+1 p. de ataque por\ncada carta adicional que hayas\n jugado este turno, ¡hasta 10 p.!)</i>.",
 		"flavor": "Queríamos crear un esbirro legendario de pícaro que fuera La Luna, pero cierta persona tuvo que ponerse en medio de la foto…",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -595382,7 +595535,8 @@
 		"flavor": "¿Fue la tubería de plomo, el candelabro… o la espada sintiente, trastornada y con sed de sangre?",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"counterpartCards": [
@@ -611797,7 +611951,8 @@
 		"text": "Después de que tu héroe ataque y mate a un esbirro, obtienes 2 <b>cadáveres</b>.",
 		"flavor": "¡Oferta: 2x1!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"counterpartCards": [
@@ -612059,7 +612214,8 @@
 		"text": "[x]Inflige $3 p. de daño a\nun esbirro. Si muere,\nobtienes un <b>cadáver</b>.",
 		"flavor": "El amor duele.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"counterpartCards": [
@@ -612188,6 +612344,9 @@
 		},
 		"text": "Obtienes 4 <b>cadáveres</b>.\nMete cuatro cajas en tu mazo\nque invocan a un\nno-muerto 2/2 al robarlas.",
 		"flavor": "Ah, ignora el olor. ¡Solo es añejo!",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"artist": "Arthur Gimaldinov",
 		"counterpartCards": [
 			78335,
@@ -614199,6 +614358,10 @@
 		"attack": 5,
 		"health": 4,
 		"text": "[x]En <b>Letargo</b> durante 3 turnos.\nCuando despierta, te equipas\ncon un gran arco 4/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Melvin Chan",
 		"referencedTags": [
 			"DORMANT"
@@ -615239,7 +615402,11 @@
 		],
 		"set": "Stormwind",
 		"cost": 2,
-		"text": "Te equipas con\nuna daga 1/2."
+		"text": "Te equipas con\nuna daga 1/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 78447,
@@ -616596,7 +616763,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"text": "+1/+1 y <b>Esquivo</b>."
 	},
 	{
@@ -616761,7 +616928,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -617297,9 +617464,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -617628,7 +617792,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"attack": 1,
 		"health": 1,
@@ -621317,7 +621481,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "UNDEAD",
 		"races": [
@@ -641402,7 +641566,8 @@
 		"text": "[x]<b>Grito de batalla:</b> Tritura\na un esbirro aleatorio\nde tu mazo para obtener\n4 <b>cadáveres</b>.",
 		"flavor": "Después de que la Horda y la Alianza asediaran la Ciudadela de la Corona de Hielo, se las llevaron para aprovecharlas en las carnicerías.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "David Kang",
 		"referencedTags": [
@@ -641660,9 +641825,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -649960,7 +650122,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -654166,7 +654328,8 @@
 		"text": "<b>Grito de batalla:</b>\nObtienes un <b>cadáver</b>.",
 		"flavor": "Pa la saca.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "MAR Studio",
 		"referencedTags": [
@@ -657890,6 +658053,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Te equipas con\nuna daga 1/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657908,6 +658075,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Te equipas con\nuna daga 1/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657926,6 +658097,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Te equipas con\nuna daga 2/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657944,6 +658119,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Te equipas con\nuna daga 2/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -658027,7 +658206,11 @@
 		"set": "Stormwind",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Te equipas con\nuna daga 2/2."
+		"text": "Te equipas con\nuna daga 2/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 80928,
@@ -659301,7 +659484,8 @@
 		"cost": 2,
 		"text": "[x]Te equipas con\nun arma de guerrero.\nCambia cada turno.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -662553,7 +662737,8 @@
 		"text": "[x]<b>Grito de batalla:</b> Destruye\nal resto de esbirros.\nObtienes un <b>cadáver</b> por cada\nenemigo destruido.",
 		"flavor": "¿Queréis ver a la destrucción en persona? ¡Aquí está, en su forma no-muerta, el único e inimitable Robaalmas!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"counterpartCards": [
@@ -664326,7 +664511,8 @@
 		"text": "<b>Descubres</b> un arma y te la equipas. Después, destruye a todos los esbirros. <b>Aliado:</b> Guerrero.",
 		"flavor": "Le dijeron que depusiera el martillo. Craso error.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"ALLIED"
@@ -675153,7 +675339,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "ELEMENTAL",
 		"races": [
@@ -688823,9 +689009,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -696851,6 +697034,10 @@
 		"spellSchool": "FIRE",
 		"text": "[x]Equipa una espada 4/2.\nOtorga +4/+2 a un esbirro\naleatorio de tu mano.",
 		"flavor": "Es muy fácil: lo tiras al sol y ya.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"relatedCardDbfIds": [
 			86415
@@ -707883,9 +708070,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nEquipa un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -709635,7 +709819,8 @@
 		"cost": 2,
 		"text": "Equípate con un arma aleatoria de tu clase y establece su durabilidad en 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -716718,7 +716903,9 @@
 		"text": "[x]<b>Embestir</b>\n<b>Último aliento:</b> Equipa\nuna pinza 2/1.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -735290,7 +735477,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -742069,7 +742256,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"text": "<b>Este hechizo\nse lanza al robarlo.</b>\nInvoca a una campesina\nno-muerta 2/2.",
 		"mechanics": [
@@ -753368,6 +753555,7 @@
 		"text": "Añade a tu mano un esbirro, un hechizo\ny un arma aleatorios\nde guerrero.",
 		"flavor": "Mucho más ordenado que el trastero de Illidan.",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Jason Kang",
@@ -766523,7 +766711,9 @@
 		"text": "[x]Cada vez que tu arma\nse destruye, te equipas con\nun arma de cazador de\ndemonios aleatoria.",
 		"flavor": "No es guitarra, sino percusionista.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Juan Calle",
 		"audio2": {
@@ -770359,7 +770549,9 @@
 		"text": "[x]<b>Grito de batalla:</b> Ambos\njugadores se equipan con un\nmicrófono 1/2. ¡El de tu\noponente aumenta en 1 p.\ntodo el daño que reciba!",
 		"flavor": "Si esto es lo que va a traer consigo la revolución de las máquinas, ¡contad conmigo!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mooncolony",
 		"availableAsSignature": true,
@@ -782195,7 +782387,8 @@
 		"text": "<b>Último aliento:</b>\n<b>Descubre</b> un arma.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -787347,7 +787540,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 3,
 		"race": "UNDEAD",
 		"races": [
@@ -806165,7 +806358,9 @@
 		"text": "<b>Último aliento:</b>\nTe equipas con unas alas de hacha glacial 2/3.",
 		"flavor": "¿Qué es mejor que un arma de runas gigante?",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			92738,
@@ -806511,6 +806706,9 @@
 		"cost": 3,
 		"text": "[x]Obtén 1<b> cadáveres</b>, destruye\na 1 esbirros enemigos\ny roba 1 cartas.\n<i>(Mejora durante la incursión)</i>.",
 		"flavor": "Scarlet había formado parte de la Plaga y conocía sus debilidades.",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
 		},
@@ -808656,6 +808854,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Obtienes un <b>cadáver</b>. Roba una carta.",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"referencedTags": [
 			"CORPSE"
 		]
@@ -843835,7 +844036,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -843892,7 +844093,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -843949,7 +844150,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -844003,7 +844204,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"attack": 1,
@@ -844069,7 +844270,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"attack": 4,
@@ -844124,7 +844325,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "BEAST",
@@ -844194,7 +844395,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -844255,7 +844456,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "FROST",
@@ -844285,7 +844486,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -844340,7 +844541,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 2,
@@ -844369,7 +844570,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844428,7 +844629,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 10,
 		"health": 30,
@@ -844579,7 +844780,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "BEAST",
@@ -844633,7 +844834,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844693,7 +844894,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844765,7 +844966,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"race": "DRAGON",
@@ -844820,7 +845021,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -844896,7 +845097,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"spellSchool": "FROST",
@@ -844925,7 +845126,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "[x]Obtienes 10 p. de armadura.\nReduce en (2) cristales\nel coste de los esbirros\nen la mano de tu oponente.",
@@ -844950,7 +845151,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "MURLOC",
@@ -845011,7 +845212,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845086,7 +845287,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845143,7 +845344,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 3,
@@ -845215,7 +845416,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "BEAST",
@@ -845273,7 +845474,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845351,7 +845552,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -845380,7 +845581,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845435,7 +845636,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -845461,7 +845662,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "Mete una copia de tu mano en tu mazo.",
@@ -845492,7 +845693,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "MURLOC",
@@ -845547,7 +845748,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -845616,7 +845817,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845673,7 +845874,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845733,7 +845934,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"health": 30,
@@ -845927,7 +846128,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"spellSchool": "HOLY",
@@ -846012,7 +846213,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -846038,7 +846239,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -846107,7 +846308,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 1,
 		"text": "[x]Lanza tu arma a un esbirro.\nInflige su daño y luego\nvuelve a tu mano.",
@@ -846132,7 +846333,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 2,
@@ -846232,7 +846433,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"attack": 1,
@@ -846291,7 +846492,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"spellSchool": "SHADOW",
@@ -846318,7 +846519,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "SHADOW",
@@ -846347,7 +846548,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "BEAST",
@@ -846402,7 +846603,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -846459,7 +846660,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -846521,7 +846722,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"text": "Roba 2 armas\nde tu mazo.",
@@ -846552,7 +846753,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -846706,7 +846907,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -846732,7 +846933,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -846786,7 +846987,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -846844,7 +847045,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 8,
 		"spellSchool": "FROST",
@@ -846879,7 +847080,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"text": "[x]Otorga a tu héroe\n+3 p. de ataque este turno.\nAdemás, obtiene\n3 p. de armadura.",
@@ -846973,7 +847174,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "ELEMENTAL",
@@ -847028,7 +847229,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -847093,7 +847294,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -847144,7 +847345,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "DEMON",
@@ -847199,7 +847400,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -847256,7 +847457,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 4,
@@ -847324,7 +847525,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 1,
@@ -847354,7 +847555,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -847377,7 +847578,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"race": "ELEMENTAL",
@@ -847431,7 +847632,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -847485,7 +847686,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"faction": "NEUTRAL",
@@ -847512,7 +847713,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"attack": 1,
@@ -847542,7 +847743,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -847601,7 +847802,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"health": 30,
@@ -847759,7 +847960,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "MECH",
@@ -847867,7 +848068,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 4,
@@ -847925,7 +848126,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 4,
@@ -847991,7 +848192,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -848052,7 +848253,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"attack": 5,
@@ -848102,7 +848303,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 3,
@@ -848220,7 +848421,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "PIRATE",
@@ -848275,7 +848476,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"text": "[x]Activa el <b>Último aliento</b>\nde un esbirro amistoso.",
@@ -848312,7 +848513,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -848371,7 +848572,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -848433,7 +848634,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848496,7 +848697,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848558,7 +848759,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848619,7 +848820,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "Roba una carta.\nSi tiene <b>Último aliento</b>,\nse vuelve a lanzar\nel hechizo.",
@@ -848644,7 +848845,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -848706,7 +848907,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848760,7 +848961,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -848817,7 +849018,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "DRAENEI",
@@ -848880,7 +849081,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
@@ -848888,7 +849089,9 @@
 		"text": "[x]<b>Grito de batalla:</b> Equipa\nuna Agonía de Sombras 4/3\nque también inflige daño a\nlos esbirros adyacentes.",
 		"flavor": "«¿Osas desafiarme? ¡Ven! Cuando exhales tu último aliento, me pertenecerás».",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -849112,7 +849315,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 7,
 		"spellSchool": "SHADOW",
@@ -849138,7 +849341,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 3,
@@ -849168,7 +849371,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
@@ -849315,7 +849518,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -849384,7 +849587,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -849408,7 +849611,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "DRAGON",
@@ -849471,7 +849674,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -849546,7 +849749,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849650,7 +849853,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 11,
 		"race": "ELEMENTAL",
@@ -849704,7 +849907,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849770,7 +849973,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849824,7 +850027,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -849851,7 +850054,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"spellSchool": "NATURE",
@@ -849883,7 +850086,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -849939,7 +850142,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"attack": 2,
@@ -849992,7 +850195,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -850046,7 +850249,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -850101,7 +850304,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -850162,7 +850365,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"health": 30,
@@ -850309,7 +850512,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -850379,7 +850582,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -850436,7 +850639,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "NATURE",
@@ -850492,7 +850695,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -850518,7 +850721,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -850578,7 +850781,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 10,
 		"text": "[x]Inflige $5 p. de daño.\nRoba 5 cartas.\nObtienes 5 p. de armadura.\nInvoca a un necrófago 5/5.",
@@ -850610,7 +850813,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -850636,7 +850839,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -850645,7 +850848,8 @@
 		"flavor": "«Adelante. ¡Confiesa! En otro tiempo fui un mero sirviente de la Luz. Ahora yo soy el juez».",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -850792,7 +850996,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -850943,7 +851147,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -851004,7 +851208,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -851068,7 +851272,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "<b>Secreto:</b> Cuando uno de tus esbirros vaya\na recibir un ataque, invoca\nuna cobra 2/3 con <b>Veneno</b>.",
@@ -851099,7 +851303,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 2,
@@ -851165,7 +851369,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -851226,7 +851430,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -851258,7 +851462,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -851312,7 +851516,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -868507,7 +868711,8 @@
 		"text": "Invoca a tres reclutas Mano de Plata {0}.\nEquipa un arma 1/4.",
 		"flavor": "«¡Yo preparo los tentempiés y tú el guacamole!». - El grito de batalla más temido de los Reinos del Este.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"counterpartCards": [
@@ -877875,7 +878080,9 @@
 		"flavor": "Antiguo teniente de confianza de Sargeras, Aggramar le ayudó a combatir las legiones demoníacas en numerosos mundos antes de que cayera víctima de la corrupción.",
 		"mechanics": [
 			"BATTLECRY",
-			"TITAN"
+			"TITAN",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsDiamond": true,
@@ -879511,7 +879718,8 @@
 		"flavor": "Mmm, la barra de glifos está por los suelos. Será mejor repostar en el próximo pueblo.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Alex Stone",
 		"audio2": {
@@ -896758,7 +896966,8 @@
 		"text": "<b>Pasivo</b>\nTras la primera vez que\nobtienes un <b>cadáver</b>\nen un turno, obtienes\n1 <b>cadáver</b> adicional.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATE_CORPSE"
 		],
 		"hideStats": true,
 		"referencedTags": [
@@ -899030,7 +899239,8 @@
 		"text": "<b>Grito de batalla:</b> Si has <b>Forjado</b> una carta en esta partida, crea un arma personalizada.",
 		"flavor": "¿Una llama eterna? ¡¿Y tiene 4 p. de salud?!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
@@ -911239,7 +911449,8 @@
 		"flavor": "Si hay algo que necesitan las Tierras Inhóspitas, ¡es el poder de las ranas!",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Juan Calle",
 		"availableAsDiamond": true,
@@ -917034,7 +917245,8 @@
 		"mechanics": [
 			"TRIGGER_VISUAL",
 			"END_OF_TURN",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Jakub Kasper",
 		"referencedTags": [
@@ -918229,7 +918441,8 @@
 		"text": "<b>Grito de batalla:</b>\nObtienes un <b>cadáver</b>.",
 		"flavor": "Pa la saca.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "MAR Studio",
 		"referencedTags": [
@@ -918926,7 +919139,8 @@
 		"text": "Después de que tu héroe ataque y mate a un esbirro, obtienes 2 <b>cadáveres</b>.",
 		"flavor": "¡Oferta: 2x1!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"referencedTags": [
@@ -919430,7 +919644,8 @@
 		"text": "[x]Inflige $3 p. de daño a\nun esbirro. Si muere,\nobtienes un <b>cadáver</b>.",
 		"flavor": "El amor duele.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"otherTags": [
@@ -919902,7 +920117,8 @@
 		"text": "[x]<b>Grito de batalla:</b> Destruye\nal resto de esbirros.\nObtienes un <b>cadáver</b> por cada\nenemigo destruido.",
 		"flavor": "¿Queréis ver a la destrucción en persona? ¡Aquí está, en su forma no-muerta, el único e inimitable Robaalmas!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"referencedTags": [
@@ -920089,7 +920305,8 @@
 		"text": "Invoca a tres reclutas Mano de Plata {0}.\nEquipa un arma 1/4.",
 		"flavor": "«¡Yo preparo los tentempiés y tú el guacamole!». - El grito de batalla más temido de los Reinos del Este.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"otherTags": [
@@ -920846,7 +921063,8 @@
 		"text": "[x]<b>Grito de batalla:</b> Tritura\na un esbirro aleatorio\nde tu mazo para obtener\n3 <b>cadáveres</b>.",
 		"flavor": "Después de que la Horda y la Alianza asediaran la Ciudadela de la Corona de Hielo, se las llevaron para aprovecharlas en las carnicerías.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "David Kang",
 		"referencedTags": [
@@ -926236,7 +926454,8 @@
 		"flavor": "«Lo siento, esquirol. Estoy trabajando».",
 		"mechanics": [
 			"DISCOVER",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Hideaki Takamura",
 		"referencedTags": [
@@ -941310,9 +941529,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -946667,7 +946883,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"FORGED",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Kevin Sidharta",
 		"referencedTags": [
@@ -950878,7 +951095,9 @@
 		"flavor": "¿Qué si es un tío duro? ¡Se traga sables para desayunar! Y ni siquiera les pone leche.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Sass",
 		"counterpartCards": [
@@ -984352,9 +984571,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un\narma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -991577,9 +991793,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un\narma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -999954,7 +1000167,8 @@
 		"text": "<b>Descubre</b> un arma de paladín del pasado. Le otorga +1/+1.",
 		"flavor": "¿Necesitas resarcirte tras la muerte de tu personaje hardcore de WoW en los Páramos de Poniente? ¡Ven p'acá!",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "L. Lullabi & K. Turovec"
 	},
@@ -1033250,7 +1033464,9 @@
 		"text": "<b>Grito de batalla:</b>\n¡Te equipas con una Esfera sabia 0/6 que lanza útiles hechizos de mago!",
 		"flavor": "Esferita, esferita mágica: ¿quién es el mago de cabellos plateados más listo, más alto y más guapo de este reino?",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ramzy Kamen",
 		"relatedCardDbfIds": [
@@ -1039353,9 +1039569,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un\narma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1066743,7 +1066956,8 @@
 		"text": "[x]<b>Grito de batalla:</b> Destruye\nal resto de los esbirros.\nObtienes un <b>cadáver</b> por cada\nenemigo destruido.",
 		"flavor": "¿Queréis ver a la destrucción en persona? ¡Aquí está, en su forma no-muerta, el único e inimitable Robaalmas!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"counterpartCards": [
@@ -1067246,7 +1067460,8 @@
 		"text": "Después de que tu héroe ataque y mate a un esbirro, obtienes 2 <b>cadáveres</b>.",
 		"flavor": "¡Oferta: 2x1!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"counterpartCards": [
@@ -1073774,7 +1073989,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 6,
@@ -1073831,7 +1074046,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -1073892,7 +1074107,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"attack": 3,
@@ -1080333,9 +1080548,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un\narma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1106999,7 +1107211,9 @@
 		"cost": 0,
 		"text": "<b>Pasivo</b>\nAl comienzo de tu turno, si no tienes un arma equipada, te equipas con el arma de más a la izquierda de tu mano.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -1110423,7 +1110637,8 @@
 		"text": "[x]Inflige $3 p. de daño a\nun esbirro. Si muere,\nobtienes un <b>cadáver</b>.",
 		"flavor": "El amor duele.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"counterpartCards": [
@@ -1112780,7 +1112995,9 @@
 		"set": "Tb",
 		"text": "<b>Pasivo</b>\nAl comienzo de tu turno, si no tienes un arma equipada, te equipas con el arma de más a la izquierda de tu mano.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -1121563,9 +1121780,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un\narma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1123398,7 +1123612,9 @@
 		"flavor": "Toma una leche y ¡que te aproleche!",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ramzy Kamen",
 		"assembleHalves": {
@@ -1157198,9 +1157414,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1159083,9 +1159296,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1172525,7 +1172735,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"COMBO",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		],
 		"artist": "Luca Zontini",
 		"audio2": {
@@ -1178447,7 +1178658,8 @@
 		"flavor": "Todas las fiestas deberían ser fiestas de disfraces.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Caroline Gariba",
 		"counterpartCards": [
@@ -1180104,7 +1180316,8 @@
 		"flavor": "¿Fue la tubería de plomo, el candelabro… o la espada sintiente, trastornada y con sed de sangre?",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"counterpartCards": [
@@ -1183732,7 +1183945,9 @@
 		"text": "[x]<b>Grito de batalla:</b> Equipa una\ndaga 1/3. <i>(+1 p. de ataque por\ncada carta adicional que hayas\n jugado este turno, ¡hasta 10 p.!)</i>.",
 		"flavor": "Queríamos crear un esbirro legendario de pícaro que fuera «La Luna», pero cierta persona tuvo que ponerse en medio de la foto…",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1203990,9 +1204205,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1219565,9 +1219777,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1223549,7 +1223758,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"REWIND",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Kleston Marques",
 		"audio2": {
@@ -1234176,7 +1234386,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"REBORN",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
@@ -1249070,9 +1249281,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1253223,6 +1253431,9 @@
 		},
 		"text": "Obtienes 4 <b>cadáveres</b>.\nMete cuatro cajas en tu mazo\nque invocan a un\nno-muerto 2/2 al robarlas.",
 		"flavor": "Ah, ignora el olor. ¡Solo es añejo!",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"artist": "Arthur Gimaldinov",
 		"counterpartCards": [
 			78335,
@@ -1288421,9 +1288632,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1336660,9 +1336868,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1346891,7 +1347096,8 @@
 		"text": "<b>Último aliento:</b> Obtienes un arma aleatoria.",
 		"flavor": "Tenía una Espumadera escondida, ¡sorpresa!",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Gabriel Lopes",
 		"audio2": {
@@ -1355779,6 +1355985,7 @@
 		"flavor": "Archaedas es el primer herrero-encantador de Azeroth gracias a que los titanes aportaron materiales al Banco de hermandad y luego se fueron de vacaciones unas cuantas expansiones.",
 		"mechanics": [
 			"BATTLECRY",
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Grafit",
@@ -1363386,7 +1363593,9 @@
 		"health": 1,
 		"text": "<b>Combo:</b> Te equipas con una daga 1/2.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Vladimir Kafanov",
 		"relatedCardDbfIds": [
@@ -1373015,9 +1373224,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1381163,9 +1381369,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con\nun arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1385449,6 +1385652,7 @@
 		},
 		"artist": "BOSi Studio",
 		"otherTags": [
+			"CARES_ABOUT_RUNES",
 			"SUMMONS_MINIONS"
 		]
 	},
@@ -1385476,7 +1385680,10 @@
 		"text": "Mientras esté en tu mano, se transforma después de que juegues una carta con una runa.",
 		"flavor": "El cancerbero legendario definitivo.",
 		"artist": "Mauricio Herrera",
-		"availableAsSignature": true
+		"availableAsSignature": true,
+		"otherTags": [
+			"CARES_ABOUT_RUNES"
+		]
 	},
 	{
 		"dbfId": 131128,
@@ -1406534,9 +1406741,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1417946,7 +1418150,9 @@
 		"text": "[x]<b>Último aliento:</b> Si han muerto\n7 de tus jabalíes de Elwynn\ndurante la partida, equipa una\n Espada de las mil verdades 15/3. \n<i>(0/7)</i>.",
 		"flavor": "No te quejes, que el requisito original eran trece mil y pico jabalíes.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Todd Harris",
 		"audio2": {
@@ -1419049,9 +1419255,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Poder de héroe</b>\nTe equipas con un arma 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]

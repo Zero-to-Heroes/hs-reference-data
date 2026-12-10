@@ -9771,7 +9771,8 @@
 		"text": "Si vous avez une arme, lui donne +1/+1. Sinon, vous équipe d’une arme 1/3.",
 		"flavor": "Elle vaut facilement 50 DKP !",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Matt Cavotta",
 		"counterpartCards": [
@@ -10444,7 +10445,8 @@
 		"flavor": "50% de réduction sur les armes de pugilat pour une durée limitée !",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Samwise",
 		"counterpartCards": [
@@ -15183,7 +15185,9 @@
 		"flavor": "« Misérable gnome ! Ton arrogance te perdra ! »",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -17642,7 +17646,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"assembleHalves": {
@@ -34167,7 +34173,8 @@
 		"text": "Invoque trois recrues de la Main d’argent {0}. Vous équipe d’une arme 1/4.",
 		"flavor": "« Avec du guacamole, la fête est plus folle ! » - Cri de ralliement de prédilection de la Main d’Argent.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"counterpartCards": [
@@ -37366,7 +37373,8 @@
 		"flavor": "SERVOS DE FÊTE PRÊTS POUR DÉPLOIEMENT IMMÉDIAT.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Jomaro Kindred",
 		"audio2": {
@@ -44192,7 +44200,8 @@
 		"cost": 1,
 		"text": "Vous équipe d’une arme qui croît à mesure que l’adversaire joue des cartes.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -46436,7 +46445,8 @@
 		"set": "Brm",
 		"text": "Vous équipe d’une arme qui croît à mesure que l’adversaire joue des cartes.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -53865,9 +53875,6 @@
 		"set": "Legacy",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"counterpartCards": [
 			2743,
 			68507
@@ -70835,7 +70842,8 @@
 		"flavor": "Le meilleur pote de Garrosh. Véridique. Vous pouvez vérifier.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "E. Guiton & Nutchapol",
 		"audio2": {
@@ -73757,7 +73765,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’un Crochet rouillé 1/3.",
 		"flavor": "Il déteste que N’Zoth lui hurle « Ohé, matelot ! », mais il ne peut pas y faire grand-chose.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Paul Mafayon",
 		"availableAsSignature": true,
@@ -76412,7 +76422,9 @@
 		"health": 3,
 		"text": "<b>Cri de guerre :</b> vous équipe d’une Lame runique massive 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -82876,7 +82888,8 @@
 		"text": "<b>Râle d’agonie :</b> ajoute une arme 3/2 dans votre main.",
 		"flavor": "Pour une table bien dressée, placez la Fourchette mortelle <i>après</i> la fourchette à salade mais <i>avant</i> la fourchette de table.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Konstantin Turovec",
 		"relatedCardDbfIds": [
@@ -83123,7 +83136,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’Atiesh, grand bâton du Gardien.",
 		"flavor": "Attendez qu’il invite les Orcs à la fête, ça, ça va vraiment mettre une ambiance de fou !",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "James Ryman",
 		"relatedCardDbfIds": [
@@ -100920,6 +100935,9 @@
 		"durability": 1,
 		"text": "Transforme cette carte lorsqu’elle est en main en une nouvelle arme qui change à chaque tour.",
 		"flavor": "C’est une épée ! C’est un couteau ! Non, c’est un mélangeur à cocktail !",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"artist": "James Ryman"
 	},
 	{
@@ -117377,7 +117395,8 @@
 		"flavor": "« Faites un pas en avant. Et confessez vos péchés ! Autrefois, je n’étais qu’un humble serviteur de la Lumière. Désormais, la Justice, c’est moi. »",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -118277,7 +118296,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe de Deuillelombre 4/3 qui inflige également des dégâts aux serviteurs adjacents.",
 		"flavor": "« Vous osez me défier ? Allez-y, venez ! Quand vous pousserez votre dernier soupir, vous m’appartiendrez ! »",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -124662,7 +124683,8 @@
 		"text": "Vous gagnez 5 points d’armure. Vous équipe d’une arme 5/2.",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -126884,9 +126906,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -129099,7 +129118,11 @@
 			"NEUTRAL"
 		],
 		"set": "Lootapalooza",
-		"text": "+4/+2.\n<b>Râle d’agonie :</b> vous équipe de Val’anyr 4/2."
+		"text": "+4/+2.\n<b>Râle d’agonie :</b> vous équipe de Val’anyr 4/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 46263,
@@ -137758,7 +137781,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Découvre</b> une arme légendaire et en équipe votre héros.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 229
@@ -146048,6 +146072,10 @@
 		"cost": 2,
 		"text": "Équipe chaque joueur d’une arme 2/3 et leur confère 6 points d’armure.",
 		"flavor": "Harrison Jones a été viré du projet.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "J. Paick & K. Turovec",
 		"relatedCardDbfIds": [
 			49473
@@ -146799,7 +146827,9 @@
 		"text": "<b>Effet passif</b>\nChaque fois que votre arme est détruite, vous équipe d’une arme aléatoire.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Daria Tuzova",
 		"hideStats": true
@@ -159678,7 +159708,8 @@
 		"cost": 2,
 		"text": "<b>Découvre</b> une arme de Tess et l’équipe. Renvoie cette carte dans votre main.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			48452,
@@ -173277,7 +173308,8 @@
 		"flavor": "Tout ça parce que Thrall n’a pas voulu lui <i>prêter</i> Marteau-du-Destin.",
 		"mechanics": [
 			"DISCOVER",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		],
 		"artist": "L. Lullabi & K. Turovec"
 	},
@@ -183133,7 +183165,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe de Thori’dal, la Fureur des étoiles.",
 		"flavor": "Les bonnes choses vont toujours par trois, comme les sœurs Coursevent et les flèches de Thori’dal.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "James Ryman",
 		"relatedCardDbfIds": [
@@ -184254,7 +184288,9 @@
 		"armor": 0,
 		"text": "<b>Cri de guerre :</b> vous équipe de Deuillelombre 4/3 qui inflige également des dégâts aux serviteurs adjacents.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -184531,7 +184567,8 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’une arme 5/3 avec <b>Vol de vie</b>.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -204350,6 +204387,9 @@
 		"cost": 3,
 		"text": "Ajoute une Bête, un <b>Secret</b> et une arme aléatoires dans votre main.",
 		"flavor": "« Oh, regardez ! C’est un piège ! »",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"referencedTags": [
 			"SECRET"
@@ -212610,6 +212650,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "Vous équipe d’une lame 3/2 avec <b>Insensible</b> en attaquant.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Konstantin Turovec",
 		"referencedTags": [
 			"IMMUNE"
@@ -214202,6 +214246,10 @@
 		"spellSchool": "SHADOW",
 		"text": "Équipe chaque joueur d’un couteau 2/2 avec <b>Toxicité</b>.",
 		"flavor": "Pierre, bougie, COUTEAU EMPOISONNÉ !",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Matt Dixon",
 		"referencedTags": [
 			"POISONOUS"
@@ -214361,7 +214409,9 @@
 		"armor": 10,
 		"text": "<b>Cri de guerre :</b> vous équipe de Deuillelombre 4/3 qui inflige également des dégâts aux serviteurs adjacents.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -215219,7 +215269,8 @@
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
 			"HIDE_STATS",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -223442,7 +223493,9 @@
 		"text": "<b>Cri de guerre :</b> si votre deck ne contient aucune carte neutre, vous équipe d’une championne en vrai-argent 4/2.",
 		"flavor": "Il a sa carte au Club de Paladins Réservé aux Paladins.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Anton Zemskov",
 		"relatedCardDbfIds": [
@@ -226234,7 +226287,8 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’une de vos armes détruites.",
 		"flavor": "Une de perdue… une de retrouvée !",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "A. J. Nazzaro",
 		"audio2": {
@@ -238807,7 +238861,8 @@
 		"text": "Vous équipe d’une arme 1/4. Fait passer les points de vie de tous les serviteurs adverses à 1.",
 		"flavor": "Que la justice vous assomme !",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Wayne Wu",
 		"relatedCardDbfIds": [
@@ -240508,6 +240563,10 @@
 		"health": 2,
 		"text": "<b>En sommeil</b> pendant 2 tours. À son réveil,\nvous équipe d’une hache 3/2.",
 		"flavor": "Hache de guerre embrasée expédiée directement de l’usine. Livraison prévue dans deux tours.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Ivan Fomin",
 		"referencedTags": [
 			"DORMANT"
@@ -246561,7 +246620,8 @@
 		"mechanics": [
 			"HIDE_STATS",
 			"TRIGGER_VISUAL",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -251875,6 +251935,8 @@
 		"text": "<b>Cri de guerre :</b> invoque 4 Démons aléatoires. Vous équipe d’une griffe 5/2.",
 		"mechanics": [
 			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON",
 			"SUMMONS_DEMON"
 		],
 		"tags": {
@@ -254629,7 +254691,9 @@
 		"armor": 5,
 		"text": "<b>Cri de guerre :</b> vous piochez 4 serviteurs. Leur donne +4/+4. Vous équipe d’une griffe 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55805
@@ -255579,7 +255643,9 @@
 		"armor": 5,
 		"text": "<b>Cri de guerre :</b> détruit 4 serviteurs adverses aléatoires. Vous équipe d’une griffe 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55810
@@ -256206,7 +256272,9 @@
 		"armor": 5,
 		"text": "<b>Cri de guerre :</b> vous piochez 4 cartes. Elles coûtent (0) cristaux. Vous équipe d’une griffe 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55806
@@ -257550,7 +257618,9 @@
 		"armor": 5,
 		"text": "<b>Cri de guerre :</b> invoque deux tempêtes 8/8 avec <b>Ruée</b>. Vous équipe d’une griffe 5/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55808
@@ -261406,7 +261476,8 @@
 		"cost": 2,
 		"text": "Vous équipe d’une arme aléatoire et porte sa Durabilité à 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -266250,7 +266321,8 @@
 		"text": "Vous équipe d’une arme aléatoire. Si vous avez déjà une arme, lui donne +1 ATQ.",
 		"mechanics": [
 			"AI_MUST_PLAY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -269985,6 +270057,9 @@
 		"set": "Uldum",
 		"cost": 1,
 		"text": "<b>Découvre</b> une arme de n’importe quelle classe. L’ajoute à votre deck d’aventure et lui donne +2/+2.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DISCOVER"
 		]
@@ -302018,7 +302093,8 @@
 			"OUTCAST",
 			"RUSH",
 			"WINDFURY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -319441,7 +319517,9 @@
 		"flavor": "C’est un vrai dur. Il mange des épées au petit-déjeuner. Sans lait.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Sass",
 		"counterpartCards": [
@@ -331966,7 +332044,8 @@
 		"health": 2,
 		"text": "<b>Cri de guerre :</b> ajoute une arme aléatoire dans votre main.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -335638,6 +335717,7 @@
 		"text": "Ajoute un serviteur, un sort et une arme aléatoires de guerrier dans votre main.",
 		"flavor": "On y voit beaucoup plus clair que dans le placard d’Illidan.",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Jason Kang",
@@ -338524,7 +338604,8 @@
 		"flavor": "On ne dirait pas comme ça, mais il transporte tout un attirail.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ware Lee",
 		"referencedTags": [
@@ -349024,7 +349105,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"FRENZY",
-			"GIVES_ARMOR"
+			"GIVES_ARMOR",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Daren Bader",
 		"relatedCardDbfIds": [
@@ -361457,7 +361540,9 @@
 		"flavor": "La Lumière m’a donné la foi, qui brûle au fond de moi. J’ai dans le cœur cette force qui guide mon arme.",
 		"mechanics": [
 			"QUESTLINE",
-			"QUESTLINE_PART"
+			"QUESTLINE_PART",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ursula Dorada",
 		"questRewardDbfId": 64309,
@@ -364958,7 +365043,8 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’une arme aléatoire.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -371159,7 +371245,8 @@
 		"text": "<b>Découvre</b> un <b>Secret</b>, une arme ou un serviteur avec <b>Bouclier divin</b>.",
 		"flavor": "Garantie sans poupées hantées, anneaux maudits, lames runiques corrompues… ou vous êtes remboursé.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Akkapoj T.",
 		"referencedTags": [
@@ -371873,7 +371960,9 @@
 		"faction": "NEUTRAL",
 		"text": "Vous équipe d’une dague 1/2.\n<b>Combo :</b> vous équipe d’une dague 2/2 à la place.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -373974,7 +374063,9 @@
 		"text": "<b>Râle d’agonie :</b> si 10 de vos sangliers d’Elwynn meurent pendant cette partie, vous équipe de l’épée des Mille Vérités 15/3. <i>(0/10)</i>",
 		"flavor": "65 340 285 de ces pauvres sangliers ont perdu la vie, mais rendu célèbre un aventurier !",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Todd Harris",
 		"relatedCardDbfIds": [
@@ -387197,6 +387288,10 @@
 		"cost": 4,
 		"faction": "NEUTRAL",
 		"text": "Vous équipe d’un marteau 3/4 qui confère <b>Provocation</b> et <b>Bouclier divin</b> à un serviteur allié après avoir attaqué.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -387215,6 +387310,10 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Vous équipe d’un marteau 3/4 qui confère <b>Provocation</b> et <b>Bouclier divin</b> à un serviteur allié après avoir attaqué.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -389677,7 +389776,9 @@
 		"text": "<b>Effet passif</b>\nChaque fois que votre arme est détruite, vous équipe d’une arme aléatoire de même coût. Lui donne +1 ATQ.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -390257,7 +390358,9 @@
 		"flavor": "Sans surprise, personne ne raffolait de la « surprise aux fruits de mer ».",
 		"mechanics": [
 			"DEATHRATTLE",
-			"LIFESTEAL"
+			"LIFESTEAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ivan Fomin",
 		"relatedCardDbfIds": [
@@ -398708,7 +398811,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -398813,7 +398918,8 @@
 		"cost": 5,
 		"text": "Vous équipe d’une arme 1/4. Fait passer les points de vie de tous les serviteurs adverses à 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -399146,7 +399252,9 @@
 		"health": 2,
 		"text": "<b>Cri de guerre :</b> si votre deck ne contient aucune carte neutre, vous équipe d’une championne en vrai-argent 4/2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -401542,7 +401650,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’une Force irrésistible 5/2.",
 		"flavor": "Aussi volontaire et têtue qu’au moment de son premier jour au sein de la Horde, Rokara manie désormais une arme à la hauteur de sa ténacité.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 66877
@@ -403128,9 +403238,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -404674,7 +404781,9 @@
 		"flavor": "Sa foi est inébranlable. Son bouclier est immuable. Ses ennemis sont impardonnables.",
 		"mechanics": [
 			"BATTLECRY",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 67041
@@ -417022,7 +417131,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Vous équipe d’une hache 3/1."
+		"text": "Vous équipe d’une hache 3/1.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67672,
@@ -417203,7 +417316,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Vous équipe d’une hache 4/2."
+		"text": "Vous équipe d’une hache 4/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67691,
@@ -417608,7 +417725,8 @@
 		"flavor": "Les Orcs ne disent jamais adieu.",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -434946,9 +435064,6 @@
 		"set": "Vanilla",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"counterpartCards": [
 			2743,
 			68507
@@ -440227,7 +440342,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"assembleHalves": {
@@ -441482,7 +441599,9 @@
 		"flavor": "« Misérable gnome ! Ton arrogance te perdra ! »",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -444805,7 +444924,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "BEAST",
@@ -454327,7 +454446,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"counterpartCards": [
@@ -454673,7 +454794,8 @@
 		"flavor": "50% de réduction sur les armes de pugilat pour une durée limitée !",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Samwise",
 		"counterpartCards": [
@@ -454959,7 +455081,8 @@
 		"text": "Si vous avez une arme, lui donne +1/+1. Sinon, vous équipe d’une arme 1/3.",
 		"flavor": "Elle vaut facilement 50 DKP !",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Matt Cavotta",
 		"counterpartCards": [
@@ -490388,7 +490511,8 @@
 			"TRIGGER_VISUAL",
 			"UNTOUCHABLE",
 			"DEAL_DAMAGE",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Jun Yan",
 		"hideStats": true,
@@ -507286,7 +507410,9 @@
 		"text": "<b>Ruée</b>\n<b>Râle d’agonie :</b> vous équipe d’une pince 2/1.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -536213,7 +536339,11 @@
 		],
 		"set": "The_barrens",
 		"cost": 3,
-		"text": "Vous équipe d’Atiesh."
+		"text": "Vous équipe d’Atiesh.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 73931,
@@ -542745,7 +542875,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Vous équipe d’un glaive 2/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)"
+		"text": "Vous équipe d’un glaive 2/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74780,
@@ -542760,7 +542894,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Vous équipe d’un glaive 3/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)"
+		"text": "Vous équipe d’un glaive 3/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74781,
@@ -542775,7 +542913,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Vous équipe d’un glaive 4/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)"
+		"text": "Vous équipe d’un glaive 4/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74782,
@@ -542790,7 +542932,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Vous équipe d’un glaive 5/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)"
+		"text": "Vous équipe d’un glaive 5/2. (S’améliore après chaque utilisation jusqu’à ce qu’il se brise.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74783,
@@ -558374,7 +558520,8 @@
 		"flavor": "TOUTES les soirées devraient être des soirées costumées.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Caroline Gariba",
 		"counterpartCards": [
@@ -571851,7 +571998,8 @@
 		"mechanics": [
 			"DISCOVER",
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -571987,7 +572135,10 @@
 		],
 		"set": "Tb",
 		"faction": "NEUTRAL",
-		"text": "Pendant votre premier tour, <b>découvre</b> une arme <b>légendaire</b>. Elle coûte (3) cristaux de moins."
+		"text": "Pendant votre premier tour, <b>découvre</b> une arme <b>légendaire</b>. Elle coûte (3) cristaux de moins.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 76550,
@@ -593249,7 +593400,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’une dague 1/3. <i>(+1 ATQ pour chaque autre carte que vous jouez pendant ce tour, jusqu’à 10 !)</i>",
 		"flavor": "À la base, on voulait donner à la classe Voleur un serviteur légendaire appelé « La Lune », mais une CERTAINE PERSONNE a décidé de s’inviter sur l’image.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -595382,7 +595535,8 @@
 		"flavor": "Était-ce la matraque… le chandelier… ou l’épée détraquée, consciente et assoiffée de sang ?",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"counterpartCards": [
@@ -611797,7 +611951,8 @@
 		"text": "Une fois que votre héros ou héroïne a attaqué et tué un serviteur, vous gagnez 2 <b>cadavres</b>.",
 		"flavor": "Offre exceptionnelle, deux pour un !",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"counterpartCards": [
@@ -612059,7 +612214,8 @@
 		"text": "Inflige $3 points de dégâts à un serviteur. S’il meurt, vous gagnez un <b>cadavre</b>.",
 		"flavor": "Ah, les affres de l’amour !",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"counterpartCards": [
@@ -612188,6 +612344,9 @@
 		},
 		"text": "Vous gagnez 4 <b>cadavres</b>.\nPlace quatre caisses dans votre deck. Quand vous en piochez une, invoque une\nMorte-vivante 2/2.",
 		"flavor": "C’est à l’odeur qu’on reconnaît le bon grain !",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"artist": "Arthur Gimaldinov",
 		"counterpartCards": [
 			78335,
@@ -614199,6 +614358,10 @@
 		"attack": 5,
 		"health": 4,
 		"text": "<b>En sommeil</b> pendant 3 tours. À son réveil, équipe votre héros ou héroïne d’un grand arc 4/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Melvin Chan",
 		"referencedTags": [
 			"DORMANT"
@@ -615239,7 +615402,11 @@
 		],
 		"set": "Stormwind",
 		"cost": 2,
-		"text": "Vous équipe d’une dague 1/2."
+		"text": "Vous équipe d’une dague 1/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 78447,
@@ -616596,7 +616763,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"text": "+1/+1 et <b>Insaisissable</b>."
 	},
 	{
@@ -616761,7 +616928,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -617297,9 +617464,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -617628,7 +617792,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"attack": 1,
 		"health": 1,
@@ -621317,7 +621481,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "UNDEAD",
 		"races": [
@@ -641402,7 +641566,8 @@
 		"text": "<b>Cri de guerre :</b> broie un serviteur aléatoire de votre deck pour gagner 4 <b>cadavres</b>.",
 		"flavor": "Après le siège de la citadelle de la Couronne de glace, la Horde et l’Alliance les ont recyclés dans leurs boucheries.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "David Kang",
 		"referencedTags": [
@@ -641660,9 +641825,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -649960,7 +650122,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -654166,7 +654328,8 @@
 		"text": "<b>Cri de guerre :</b> vous gagnez un <b>cadavre</b>.",
 		"flavor": "Il me faut ce sac.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "MAR Studio",
 		"referencedTags": [
@@ -657890,6 +658053,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Vous équipe d’une dague 1/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657908,6 +658075,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Vous équipe d’une dague 1/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657926,6 +658097,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Vous équipe d’une dague 2/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657944,6 +658119,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Vous équipe d’une dague 2/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -658027,7 +658206,11 @@
 		"set": "Stormwind",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Vous équipe d’une dague 2/2."
+		"text": "Vous équipe d’une dague 2/2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 80928,
@@ -659301,7 +659484,8 @@
 		"cost": 2,
 		"text": "Vous équipe d’une arme de guerrier. Change à chaque tour.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -662553,7 +662737,8 @@
 		"text": "<b>Cri de guerre :</b> détruit tous les autres serviteurs. Vous gagnez 1 <b>cadavre</b> pour chaque adversaire détruit.",
 		"flavor": "Vous voulez voir une véritable destruction ? La voilà (dés)incarnée par un vrai Mort-vivant, le voleur d’âmes !",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"counterpartCards": [
@@ -664326,7 +664511,8 @@
 		"text": "<b>Découvre</b> une arme et en équipe votre héros, puis détruit tous les serviteurs.\n<b>Allié :</b> guerrier.",
 		"flavor": "Ils lui ont demandé de lâcher le marteau. Ce fut leur dernière erreur.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"ALLIED"
@@ -675153,7 +675339,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "ELEMENTAL",
 		"races": [
@@ -688823,9 +689009,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -696851,6 +697034,10 @@
 		"spellSchool": "FIRE",
 		"text": "Vous équipe d’une épée 4/2. Donne +4/+2 à un serviteur aléatoire dans votre main.",
 		"flavor": "C’est simple, il suffit de la jeter dans le soleil.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"relatedCardDbfIds": [
 			86415
@@ -707883,9 +708070,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -709635,7 +709819,8 @@
 		"cost": 2,
 		"text": "Vous équipe d’une arme aléatoire de votre classe et porte sa Durabilité à 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -716718,7 +716903,9 @@
 		"text": "<b>Ruée</b>\n<b>Râle d’agonie :</b> vous équipe d’une pince 2/1.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -735290,7 +735477,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -742069,7 +742256,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"text": "<b>Jouée quand piochée</b>\nInvoque une paysanne morte-vivante 2/2.",
 		"mechanics": [
@@ -753368,6 +753555,7 @@
 		"text": "Ajoute un serviteur, un sort et une arme aléatoires de guerrier dans votre main.",
 		"flavor": "On y voit beaucoup plus clair que dans le placard d’Illidan.",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Jason Kang",
@@ -766523,7 +766711,9 @@
 		"text": "Chaque fois que votre arme est détruite, vous équipe d’une arme de chasseur de démons aléatoire.",
 		"flavor": "De la guitare ? Nan, elle fait des percussions.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Juan Calle",
 		"audio2": {
@@ -770359,7 +770549,9 @@
 		"text": "<b>Cri de guerre :</b> les deux adversaires s’équipent de micros 1/2. Celui de votre adversaire augmente de 1 point les dégâts qu’il ou elle subit !",
 		"flavor": "Si c’est l’issue du soulèvement des machines, alors vous pouvez compter sur moi.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mooncolony",
 		"availableAsSignature": true,
@@ -782195,7 +782387,8 @@
 		"text": "<b>Râle d’agonie :</b> <b>découvre</b> une arme.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -787347,7 +787540,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 3,
 		"race": "UNDEAD",
 		"races": [
@@ -806165,7 +806358,9 @@
 		"text": "<b>Râle d’agonie :</b> vous équipe d’ailes de Glaciache 2/3.",
 		"flavor": "Qu’y a-t-il de mieux qu’une arme runique géante ?",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			92738,
@@ -806511,6 +806706,9 @@
 		"cost": 3,
 		"text": "Vous gagnez 1 <b>cadavres</b>. Détruit 1 serviteurs adverses. Vous piochez 1 cartes. <i>(S’améliore pendant la virée.)</i>",
 		"flavor": "Écarlate a fait partie du Fléau et connaît leurs faiblesses.",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
 		},
@@ -808656,6 +808854,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Vous gagnez un <b>cadavre</b>. Vous piochez une carte.",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"referencedTags": [
 			"CORPSE"
 		]
@@ -843835,7 +844036,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -843892,7 +844093,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -843949,7 +844150,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -844003,7 +844204,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"attack": 1,
@@ -844069,7 +844270,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"attack": 4,
@@ -844124,7 +844325,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "BEAST",
@@ -844194,7 +844395,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -844255,7 +844456,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "FROST",
@@ -844285,7 +844486,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -844340,7 +844541,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 2,
@@ -844369,7 +844570,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844428,7 +844629,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 10,
 		"health": 30,
@@ -844579,7 +844780,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "BEAST",
@@ -844633,7 +844834,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844693,7 +844894,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844765,7 +844966,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"race": "DRAGON",
@@ -844820,7 +845021,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -844896,7 +845097,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"spellSchool": "FROST",
@@ -844925,7 +845126,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "Votre héros gagne 10 points d’armure. Réduit de (2) cristaux le coût des serviteurs dans la main de votre adversaire.",
@@ -844950,7 +845151,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "MURLOC",
@@ -845011,7 +845212,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845086,7 +845287,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845143,7 +845344,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 3,
@@ -845215,7 +845416,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "BEAST",
@@ -845273,7 +845474,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845351,7 +845552,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -845380,7 +845581,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845435,7 +845636,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -845461,7 +845662,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "Place une copie de\nvotre main dans\nvotre deck.",
@@ -845492,7 +845693,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "MURLOC",
@@ -845547,7 +845748,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -845616,7 +845817,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845673,7 +845874,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845733,7 +845934,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"health": 30,
@@ -845927,7 +846128,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"spellSchool": "HOLY",
@@ -846012,7 +846213,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -846038,7 +846239,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -846107,7 +846308,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 1,
 		"text": "Lance votre arme sur un serviteur. Elle inflige ses dégâts puis retourne dans votre main.",
@@ -846132,7 +846333,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 2,
@@ -846232,7 +846433,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"attack": 1,
@@ -846291,7 +846492,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"spellSchool": "SHADOW",
@@ -846318,7 +846519,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "SHADOW",
@@ -846347,7 +846548,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "BEAST",
@@ -846402,7 +846603,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -846459,7 +846660,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -846521,7 +846722,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"text": "Vous piochez 2 armes dans votre deck.",
@@ -846552,7 +846753,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -846706,7 +846907,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -846732,7 +846933,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -846786,7 +846987,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -846844,7 +847045,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 8,
 		"spellSchool": "FROST",
@@ -846879,7 +847080,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"text": "Donne +3 ATQ à votre héros pendant ce tour. Gagne 3 points d’armure.",
@@ -846973,7 +847174,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "ELEMENTAL",
@@ -847028,7 +847229,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -847093,7 +847294,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -847144,7 +847345,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "DEMON",
@@ -847199,7 +847400,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -847256,7 +847457,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 4,
@@ -847324,7 +847525,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 1,
@@ -847354,7 +847555,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -847377,7 +847578,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"race": "ELEMENTAL",
@@ -847431,7 +847632,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -847485,7 +847686,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"faction": "NEUTRAL",
@@ -847512,7 +847713,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"attack": 1,
@@ -847542,7 +847743,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -847601,7 +847802,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"health": 30,
@@ -847759,7 +847960,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "MECH",
@@ -847867,7 +848068,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 4,
@@ -847925,7 +848126,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 4,
@@ -847991,7 +848192,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -848052,7 +848253,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"attack": 5,
@@ -848102,7 +848303,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 3,
@@ -848220,7 +848421,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "PIRATE",
@@ -848275,7 +848476,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Déclenche le <b>Râle d’agonie</b> d’un serviteur allié.",
@@ -848312,7 +848513,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -848371,7 +848572,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -848433,7 +848634,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848496,7 +848697,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848558,7 +848759,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848619,7 +848820,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "Vous piochez une carte.\nSi elle a <b>Râle d’agonie</b>, relance ce sort.",
@@ -848644,7 +848845,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -848706,7 +848907,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848760,7 +848961,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -848817,7 +849018,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "DRAENEI",
@@ -848880,7 +849081,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
@@ -848888,7 +849089,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe de Deuillelombre 4/3 qui inflige également des dégâts aux serviteurs adjacents.",
 		"flavor": "« Vous osez me défier ? Allez-y, venez ! Quand vous pousserez votre dernier soupir, vous m’appartiendrez ! »",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -849112,7 +849315,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 7,
 		"spellSchool": "SHADOW",
@@ -849138,7 +849341,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 3,
@@ -849168,7 +849371,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
@@ -849315,7 +849518,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -849384,7 +849587,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -849408,7 +849611,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "DRAGON",
@@ -849471,7 +849674,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -849546,7 +849749,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849650,7 +849853,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 11,
 		"race": "ELEMENTAL",
@@ -849704,7 +849907,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849770,7 +849973,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849824,7 +850027,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -849851,7 +850054,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"spellSchool": "NATURE",
@@ -849883,7 +850086,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -849939,7 +850142,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"attack": 2,
@@ -849992,7 +850195,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -850046,7 +850249,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -850101,7 +850304,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -850162,7 +850365,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"health": 30,
@@ -850309,7 +850512,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -850379,7 +850582,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -850436,7 +850639,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "NATURE",
@@ -850492,7 +850695,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -850518,7 +850721,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -850578,7 +850781,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 10,
 		"text": "Inflige $5 points de dégâts. Vous piochez 5 cartes. Gagne 5 points d’armure. Invoque une goule 5/5.",
@@ -850610,7 +850813,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -850636,7 +850839,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -850645,7 +850848,8 @@
 		"flavor": "« Faites un pas en avant. Et confessez vos péchés ! Autrefois, je n’étais qu’un humble serviteur de la Lumière. Désormais, la Justice, c’est moi. »",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -850792,7 +850996,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -850943,7 +851147,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -851004,7 +851208,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -851068,7 +851272,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "<b>Secret :</b> quand un de vos serviteurs est attaqué, invoque un cobra 2/3 avec <b>Toxicité</b>.",
@@ -851099,7 +851303,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 2,
@@ -851165,7 +851369,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -851226,7 +851430,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -851258,7 +851462,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -851312,7 +851516,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -868507,7 +868711,8 @@
 		"text": "Invoque trois recrues de la Main d’argent {0}. Vous équipe d’une arme 1/4.",
 		"flavor": "« Avec du guacamole, la fête est plus folle ! » – Cri de ralliement de prédilection de la Main d’Argent.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"counterpartCards": [
@@ -877875,7 +878080,9 @@
 		"flavor": "Aggramar, jadis un lieutenant dévoué de Sargeras, avait aidé ce dernier à combattre les légions démoniaques dans de nombreux mondes avant que la corruption ne finisse par l’emporter.",
 		"mechanics": [
 			"BATTLECRY",
-			"TITAN"
+			"TITAN",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsDiamond": true,
@@ -879511,7 +879718,8 @@
 		"flavor": "Il aime tous les types de runes. Petites, grandes, de givre, en fusion…",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Alex Stone",
 		"audio2": {
@@ -896758,7 +896966,8 @@
 		"text": "<b>Effet passif</b>\nAprès avoir gagné un <b>cadavre</b> pour la première fois du tour, vous gagnez 1 <b>cadavre</b> supplémentaire.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATE_CORPSE"
 		],
 		"hideStats": true,
 		"referencedTags": [
@@ -899030,7 +899239,8 @@
 		"text": "<b>Cri de guerre :</b> si vous avez <b>forgé</b> une carte pendant cette partie, crée une arme personnalisée.",
 		"flavor": "La flamme *éternelle*, alors qu’il n’a que 4 PV ?",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
@@ -911239,7 +911449,8 @@
 		"flavor": "Si une chose peut guérir les terres Ingrates, c’est bien le pouvoir des grenouilles !",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Juan Calle",
 		"availableAsDiamond": true,
@@ -917034,7 +917245,8 @@
 		"mechanics": [
 			"TRIGGER_VISUAL",
 			"END_OF_TURN",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Jakub Kasper",
 		"referencedTags": [
@@ -918229,7 +918441,8 @@
 		"text": "<b>Cri de guerre :</b> vous gagnez un <b>cadavre</b>.",
 		"flavor": "Il me faut ce sac.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "MAR Studio",
 		"referencedTags": [
@@ -918926,7 +919139,8 @@
 		"text": "Une fois que votre héros ou héroïne a attaqué et tué un serviteur, vous gagnez 2 <b>cadavres</b>.",
 		"flavor": "Offre exceptionnelle, deux pour un !",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"referencedTags": [
@@ -919430,7 +919644,8 @@
 		"text": "Inflige $3 points de dégâts à un serviteur. S’il meurt, vous gagnez un <b>cadavre</b>.",
 		"flavor": "Ah, les affres de l’amour !",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"otherTags": [
@@ -919902,7 +920117,8 @@
 		"text": "<b>Cri de guerre :</b> détruit tous les autres serviteurs. Vous gagnez 1 <b>cadavre</b> pour chaque adversaire détruit.",
 		"flavor": "Vous voulez voir une véritable destruction ? La voilà (dés)incarnée par un vrai Mort-vivant, le voleur d’âmes !",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"referencedTags": [
@@ -920089,7 +920305,8 @@
 		"text": "Invoque trois recrues de la Main d’argent {0}. Vous équipe d’une arme 1/4.",
 		"flavor": "« Avec du guacamole, la fête est plus folle ! » - Cri de ralliement de prédilection de la Main d’Argent.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"otherTags": [
@@ -920846,7 +921063,8 @@
 		"text": "<b>Cri de guerre :</b> broie un serviteur aléatoire de votre deck pour gagner 3 <b>cadavres</b>.",
 		"flavor": "Après le siège de la citadelle de la Couronne de glace, la Horde et l’Alliance les ont recyclés dans leurs boucheries.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "David Kang",
 		"referencedTags": [
@@ -926236,7 +926454,8 @@
 		"flavor": "« Roh, mon p’tit Tentabulle ! Papa a du travail ! »",
 		"mechanics": [
 			"DISCOVER",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Hideaki Takamura",
 		"referencedTags": [
@@ -941310,9 +941529,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -946667,7 +946883,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"FORGED",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Kevin Sidharta",
 		"referencedTags": [
@@ -950878,7 +951095,9 @@
 		"flavor": "C’est un vrai dur. Il mange des épées au petit-déjeuner. Sans lait.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Sass",
 		"counterpartCards": [
@@ -984352,9 +984571,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -991577,9 +991793,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -999954,7 +1000167,8 @@
 		"text": "<b>Découvre</b> une arme de paladin du passé. Lui donne +1/+1.",
 		"flavor": "Lardeur a tué votre personnage extrême et vous avez besoin de tourner la page ? Allez-y, c’est là pour ça !",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "L. Lullabi & K. Turovec"
 	},
@@ -1033250,7 +1033464,9 @@
 		"text": "<b>Cri de guerre :</b> vous vous équipez d’une sphère de sagesse 0/6 qui lance des sorts de mage utiles !",
 		"flavor": "Sphère, ma belle sphère, dis-moi qui est le mage aux cheveux blancs le plus intelligent ?",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ramzy Kamen",
 		"relatedCardDbfIds": [
@@ -1039353,9 +1039569,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1066743,7 +1066956,8 @@
 		"text": "<b>Cri de guerre :</b> détruit tous les autres serviteurs. Vous gagnez 1 <b>cadavre</b> pour chaque adversaire détruit.",
 		"flavor": "Vous voulez voir une véritable destruction ? La voilà (dés)incarnée par un vrai Mort-vivant, le voleur d’âmes !",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"counterpartCards": [
@@ -1067246,7 +1067460,8 @@
 		"text": "Une fois que votre héros ou héroïne a attaqué et tué un serviteur, vous gagnez 2 <b>cadavres</b>.",
 		"flavor": "Offre exceptionnelle, deux pour un !",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"counterpartCards": [
@@ -1073774,7 +1073989,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 6,
@@ -1073831,7 +1074046,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -1073892,7 +1074107,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"attack": 3,
@@ -1080333,9 +1080548,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1106999,7 +1107211,9 @@
 		"cost": 0,
 		"text": "<b>Effet passif</b>\nSi vous n’avez pas d’arme équipée au début de votre tour, vous vous équipez de l’arme la plus à gauche de votre main.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -1110423,7 +1110637,8 @@
 		"text": "Inflige $3 points de dégâts à un serviteur. S’il meurt, vous gagnez un <b>cadavre</b>.",
 		"flavor": "Ah, les affres de l’amour !",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"counterpartCards": [
@@ -1112780,7 +1112995,9 @@
 		"set": "Tb",
 		"text": "<b>Effet passif</b>\nSi vous n’avez pas d’arme équipée au début de votre tour, vous vous équipez de l’arme la plus à gauche de votre main.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -1121563,9 +1121780,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1123398,7 +1123612,9 @@
 		"flavor": "Qui se frotte à la couvée s’y pique.",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ramzy Kamen",
 		"assembleHalves": {
@@ -1157198,9 +1157414,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1159083,9 +1159296,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1172525,7 +1172735,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"COMBO",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		],
 		"artist": "Luca Zontini",
 		"audio2": {
@@ -1178447,7 +1178658,8 @@
 		"flavor": "TOUTES les soirées devraient être des soirées costumées.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Caroline Gariba",
 		"counterpartCards": [
@@ -1180104,7 +1180316,8 @@
 		"flavor": "Était-ce la matraque… le chandelier… ou l’épée détraquée, consciente et assoiffée de sang ?",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"counterpartCards": [
@@ -1183732,7 +1183945,9 @@
 		"text": "<b>Cri de guerre :</b> vous équipe d’une dague 1/3. <i>(+1 ATQ pour chaque autre carte que vous jouez pendant ce tour, jusqu’à 10 !)</i>",
 		"flavor": "À la base, on voulait donner à la classe Voleur un serviteur légendaire appelé « La Lune », mais une CERTAINE PERSONNE a décidé de s’inviter sur l’image.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1203990,9 +1204205,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1219565,9 +1219777,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1223549,7 +1223758,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"REWIND",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Kleston Marques",
 		"audio2": {
@@ -1234176,7 +1234386,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"REBORN",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
@@ -1249070,9 +1249281,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1253223,6 +1253431,9 @@
 		},
 		"text": "Vous gagnez 4 <b>cadavres</b>.\nPlace quatre caisses dans votre deck. Quand vous en piochez une, invoque une\nMorte-vivante 2/2.",
 		"flavor": "C’est à l’odeur qu’on reconnaît le bon grain !",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"artist": "Arthur Gimaldinov",
 		"counterpartCards": [
 			78335,
@@ -1288421,9 +1288632,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1336660,9 +1336868,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1346891,7 +1347096,8 @@
 		"text": "<b>Râle d’agonie :</b> vous obtenez une arme aléatoire.",
 		"flavor": "La surconsommation de sucre est dangereuse pour la santé.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Gabriel Lopes",
 		"audio2": {
@@ -1355779,6 +1355985,7 @@
 		"flavor": "Archaedas a été le premier forgeron-enchanteur d’Azeroth. Il peut remercier les Titans, qui ont rempli la banque de guilde de composants avant de partir en vacances pendant plusieurs extensions.",
 		"mechanics": [
 			"BATTLECRY",
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Grafit",
@@ -1363386,7 +1363593,9 @@
 		"health": 1,
 		"text": "<b>Combo :</b> vous équipe d’une dague 1/2.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Vladimir Kafanov",
 		"relatedCardDbfIds": [
@@ -1373015,9 +1373224,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1381163,9 +1381369,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>\nVous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1385449,6 +1385652,7 @@
 		},
 		"artist": "BOSi Studio",
 		"otherTags": [
+			"CARES_ABOUT_RUNES",
 			"SUMMONS_MINIONS"
 		]
 	},
@@ -1385476,7 +1385680,10 @@
 		"text": "Ce serviteur se transforme lorsque vous jouez une carte avec une rune tant qu’il est dans votre main.",
 		"flavor": "Le gardien légendaire par excellence.",
 		"artist": "Mauricio Herrera",
-		"availableAsSignature": true
+		"availableAsSignature": true,
+		"otherTags": [
+			"CARES_ABOUT_RUNES"
+		]
 	},
 	{
 		"dbfId": 131128,
@@ -1406534,9 +1406741,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>Vous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1417946,7 +1418150,9 @@
 		"text": "<b>Râle d’agonie :</b> si 7 de vos sangliers d’Elwynn meurent pendant cette partie, vous équipe d’une épée des Mille Vérités 15/3. <i>(0/7)</i>",
 		"flavor": "65 340 285 de ces pauvres sangliers ont perdu la vie, mais rendu célèbre un aventurier !",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Todd Harris",
 		"audio2": {
@@ -1419049,9 +1419255,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Pouvoir héroïque</b>Vous équipe d’une arme 2/2.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]

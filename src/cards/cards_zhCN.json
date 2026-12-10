@@ -9771,7 +9771,8 @@
 		"text": "如果你装备着武器，使其获得+1/+1。否则装备一把1/3的武器。",
 		"flavor": "50点DKP玩一下，值！",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Matt Cavotta",
 		"counterpartCards": [
@@ -10444,7 +10445,8 @@
 		"flavor": "拳套武器限时特惠，第二把半价！",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Samwise",
 		"counterpartCards": [
@@ -15183,7 +15185,9 @@
 		"flavor": "“渺小的侏儒！你的傲慢会招致灭亡！”",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -17642,7 +17646,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"assembleHalves": {
@@ -34167,7 +34173,8 @@
 		"text": "召唤三个{0}的白银之手新兵，装备一把1/4的武器。",
 		"flavor": "请不要辜负这些新兵的一腔热血，还有这把锤子。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"counterpartCards": [
@@ -37366,7 +37373,8 @@
 		"flavor": "启动布林顿，让所有参加派对的人都嗨起来！",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Jomaro Kindred",
 		"audio2": {
@@ -44192,7 +44200,8 @@
 		"cost": 1,
 		"text": "装备一把武器，每当你的对手使用牌时，该武器就会增强。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -46436,7 +46445,8 @@
 		"set": "Brm",
 		"text": "装备一把武器，每当你的对手使用牌时，该武器就会增强。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -53865,9 +53875,6 @@
 		"set": "Legacy",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"counterpartCards": [
 			2743,
 			68507
@@ -70835,7 +70842,8 @@
 		"flavor": "马尔考罗克是加尔鲁什最好的兄弟！真的，不信你去查查。",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "E. Guiton & Nutchapol",
 		"audio2": {
@@ -73757,7 +73765,9 @@
 		"text": "<b>战吼：</b>装备一把1/3的锈蚀铁钩。",
 		"flavor": "作为副官成天被呼来喝去真是不胜其烦，可谁让恩佐斯是他的老板呢。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Paul Mafayon",
 		"availableAsSignature": true,
@@ -76412,7 +76422,9 @@
 		"health": 3,
 		"text": "<b>战吼：</b>装备一把5/2的符文巨剑。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -82876,7 +82888,8 @@
 		"text": "<b>亡语：</b>将一张3/2的武器牌置入你的手牌。",
 		"flavor": "餐叉既可以用来吃饭，也可以用来……消灭对手。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Konstantin Turovec",
 		"relatedCardDbfIds": [
@@ -83123,7 +83136,9 @@
 		"text": "<b>战吼：</b>\n装备埃提耶什，守护者的传说之杖。",
 		"flavor": "麦迪文为了让自己的派对更热闹，便联络古尔丹，打开了黑暗之门……",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "James Ryman",
 		"relatedCardDbfIds": [
@@ -100920,6 +100935,9 @@
 		"durability": 1,
 		"text": "如果这张牌在你的手牌中，每个回合都会变成一张新的武器牌。",
 		"flavor": "造型很酷，但是要怎么拿起来呢？",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"artist": "James Ryman"
 	},
 	{
@@ -117377,7 +117395,8 @@
 		"flavor": "“过来，忏悔！曾经的我只是圣光的仆人。但现在，我将独自审判你。”",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -118277,7 +118296,9 @@
 		"text": "<b>战吼：</b>装备一把4/3的影之哀伤，影之哀伤同时对其攻击目标相邻的随从造成伤害。",
 		"flavor": "“你敢挑战我？来啊！马上你就会咽下最后一口气——然后，你就是我的了。”",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -124662,7 +124683,8 @@
 		"text": "获得5点护甲值。装备一把5/2的武器。",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -126884,9 +126906,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -129099,7 +129118,11 @@
 			"NEUTRAL"
 		],
 		"set": "Lootapalooza",
-		"text": "+4/+2。<b>亡语：</b>装备一把4/2的瓦兰奈尔。"
+		"text": "+4/+2。<b>亡语：</b>装备一把4/2的瓦兰奈尔。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 46263,
@@ -137758,7 +137781,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>发现</b>一张传说武器牌并装备。",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 229
@@ -146048,6 +146072,10 @@
 		"cost": 2,
 		"text": "每个玩家装备一把2/3的武器，并获得6点护甲值。",
 		"flavor": "作为此项计划的发起人，哈里森·琼斯最后被踢出了执行团队。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "J. Paick & K. Turovec",
 		"relatedCardDbfIds": [
 			49473
@@ -146799,7 +146827,9 @@
 		"text": "<b>被动</b>\n每当你的武器被摧毁时，随机装备一把\n武器。",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Daria Tuzova",
 		"hideStats": true
@@ -159678,7 +159708,8 @@
 		"cost": 2,
 		"text": "<b>发现</b>一把赏金猎人武器并装备。将该牌移回你的手牌。",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			48452,
@@ -173277,7 +173308,8 @@
 		"flavor": "谁叫萨尔不肯<i>借</i>我毁灭之锤的。",
 		"mechanics": [
 			"DISCOVER",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		],
 		"artist": "L. Lullabi & K. Turovec"
 	},
@@ -183133,7 +183165,9 @@
 		"text": "<b>战吼：</b>装备索利达尔，群星之怒。",
 		"flavor": "三个姐妹，三支利箭。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "James Ryman",
 		"relatedCardDbfIds": [
@@ -184254,7 +184288,9 @@
 		"armor": 0,
 		"text": "<b>战吼：</b>装备一把4/3的影之哀伤，影之哀伤同时对其攻击目标相邻的随从造成伤害。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -184531,7 +184567,8 @@
 		"text": "<b>战吼：</b>\n装备一把5/3并具有<b>吸血</b>的武器。",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -204350,6 +204387,9 @@
 		"cost": 3,
 		"text": "随机将一张猎人野兽牌，<b>奥秘</b>牌和武器牌分别置入你的\n手牌。",
 		"flavor": "看！这是陷阱！",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"referencedTags": [
 			"SECRET"
@@ -212610,6 +212650,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "装备一把3/2的在攻击时<b>免疫</b>的战刃。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Konstantin Turovec",
 		"referencedTags": [
 			"IMMUNE"
@@ -214202,6 +214246,10 @@
 		"spellSchool": "SHADOW",
 		"text": "每个玩家装备一把2/2并具有<b>剧毒</b>的刀。",
 		"flavor": "械斗的时候就别用蜡烛了。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Matt Dixon",
 		"referencedTags": [
 			"POISONOUS"
@@ -214361,7 +214409,9 @@
 		"armor": 10,
 		"text": "<b>战吼：</b>装备一把4/3的影之哀伤，影之哀伤同时对其攻击目标相邻的随从造成伤害。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -215219,7 +215269,8 @@
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
 			"HIDE_STATS",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -223442,7 +223493,9 @@
 		"text": "<b>战吼：</b>\n如果你的牌库中没有中立卡牌，便装备一把4/2的真银圣剑。",
 		"flavor": "“唯有圣骑”俱乐部的注册会员。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Anton Zemskov",
 		"relatedCardDbfIds": [
@@ -226234,7 +226287,8 @@
 		"text": "<b>战吼：</b>装备一把你的被摧毁的武器。",
 		"flavor": "不如我们破剑重圆吧！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "A. J. Nazzaro",
 		"audio2": {
@@ -238807,7 +238861,8 @@
 		"text": "装备一把1/4的武器。将所有敌方随从的生命值变为1。",
 		"flavor": "对方不想说话并向你扔了一本书。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Wayne Wu",
 		"relatedCardDbfIds": [
@@ -240508,6 +240563,10 @@
 		"health": 2,
 		"text": "<b>休眠</b>2回合。\n唤醒时，装备一把3/2的斧子。",
 		"flavor": "厂家直销炽炎战斧。预计两回合送达。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Ivan Fomin",
 		"referencedTags": [
 			"DORMANT"
@@ -246561,7 +246620,8 @@
 		"mechanics": [
 			"HIDE_STATS",
 			"TRIGGER_VISUAL",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -251875,6 +251935,8 @@
 		"text": "<b>战吼：</b>随机召唤四个恶魔。装备一只5/2的巨爪。",
 		"mechanics": [
 			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON",
 			"SUMMONS_DEMON"
 		],
 		"tags": {
@@ -254629,7 +254691,9 @@
 		"armor": 5,
 		"text": "<b>战吼：</b>抽四张随从牌，使其获得+4/+4。装备一只5/2的\n巨爪。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55805
@@ -255579,7 +255643,9 @@
 		"armor": 5,
 		"text": "<b>战吼：</b>随机消灭四个敌方随从。装备一只5/2的巨爪。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55810
@@ -256206,7 +256272,9 @@
 		"armor": 5,
 		"text": "<b>战吼：</b>抽四张牌，其法力值消耗为（0）点。装备一只5/2的巨爪。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55806
@@ -257550,7 +257618,9 @@
 		"armor": 5,
 		"text": "<b>战吼：</b>召唤两个8/8并具有<b>突袭</b>的风暴。装备一只5/2的\n巨爪。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55808
@@ -261406,7 +261476,8 @@
 		"cost": 2,
 		"text": "随机装备一把武器，并将其耐久度变为1点。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -266250,7 +266321,8 @@
 		"text": "随机装备一把武器。如果你已经装备了武器，则使其获得+1攻击力。",
 		"mechanics": [
 			"AI_MUST_PLAY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -269985,6 +270057,9 @@
 		"set": "Uldum",
 		"cost": 1,
 		"text": "<b>发现</b>一张任意职业的武器牌。使其获得+2/+2并置入你的冒险模式套牌。",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DISCOVER"
 		]
@@ -302018,7 +302093,8 @@
 			"OUTCAST",
 			"RUSH",
 			"WINDFURY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -319441,7 +319517,9 @@
 		"flavor": "这家伙有多狠？他每天的早餐就是一把剑！连牛奶都不喝。",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Sass",
 		"counterpartCards": [
@@ -331966,7 +332044,8 @@
 		"health": 2,
 		"text": "<b>战吼：</b>随机将一张武器牌置入你的手牌。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -335638,6 +335717,7 @@
 		"text": "随机将一张战士随从牌，法术牌和武器牌分别置入你的\n手牌。",
 		"flavor": "比伊利丹的仓库整洁多了。",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Jason Kang",
@@ -338524,7 +338604,8 @@
 		"flavor": "外表看起来心思单纯，其实它负担很重。",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ware Lee",
 		"referencedTags": [
@@ -349024,7 +349105,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"FRENZY",
-			"GIVES_ARMOR"
+			"GIVES_ARMOR",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Daren Bader",
 		"relatedCardDbfIds": [
@@ -361457,7 +361540,9 @@
 		"flavor": "信仰不会消逝，只会变通。",
 		"mechanics": [
 			"QUESTLINE",
-			"QUESTLINE_PART"
+			"QUESTLINE_PART",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ursula Dorada",
 		"questRewardDbfId": 64309,
@@ -364958,7 +365043,8 @@
 		"text": "<b>战吼：</b>随机装备一把武器。",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -371159,7 +371245,8 @@
 		"text": "<b>发现</b>一张<b>奥秘</b>牌，武器牌或<b>圣盾</b>随从牌。",
 		"flavor": "福袋中绝对不包含鬼灵玩偶，诅咒戒指，已腐蚀的符文剑，以及退款服务。",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Akkapoj T.",
 		"referencedTags": [
@@ -371873,7 +371960,9 @@
 		"faction": "NEUTRAL",
 		"text": "装备一把1/2的匕首。<b>连击：</b>改为装备一把2/2的匕首。",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -373974,7 +374063,9 @@
 		"text": "<b>亡语：</b>在本局对战中如果有10只你的艾尔文野猪死亡，装备一把15/3的锯齿符文剑。<i>（0/10）</i>",
 		"flavor": "知足吧，原本需求的数量高多了。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Todd Harris",
 		"relatedCardDbfIds": [
@@ -387197,6 +387288,10 @@
 		"cost": 4,
 		"faction": "NEUTRAL",
 		"text": "装备一把3/4的战锤。在用该战锤攻击后，使一个友方随从获得<b>嘲讽</b>和<b>圣盾</b>。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -387215,6 +387310,10 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "装备一把3/4的战锤。在用该战锤攻击后，使一个友方随从获得<b>嘲讽</b>和<b>圣盾</b>。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -389677,7 +389776,9 @@
 		"text": "<b>被动</b>\n每当你的武器被摧毁时，随机装备一把法力值消耗相同的武器，并使其获得+1攻击力。",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -390257,7 +390358,9 @@
 		"flavor": "没人喜欢“海鲜惊人套餐”。这个事实一点也不惊人。",
 		"mechanics": [
 			"DEATHRATTLE",
-			"LIFESTEAL"
+			"LIFESTEAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ivan Fomin",
 		"relatedCardDbfIds": [
@@ -398708,7 +398811,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -398813,7 +398918,8 @@
 		"cost": 5,
 		"text": "装备一把1/4的武器。将所有敌方随从的生命值变为1。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -399146,7 +399252,9 @@
 		"health": 2,
 		"text": "<b>战吼：</b>\n如果你的牌库中没有中立卡牌，便装备一把4/2的真银圣剑。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -401542,7 +401650,9 @@
 		"text": "<b>战吼：</b>装备一把5/2的无坚不摧之力。",
 		"flavor": "洛卡拉仍像刚刚加入部落时那样意志坚定，如今她的武器也像她一样强韧。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 66877
@@ -403128,9 +403238,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -404674,7 +404781,9 @@
 		"flavor": "她的信仰，无懈可击。她的盾牌，无法撼动。她的敌人，无可拯救。",
 		"mechanics": [
 			"BATTLECRY",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 67041
@@ -417022,7 +417131,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "装备一把3/1的斧子。"
+		"text": "装备一把3/1的斧子。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67672,
@@ -417203,7 +417316,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "装备一把4/2的斧子。"
+		"text": "装备一把4/2的斧子。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67691,
@@ -417608,7 +417725,8 @@
 		"flavor": "兽人从不说再见。",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -434946,9 +435064,6 @@
 		"set": "Vanilla",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"counterpartCards": [
 			2743,
 			68507
@@ -440227,7 +440342,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"assembleHalves": {
@@ -441482,7 +441599,9 @@
 		"flavor": "“渺小的侏儒！你的傲慢会招致灭亡！”",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -444805,7 +444924,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "BEAST",
@@ -454327,7 +454446,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Brom",
 		"counterpartCards": [
@@ -454673,7 +454794,8 @@
 		"flavor": "拳套武器限时特惠，第二把半价！",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Samwise",
 		"counterpartCards": [
@@ -454959,7 +455081,8 @@
 		"text": "如果你装备着武器，使其获得+1/+1。否则装备一把1/3的武器。",
 		"flavor": "50点DKP玩一下，值！",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Matt Cavotta",
 		"counterpartCards": [
@@ -490388,7 +490511,8 @@
 			"TRIGGER_VISUAL",
 			"UNTOUCHABLE",
 			"DEAL_DAMAGE",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Jun Yan",
 		"hideStats": true,
@@ -507286,7 +507410,9 @@
 		"text": "<b>突袭</b>，<b>亡语：</b>装备一把2/1的蟹钳。",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -536213,7 +536339,11 @@
 		],
 		"set": "The_barrens",
 		"cost": 3,
-		"text": "装备埃提耶什。"
+		"text": "装备埃提耶什。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 73931,
@@ -542745,7 +542875,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "装备一把2/2的\n战刃。（每次使用后都会升级，直至损坏。）"
+		"text": "装备一把2/2的\n战刃。（每次使用后都会升级，直至损坏。）",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74780,
@@ -542760,7 +542894,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "装备一把3/2的\n战刃。（每次使用后都会升级，直至损坏。）"
+		"text": "装备一把3/2的\n战刃。（每次使用后都会升级，直至损坏。）",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74781,
@@ -542775,7 +542913,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "装备一把4/2的\n战刃。（每次使用后都会升级，直至损坏。）"
+		"text": "装备一把4/2的\n战刃。（每次使用后都会升级，直至损坏。）",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74782,
@@ -542790,7 +542932,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "装备一把5/2的\n战刃。（每次使用后都会升级，直至损坏。）"
+		"text": "装备一把5/2的\n战刃。（每次使用后都会升级，直至损坏。）",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74783,
@@ -558374,7 +558520,8 @@
 		"flavor": "每一场派对都该成为变装派对。",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Caroline Gariba",
 		"counterpartCards": [
@@ -571851,7 +571998,8 @@
 		"mechanics": [
 			"DISCOVER",
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -571987,7 +572135,10 @@
 		],
 		"set": "Tb",
 		"faction": "NEUTRAL",
-		"text": "在你的第一个回合，<b>发现</b>一张<b>传说</b>武器牌，其法力值消耗减少（3）点。"
+		"text": "在你的第一个回合，<b>发现</b>一张<b>传说</b>武器牌，其法力值消耗减少（3）点。",
+		"mechanics": [
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 76550,
@@ -593249,7 +593400,9 @@
 		"text": "<b>战吼：</b>装备一把1/3的匕首。<i>（在本回合中你每使用一张其他牌便+1攻击力，\n最高10点！）</i>",
 		"flavor": "我们原本计划推出一张叫做“月亮”的潜行者传说随从牌，可有人突然跳进了取景框。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -595382,7 +595535,8 @@
 		"flavor": "凶器究竟是铅管……烛台……还是这把富有灵性，癫狂，又嗜血的剑？",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"counterpartCards": [
@@ -611797,7 +611951,8 @@
 		"text": "在你的英雄攻击并消灭一个随从后，获得2份\n<b>残骸</b>。",
 		"flavor": "宰一赠一！",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"counterpartCards": [
@@ -612059,7 +612214,8 @@
 		"text": "对一个随从造成$3点伤害。如果该随从死亡，获得一份<b>残骸</b>。",
 		"flavor": "爱情伤人呐。",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"counterpartCards": [
@@ -612188,6 +612344,9 @@
 		},
 		"text": "获得4份<b>残骸</b>。将四个谷物箱洗入你的牌库，当抽到谷物箱时，召唤一个2/2的亡灵。",
 		"flavor": "哦，这不是异味，这是陈年谷物香！",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"artist": "Arthur Gimaldinov",
 		"counterpartCards": [
 			78335,
@@ -614199,6 +614358,10 @@
 		"attack": 5,
 		"health": 4,
 		"text": "<b>休眠</b>3回合。唤醒时，装备一把4/2的巨弓。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Melvin Chan",
 		"referencedTags": [
 			"DORMANT"
@@ -615239,7 +615402,11 @@
 		],
 		"set": "Stormwind",
 		"cost": 2,
-		"text": "装备一把1/2的匕首。"
+		"text": "装备一把1/2的匕首。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 78447,
@@ -616596,7 +616763,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"text": "+1/+1和<b>扰魔</b>。"
 	},
 	{
@@ -616761,7 +616928,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -617297,9 +617464,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -617628,7 +617792,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"attack": 1,
 		"health": 1,
@@ -621317,7 +621481,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "UNDEAD",
 		"races": [
@@ -641402,7 +641566,8 @@
 		"text": "<b>战吼：</b>随机绞碎你牌库中的一个随从，获得4份<b>残骸</b>。",
 		"flavor": "部落和联盟围攻冰冠堡垒之后，顺手把这些机器带了回去，用在了肉铺里。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "David Kang",
 		"referencedTags": [
@@ -641660,9 +641825,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -649960,7 +650122,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -654166,7 +654328,8 @@
 		"text": "<b>战吼：</b>获得一份<b>残骸</b>。",
 		"flavor": "包在它身上。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "MAR Studio",
 		"referencedTags": [
@@ -657890,6 +658053,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "装备一把1/2的匕首。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657908,6 +658075,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "装备一把1/2的匕首。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657926,6 +658097,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "装备一把2/2的匕首。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -657944,6 +658119,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "装备一把2/2的匕首。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -658027,7 +658206,11 @@
 		"set": "Stormwind",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "装备一把2/2的匕首。"
+		"text": "装备一把2/2的匕首。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 80928,
@@ -659301,7 +659484,8 @@
 		"cost": 2,
 		"text": "装备一把战士武器。每回合切换。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -662553,7 +662737,8 @@
 		"text": "<b>战吼：</b>\n消灭所有其他随从。每消灭一个敌方随从，获得1份<b>残骸</b>。",
 		"flavor": "死后继续按键，向同伴“借”一条魂。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"counterpartCards": [
@@ -664326,7 +664511,8 @@
 		"text": "<b>发现</b>一把武器并装备，然后消灭所有随从。<b>结盟：</b>战士。",
 		"flavor": "他们叫她放下战锤。这是他们犯下的最后一个错误。",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"ALLIED"
@@ -675153,7 +675339,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "ELEMENTAL",
 		"races": [
@@ -688823,9 +689009,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -696851,6 +697034,10 @@
 		"spellSchool": "FIRE",
 		"text": "装备一把4/2的剑。随机使你手牌中的一张随从牌获得+4/+2。",
 		"flavor": "很简单，把剑扔进太阳里就行。",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"relatedCardDbfIds": [
 			86415
@@ -707883,9 +708070,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -709635,7 +709819,8 @@
 		"cost": 2,
 		"text": "随机装备一把你的职业的武器，并将其耐久度变为1点。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -716718,7 +716903,9 @@
 		"text": "<b>突袭</b>，<b>亡语：</b>装备一把2/1的蟹钳。",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -735290,7 +735477,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -742069,7 +742256,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"text": "<b>抽到时施放</b>\n召唤一个2/2的亡灵农夫。",
 		"mechanics": [
@@ -753368,6 +753555,7 @@
 		"text": "随机将一张战士随从牌，法术牌和武器牌分别置入你的\n手牌。",
 		"flavor": "比伊利丹的仓库整洁多了。",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Jason Kang",
@@ -766523,7 +766711,9 @@
 		"text": "每当你的武器被摧毁时，随机装备一把恶魔猎手武器。",
 		"flavor": "她玩的是吉他？不，是打击乐。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Juan Calle",
 		"audio2": {
@@ -770359,7 +770549,9 @@
 		"text": "<b>战吼：</b>双方玩家各装备一把1/2的麦克风。你对手的麦克风使其受到的所有伤害增加1点！",
 		"flavor": "如果这就是机器人觉醒的后果，那我也要觉醒！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mooncolony",
 		"availableAsSignature": true,
@@ -782195,7 +782387,8 @@
 		"text": "<b>亡语：</b><b>发现</b>一张武器牌。",
 		"mechanics": [
 			"DEATHRATTLE",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -787347,7 +787540,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 3,
 		"race": "UNDEAD",
 		"races": [
@@ -806165,7 +806358,9 @@
 		"text": "<b>亡语：</b>装备一把2/3的冰斧翼刃。",
 		"flavor": "比符文巨斧更强的是什么？",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			92738,
@@ -806511,6 +806706,9 @@
 		"cost": 3,
 		"text": "获得1份<b>残骸</b>，消灭1个敌方随从，抽1张牌。<i>（效果会随着对决进度提升）</i>",
 		"flavor": "斯嘉丽也曾是天灾军团的一员，知道它们的弱点",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
 		},
@@ -808656,6 +808854,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "获得一份<b>残骸</b>。抽一张牌。",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"referencedTags": [
 			"CORPSE"
 		]
@@ -843835,7 +844036,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -843892,7 +844093,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -843949,7 +844150,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -844003,7 +844204,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"attack": 1,
@@ -844069,7 +844270,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"attack": 4,
@@ -844124,7 +844325,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "BEAST",
@@ -844194,7 +844395,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -844255,7 +844456,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "FROST",
@@ -844285,7 +844486,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -844340,7 +844541,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 2,
@@ -844369,7 +844570,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844428,7 +844629,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 10,
 		"health": 30,
@@ -844579,7 +844780,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "BEAST",
@@ -844633,7 +844834,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844693,7 +844894,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -844765,7 +844966,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"race": "DRAGON",
@@ -844820,7 +845021,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -844896,7 +845097,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"spellSchool": "FROST",
@@ -844925,7 +845126,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "获得10点护甲值。使你对手的手牌中所有随从牌的法力值消耗减少（2）点。",
@@ -844950,7 +845151,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "MURLOC",
@@ -845011,7 +845212,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845086,7 +845287,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845143,7 +845344,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 3,
@@ -845215,7 +845416,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "BEAST",
@@ -845273,7 +845474,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845351,7 +845552,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -845380,7 +845581,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845435,7 +845636,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -845461,7 +845662,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "复制你的手牌并洗入你的牌库。",
@@ -845492,7 +845693,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "MURLOC",
@@ -845547,7 +845748,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -845616,7 +845817,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -845673,7 +845874,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -845733,7 +845934,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"health": 30,
@@ -845927,7 +846128,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"spellSchool": "HOLY",
@@ -846012,7 +846213,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -846038,7 +846239,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -846107,7 +846308,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 1,
 		"text": "对一个随从投掷你的武器。武器会造成伤害，然后移回你的手牌。",
@@ -846132,7 +846333,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 2,
@@ -846232,7 +846433,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"attack": 1,
@@ -846291,7 +846492,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"spellSchool": "SHADOW",
@@ -846318,7 +846519,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "SHADOW",
@@ -846347,7 +846548,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "BEAST",
@@ -846402,7 +846603,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -846459,7 +846660,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -846521,7 +846722,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"text": "从你的牌库中抽两张武器牌。",
@@ -846552,7 +846753,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -846706,7 +846907,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -846732,7 +846933,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -846786,7 +846987,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -846844,7 +847045,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 8,
 		"spellSchool": "FROST",
@@ -846879,7 +847080,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"text": "使你的英雄获得3点护甲值，并在本回合中获得\n+3攻击力。",
@@ -846973,7 +847174,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "ELEMENTAL",
@@ -847028,7 +847229,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -847093,7 +847294,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -847144,7 +847345,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "DEMON",
@@ -847199,7 +847400,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -847256,7 +847457,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 4,
@@ -847324,7 +847525,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 1,
@@ -847354,7 +847555,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -847377,7 +847578,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"race": "ELEMENTAL",
@@ -847431,7 +847632,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -847485,7 +847686,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"faction": "NEUTRAL",
@@ -847512,7 +847713,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"attack": 1,
@@ -847542,7 +847743,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -847601,7 +847802,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"health": 30,
@@ -847759,7 +847960,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "MECH",
@@ -847867,7 +848068,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 4,
@@ -847925,7 +848126,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 4,
@@ -847991,7 +848192,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -848052,7 +848253,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"attack": 5,
@@ -848102,7 +848303,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 3,
@@ -848220,7 +848421,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "PIRATE",
@@ -848275,7 +848476,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"text": "触发一个友方随从的<b>亡语</b>。",
@@ -848312,7 +848513,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -848371,7 +848572,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -848433,7 +848634,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848496,7 +848697,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848558,7 +848759,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848619,7 +848820,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "抽一张牌。如果这张牌有<b>亡语</b>，则再次施放本法术。",
@@ -848644,7 +848845,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -848706,7 +848907,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -848760,7 +848961,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -848817,7 +849018,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "DRAENEI",
@@ -848880,7 +849081,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
@@ -848888,7 +849089,9 @@
 		"text": "<b>战吼：</b>装备一把4/3的影之哀伤，影之哀伤同时对其攻击目标相邻的随从造成伤害。",
 		"flavor": "“你敢挑战我？来啊！马上你就会咽下最后一口气——然后，你就是我的了。”",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -849112,7 +849315,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 7,
 		"spellSchool": "SHADOW",
@@ -849138,7 +849341,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 3,
@@ -849168,7 +849371,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
@@ -849315,7 +849518,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -849384,7 +849587,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -849408,7 +849611,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "DRAGON",
@@ -849471,7 +849674,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -849546,7 +849749,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849650,7 +849853,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 11,
 		"race": "ELEMENTAL",
@@ -849704,7 +849907,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849770,7 +849973,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -849824,7 +850027,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -849851,7 +850054,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"spellSchool": "NATURE",
@@ -849883,7 +850086,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -849939,7 +850142,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"attack": 2,
@@ -849992,7 +850195,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -850046,7 +850249,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -850101,7 +850304,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -850162,7 +850365,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"health": 30,
@@ -850309,7 +850512,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -850379,7 +850582,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -850436,7 +850639,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "NATURE",
@@ -850492,7 +850695,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -850518,7 +850721,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -850578,7 +850781,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 10,
 		"text": "造成$5点伤害。抽五张牌。获得5点护甲值。召唤一个5/5的食尸鬼。",
@@ -850610,7 +850813,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -850636,7 +850839,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -850645,7 +850848,8 @@
 		"flavor": "“过来，忏悔！曾经的我只是圣光的仆人。但现在，我将独自审判你。”",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -850792,7 +850996,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -850943,7 +851147,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -851004,7 +851208,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -851068,7 +851272,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "<b>奥秘：</b>当你的随从受到攻击时，召唤一条2/3并具有<b>剧毒</b>的眼镜蛇。",
@@ -851099,7 +851303,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 2,
@@ -851165,7 +851369,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -851226,7 +851430,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -851258,7 +851462,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -851312,7 +851516,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -868507,7 +868711,8 @@
 		"text": "召唤三个{0}的白银之手新兵，装备一把1/4的武器。",
 		"flavor": "请不要辜负这些新兵的一腔热血，还有这把锤子。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"counterpartCards": [
@@ -877875,7 +878080,9 @@
 		"flavor": "阿格拉玛曾是萨格拉斯信赖的副官，在萨格拉斯堕落之前与他一道扫荡诸界，对战恶魔大军。",
 		"mechanics": [
 			"BATTLECRY",
-			"TITAN"
+			"TITAN",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsDiamond": true,
@@ -879511,7 +879718,8 @@
 		"flavor": "唔，符文能量快见底了。最好找个符务区。",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Alex Stone",
 		"audio2": {
@@ -896758,7 +896966,8 @@
 		"text": "<b>被动</b>\n每回合中，在你第一次获得<b>残骸</b>后，额外获得1份<b>残骸</b>。",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATE_CORPSE"
 		],
 		"hideStats": true,
 		"referencedTags": [
@@ -899030,7 +899239,8 @@
 		"text": "<b>战吼：</b>在本局对战中，如果你<b>锻造</b>过卡牌，则制造一张自定义的武器牌。",
 		"flavor": "永恒之火？只有4点生命值？！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
@@ -911239,7 +911449,8 @@
 		"flavor": "如果说还有什么能治愈荒芜之地的话，那一定是青蛙之力！",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Juan Calle",
 		"availableAsDiamond": true,
@@ -917034,7 +917245,8 @@
 		"mechanics": [
 			"TRIGGER_VISUAL",
 			"END_OF_TURN",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Jakub Kasper",
 		"referencedTags": [
@@ -918229,7 +918441,8 @@
 		"text": "<b>战吼：</b>获得一份<b>残骸</b>。",
 		"flavor": "包在它身上。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "MAR Studio",
 		"referencedTags": [
@@ -918926,7 +919139,8 @@
 		"text": "在你的英雄攻击并消灭一个随从后，获得2份\n<b>残骸</b>。",
 		"flavor": "宰一赠一！",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"referencedTags": [
@@ -919430,7 +919644,8 @@
 		"text": "对一个随从造成$3点伤害。如果该随从死亡，获得一份<b>残骸</b>。",
 		"flavor": "爱情伤人呐。",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"otherTags": [
@@ -919902,7 +920117,8 @@
 		"text": "<b>战吼：</b>\n消灭所有其他随从。每消灭一个敌方随从，获得1份<b>残骸</b>。",
 		"flavor": "死后继续按键，向同伴“借”一条魂。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"referencedTags": [
@@ -920089,7 +920305,8 @@
 		"text": "召唤三个{0}的白银之手新兵，装备一把1/4的武器。",
 		"flavor": "请不要辜负这些新兵的一腔热血，还有这把锤子。",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Hayes",
 		"otherTags": [
@@ -920846,7 +921063,8 @@
 		"text": "<b>战吼：</b>随机绞碎你牌库中的一个随从，获得3份<b>残骸</b>。",
 		"flavor": "部落和联盟围攻冰冠堡垒之后，顺手把这些机器带了回去，用在了肉铺里。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "David Kang",
 		"referencedTags": [
@@ -926236,7 +926454,8 @@
 		"flavor": "“抱歉啦，小黝，我在工作呢。”",
 		"mechanics": [
 			"DISCOVER",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Hideaki Takamura",
 		"referencedTags": [
@@ -941310,9 +941529,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -946667,7 +946883,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"FORGED",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Kevin Sidharta",
 		"referencedTags": [
@@ -950878,7 +951095,9 @@
 		"flavor": "这家伙有多狠？他每天的早餐就是一把剑！连牛奶都不喝。",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Mike Sass",
 		"counterpartCards": [
@@ -984352,9 +984571,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -991577,9 +991793,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -999954,7 +1000167,8 @@
 		"text": "<b>发现</b>一张来自过去的圣骑士武器牌，使其获得+1/+1。",
 		"flavor": "想替你那个死在西部荒野的魔兽世界专家模式角色报仇吗？那就来吧！",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "L. Lullabi & K. Turovec"
 	},
@@ -1033250,7 +1033464,9 @@
 		"text": "<b>战吼：</b>装备一个会施放有用的法师法术的0/6的魔法智慧之球！",
 		"flavor": "卡德加卡德加告诉我，这世上白头发高个子又帅气的法师当中最聪明的是哪一个？",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ramzy Kamen",
 		"relatedCardDbfIds": [
@@ -1039353,9 +1039569,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1066743,7 +1066956,8 @@
 		"text": "<b>战吼：</b>\n消灭所有其他随从。每消灭一个敌方随从，获得1份<b>残骸</b>。",
 		"flavor": "死后继续按键，向同伴“借”一条魂。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Tanamaes Leejierasaes",
 		"counterpartCards": [
@@ -1067246,7 +1067460,8 @@
 		"text": "在你的英雄攻击并消灭一个随从后，获得2份\n<b>残骸</b>。",
 		"flavor": "宰一赠一！",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Hideaki Takamura",
 		"counterpartCards": [
@@ -1073774,7 +1073989,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 6,
@@ -1073831,7 +1074046,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -1073892,7 +1074107,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"attack": 3,
@@ -1080333,9 +1080548,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1106999,7 +1107211,9 @@
 		"cost": 0,
 		"text": "<b>被动</b>\n在你的回合开始时，如果你未装备武器，则装备你手牌中最左边的武器。",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -1110423,7 +1110637,8 @@
 		"text": "对一个随从造成$3点伤害。如果该随从死亡，获得一份<b>残骸</b>。",
 		"flavor": "爱情伤人呐。",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"artist": "Alex Garner",
 		"counterpartCards": [
@@ -1112780,7 +1112995,9 @@
 		"set": "Tb",
 		"text": "<b>被动</b>\n在你的回合开始时，如果你未装备武器，则装备你手牌中最左边的武器。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -1121563,9 +1121780,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1123398,7 +1123612,9 @@
 		"flavor": "不入龙穴，焉得招惹守护者！",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Ramzy Kamen",
 		"assembleHalves": {
@@ -1157198,9 +1157414,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1159083,9 +1159296,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1172525,7 +1172735,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"COMBO",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		],
 		"artist": "Luca Zontini",
 		"audio2": {
@@ -1178447,7 +1178658,8 @@
 		"flavor": "每一场派对都该成为变装派对。",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"artist": "Caroline Gariba",
 		"counterpartCards": [
@@ -1180104,7 +1180316,8 @@
 		"flavor": "凶器究竟是铅管……烛台……还是这把富有灵性，癫狂，又嗜血的剑？",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"counterpartCards": [
@@ -1183732,7 +1183945,9 @@
 		"text": "<b>战吼：</b>装备一把1/3的匕首。<i>（在本回合中你每使用一张其他牌便+1攻击力，\n最高10点！）</i>",
 		"flavor": "我们原本计划推出一张叫做“月亮”的潜行者传说随从牌，可有人突然跳进了取景框。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1203990,9 +1204205,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1219565,9 +1219777,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1223549,7 +1223758,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"REWIND",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Kleston Marques",
 		"audio2": {
@@ -1234176,7 +1234386,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"REBORN",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
@@ -1249070,9 +1249281,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1253223,6 +1253431,9 @@
 		},
 		"text": "获得4份<b>残骸</b>。将四个谷物箱洗入你的牌库，当抽到谷物箱时，召唤一个2/2的亡灵。",
 		"flavor": "哦，这不是异味，这是陈年谷物香！",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"artist": "Arthur Gimaldinov",
 		"counterpartCards": [
 			78335,
@@ -1288421,9 +1288632,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1336660,9 +1336868,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1346891,7 +1347096,8 @@
 		"text": "<b>亡语：</b>随机获取一张武器牌。",
 		"flavor": "能吃又能打！",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		],
 		"artist": "Gabriel Lopes",
 		"audio2": {
@@ -1355779,6 +1355985,7 @@
 		"flavor": "阿扎达斯是艾泽拉斯首位附魔+锻造。这都是因为泰坦们给公会银行攒足了材料，然后就去度假了，一去就是好几个资料片。",
 		"mechanics": [
 			"BATTLECRY",
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"artist": "Grafit",
@@ -1363386,7 +1363593,9 @@
 		"health": 1,
 		"text": "<b><b>连击</b>：</b>装备一把1/2的匕首。",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Vladimir Kafanov",
 		"relatedCardDbfIds": [
@@ -1373015,9 +1373224,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1381163,9 +1381369,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1385449,6 +1385652,7 @@
 		},
 		"artist": "BOSi Studio",
 		"otherTags": [
+			"CARES_ABOUT_RUNES",
 			"SUMMONS_MINIONS"
 		]
 	},
@@ -1385476,7 +1385680,10 @@
 		"text": "本牌在你手中时，会根据你使用的符文牌的符文变形。",
 		"flavor": "终极传说守门员。",
 		"artist": "Mauricio Herrera",
-		"availableAsSignature": true
+		"availableAsSignature": true,
+		"otherTags": [
+			"CARES_ABOUT_RUNES"
+		]
 	},
 	{
 		"dbfId": 131128,
@@ -1406534,9 +1406741,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -1417946,7 +1418150,9 @@
 		"text": "<b>亡语：</b>在本局对战中如果有7只你的艾尔文野猪死亡，装备一把15/3的锯齿符文剑。<i>（0/7）</i>",
 		"flavor": "知足吧，原本需求的数量高多了。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"artist": "Todd Harris",
 		"audio2": {
@@ -1419049,9 +1419255,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>英雄技能</b>\n装备一把2/2的\n匕首。",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]

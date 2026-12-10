@@ -4508,7 +4508,8 @@
 		"faction": "NEUTRAL",
 		"text": "If you have a weapon, give it +1/+1. Otherwise equip a 1/3 weapon.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			1661
@@ -4846,7 +4847,8 @@
 		"text": "<b>Battlecry:</b> Equip a 2/2 weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			1707
@@ -7032,7 +7034,9 @@
 		"text": "<b>Battlecry:</b> Equip a 3/8 Blood Fury.",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -7990,7 +7994,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"assembleHalves": {
 			"first": {
@@ -16469,7 +16475,8 @@
 		"cost": 3,
 		"text": "Summon three {0} Silver Hand Recruits. Equip a 1/4 Weapon.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -17875,7 +17882,8 @@
 		"text": "<b>Battlecry:</b> Equip a random weapon for each player.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -21708,7 +21716,8 @@
 		"cost": 1,
 		"text": "Equip a weapon that grows as your opponent plays cards.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -22964,7 +22973,8 @@
 		"set": "Brm",
 		"text": "Equip a weapon that grows as your opponent plays cards.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -26579,9 +26589,6 @@
 		"set": "Legacy",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -35955,7 +35962,8 @@
 		"text": "<b>Battlecry:</b> Equip a random weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -37448,7 +37456,9 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Equip a 1/3 Rusty Hook.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"availableAsSignature": true,
 		"relatedCardDbfIds": [
@@ -38862,7 +38872,9 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> Equip a 5/2 Massive Runeblade.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -42053,7 +42065,8 @@
 		"health": 2,
 		"text": "<b>Deathrattle:</b> Add a 3/2 weapon to your hand.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			39821
@@ -42197,7 +42210,9 @@
 		"health": 7,
 		"text": "<b>Battlecry:</b> Equip Atiesh, Greatstaff of the Guardian.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			40360
@@ -51687,7 +51702,10 @@
 		"cost": 1,
 		"attack": 1,
 		"durability": 1,
-		"text": "Transforms into a new weapon when in hand that changes each turn."
+		"text": "Transforms into a new weapon when in hand that changes each turn.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 41425,
@@ -61147,7 +61165,8 @@
 		"text": "<b>Battlecry:</b> Equip a 5/3 <b>Lifesteal</b> weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -61423,7 +61442,9 @@
 		"armor": 5,
 		"text": "<b>Battlecry</b>: Equip a 4/3 Shadowmourne that also damages adjacent minions.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -65227,7 +65248,8 @@
 		"text": "Gain 5 Armor.\nEquip a 5/2 weapon.",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -66551,9 +66573,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -67893,7 +67912,11 @@
 			"NEUTRAL"
 		],
 		"set": "Lootapalooza",
-		"text": "+4/+2.\n<b>Deathrattle:</b> Equip a 4/2 Val'anyr."
+		"text": "+4/+2.\n<b>Deathrattle:</b> Equip a 4/2 Val'anyr.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 46263,
@@ -73165,7 +73188,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Discover</b> a Legendary weapon and equip it.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 229
@@ -78176,6 +78200,10 @@
 		"rarity": "Common",
 		"cost": 2,
 		"text": "Each player equips a 2/3 weapon and\ngains 6 Armor.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"relatedCardDbfIds": [
 			49473
 		]
@@ -78628,7 +78656,9 @@
 		"text": "<b>Passive</b>\nWhenever your weapon is destroyed, equip a random weapon.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -86335,7 +86365,8 @@
 		"cost": 2,
 		"text": "<b>Discover</b> one of Tess's weapons and equip it. Return this to your hand.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			48452,
@@ -93863,7 +93894,8 @@
 		"text": "<b>Discover</b> a weapon <i>(from another class)</i>.",
 		"mechanics": [
 			"DISCOVER",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -99625,7 +99657,9 @@
 		"health": 6,
 		"text": "<b>Battlecry:</b> Equip Thori'dal, the Stars' Fury.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			54157
@@ -100263,7 +100297,9 @@
 		"armor": 0,
 		"text": "<b>Battlecry</b>: Equip a 4/3 Shadowmourne that also damages adjacent minions.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -100310,7 +100346,8 @@
 		"text": "<b>Battlecry:</b> Equip a 5/3 <b>Lifesteal</b> weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -111859,6 +111896,9 @@
 		"rarity": "Common",
 		"cost": 3,
 		"text": "Add a random Hunter Beast, <b>Secret</b>, and weapon to your hand.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"SECRET"
 		]
@@ -115611,6 +115651,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "[x]Equip a 3/2 Blade with\n<b>Immune</b> while attacking.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"IMMUNE"
 		]
@@ -116696,6 +116740,10 @@
 		"cost": 1,
 		"spellSchool": "SHADOW",
 		"text": "Each player equips\na 2/2 Knife with <b>Poisonous</b>.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"POISONOUS"
 		],
@@ -116808,7 +116856,9 @@
 		"armor": 10,
 		"text": "<b>Battlecry</b>: Equip a 4/3 Shadowmourne that also damages adjacent minions.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -117336,7 +117386,8 @@
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
 			"HIDE_STATS",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -121139,7 +121190,9 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> If your deck has no Neutral cards, equip a 4/2 Truesilver Champion.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			57936
@@ -122886,7 +122939,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Equip one of your destroyed weapons.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON"
 		]
 	},
 	{
@@ -130938,7 +130992,8 @@
 		"spellSchool": "HOLY",
 		"text": "Equip a 1/4 weapon. Change the Health of all enemy minions to 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			57738
@@ -131916,6 +131971,10 @@
 		"attack": 2,
 		"health": 2,
 		"text": "<b>Dormant</b> for 2 turns.\nWhen this awakens,\nequip a 3/2 Axe.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		],
@@ -135040,7 +135099,8 @@
 		"mechanics": [
 			"HIDE_STATS",
 			"TRIGGER_VISUAL",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -137694,6 +137754,8 @@
 		"text": "[x]<b>Battlecry:</b> Summon\n4 random Demons.\nEquip a 5/2 Claw.",
 		"mechanics": [
 			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON",
 			"SUMMONS_DEMON"
 		],
 		"tags": {
@@ -138854,7 +138916,9 @@
 		"armor": 5,
 		"text": "[x]<b>Battlecry:</b> Draw 4 minions.\nGive them +4/+4.\nEquip a 5/2 Claw.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55805
@@ -138936,7 +139000,9 @@
 		"armor": 5,
 		"text": "[x]<b>Battlecry:</b> Destroy 4\nrandom enemy minions.\nEquip a 5/2 Claw.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55810
@@ -138991,7 +139057,9 @@
 		"armor": 5,
 		"text": "[x]<b>Battlecry:</b> Draw 4 cards.\nThey cost (0).\nEquip a 5/2 Claw.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55806
@@ -139173,7 +139241,9 @@
 		"armor": 5,
 		"text": "[x]<b>Battlecry:</b> Summon two\n8/8 Storms with <b>Rush</b>.\nEquip a 5/2 Claw.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 55808
@@ -140911,7 +140981,8 @@
 		"cost": 2,
 		"text": "Equip a random\nweapon and set its\nDurability to 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -142930,7 +143001,8 @@
 		"text": "Equip a random weapon, if you already have one give it +1 Attack.",
 		"mechanics": [
 			"AI_MUST_PLAY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -145762,6 +145834,9 @@
 		"set": "Uldum",
 		"cost": 1,
 		"text": "[x]<b>Discover</b> a weapon \nfrom any class. Add it \nto your Adventure Deck\n with +2/+2.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DISCOVER"
 		]
@@ -159998,7 +160073,8 @@
 			"OUTCAST",
 			"RUSH",
 			"WINDFURY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -167605,7 +167681,9 @@
 		"text": "<b>Taunt</b>\n<b>Battlecry:</b> Equip a 3/2 Sword.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			62240
@@ -173713,7 +173791,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Add a random weapon to your hand.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -175238,6 +175317,7 @@
 		"cost": 3,
 		"text": "Add a random Warrior minion, spell, and weapon to your hand.",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		]
 	},
@@ -176596,7 +176676,8 @@
 		"text": "<b>Battlecry:</b> <b>Discover</b> a Beast, <b>Secret</b>, or weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"SECRET"
@@ -181389,7 +181470,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"FRENZY",
-			"GIVES_ARMOR"
+			"GIVES_ARMOR",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			63376
@@ -187650,7 +187733,9 @@
 		"text": "<b>Questline:</b> Play 3 different 1-Cost cards.\n<b>Reward:</b> Equip a 1/4 Light's Justice.",
 		"mechanics": [
 			"QUESTLINE",
-			"QUESTLINE_PART"
+			"QUESTLINE_PART",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"questRewardDbfId": 64309,
 		"relatedCardDbfIds": [
@@ -189735,7 +189820,8 @@
 		"text": "<b>Battlecry:</b> Equip a random weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -192530,7 +192616,8 @@
 		"spellSchool": "HOLY",
 		"text": "<b>Discover</b> a <b>Secret</b>, weapon, or <b>Divine Shield</b> minion.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"DIVINE_SHIELD",
@@ -192859,7 +192946,9 @@
 		"faction": "NEUTRAL",
 		"text": "Equip a 1/2 Dagger.\n<b>Combo:</b> Equip a 2/2 Dagger instead.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -193423,7 +193512,9 @@
 		"health": 1,
 		"text": "[x]<b>Deathrattle:</b> If you had 10\nElwynn Boars die this game,\nequip a 15/3 Sword of a\n Thousand Truths. <i>(0/10)</i>",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			64772
@@ -198833,6 +198924,10 @@
 		"cost": 4,
 		"faction": "NEUTRAL",
 		"text": "Equip a 3/4 Hammer that grants <b>Taunt</b> and <b>Divine Shield</b> to a friendly minion\nafter attacking.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -198850,6 +198945,10 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Equip a 3/4 Hammer that grants <b>Taunt</b> and <b>Divine Shield</b> to a friendly minion\nafter attacking.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -200292,7 +200391,9 @@
 		"text": "<b>Passive</b>\nWhenever your weapon is destroyed, equip a random weapon of the same cost. Give it +1 Attack.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -200672,7 +200773,9 @@
 		"text": "[x]<b>Lifesteal</b>\n<b>Deathrattle:</b> Equip a 2/3\n Stirring Rod with <b>Lifesteal</b>.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"LIFESTEAL"
+			"LIFESTEAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			66679
@@ -207466,7 +207569,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -207517,7 +207622,8 @@
 		"cost": 5,
 		"text": "Equip a 1/4 weapon. Change the Health of all enemy minions to 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -207693,7 +207799,9 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> If your deck has no Neutral cards, equip a 4/2 Truesilver Champion.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -209124,7 +209232,9 @@
 		"armor": 10,
 		"text": "<b>Battlecry:</b> Equip a 5/2 Unstoppable Force.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 66877
@@ -209849,9 +209959,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -210823,7 +210930,9 @@
 		"text": "[x]<b>Battlecry:</b> Deal 2\ndamage to all enemies.\nEquip a 2/5\nImmovable Object.",
 		"mechanics": [
 			"BATTLECRY",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 67041
@@ -215456,7 +215565,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Equip a 3/1 Axe."
+		"text": "Equip a 3/1 Axe.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67672,
@@ -215627,7 +215740,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Equip a 4/2 Axe."
+		"text": "Equip a 4/2 Axe.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 67691,
@@ -215876,7 +215993,8 @@
 		"text": "Gain 5 Armor. Equip a random weapon.",
 		"mechanics": [
 			"GIVES_ARMOR",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -223122,10 +223240,7 @@
 		],
 		"set": "Vanilla",
 		"cost": 2,
-		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		]
+		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon."
 	},
 	{
 		"dbfId": 68508,
@@ -225752,7 +225867,9 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"assembleHalves": {
 			"first": {
@@ -226326,7 +226443,9 @@
 		"text": "<b>Battlecry:</b> Equip a 3/8 Blood Fury.",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 1178
@@ -227658,7 +227777,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "BEAST",
@@ -231979,7 +232098,9 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -232130,7 +232251,8 @@
 		"text": "<b>Battlecry:</b> Equip a 2/2 weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -232227,7 +232349,8 @@
 		"faction": "NEUTRAL",
 		"text": "If you have a weapon, give it +1/+1. Otherwise equip a 1/3 weapon.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -249770,7 +249893,8 @@
 			"TRIGGER_VISUAL",
 			"UNTOUCHABLE",
 			"DEAL_DAMAGE",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true,
 		"otherTags": [
@@ -257660,7 +257784,9 @@
 		"text": "<b>Rush</b>\n<b>Deathrattle:</b> Equip a 2/1 Claw.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -272529,7 +272655,11 @@
 		],
 		"set": "The_barrens",
 		"cost": 3,
-		"text": "Equip Atiesh."
+		"text": "Equip Atiesh.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 73931,
@@ -275276,7 +275406,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Equip a 2/2 Glaive.\n(Upgrades after each use until broken.)"
+		"text": "Equip a 2/2 Glaive.\n(Upgrades after each use until broken.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74780,
@@ -275290,7 +275424,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Equip a 3/2 Glaive.\n(Upgrades after each use until broken.)"
+		"text": "Equip a 3/2 Glaive.\n(Upgrades after each use until broken.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74781,
@@ -275304,7 +275442,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Equip a 4/2 Glaive.\n(Upgrades after each use until broken.)"
+		"text": "Equip a 4/2 Glaive.\n(Upgrades after each use until broken.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74782,
@@ -275318,7 +275460,11 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Equip a 5/2 Glaive.\n(Upgrades after each use until broken.)"
+		"text": "Equip a 5/2 Glaive.\n(Upgrades after each use until broken.)",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 74783,
@@ -284117,7 +284263,8 @@
 		"text": "<b>Battlecry:</b> <b>Discover</b> a weapon. If your opponent guesses your choice, they get a copy.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -291326,7 +291473,8 @@
 		"mechanics": [
 			"DISCOVER",
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -291454,7 +291602,10 @@
 		],
 		"set": "Tb",
 		"faction": "NEUTRAL",
-		"text": "On your first turn, <b>Discover</b> a <b>Legendary</b> weapon. It costs (3) less."
+		"text": "On your first turn, <b>Discover</b> a <b>Legendary</b> weapon. It costs (3) less.",
+		"mechanics": [
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 76550,
@@ -303902,7 +304053,9 @@
 		"health": 4,
 		"text": "[x]<b>Battlecry:</b> Equip a 1/3\nDagger. <i>(+1 Attack for\neach other card you played\nthis turn, up to 10!)</i>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -305420,7 +305573,8 @@
 		"text": "<b>Rush</b>\nAfter this attacks, equip it.",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			77705
@@ -313999,7 +314153,8 @@
 		"durability": 2,
 		"text": "After your hero attacks and kills a minion, gain 2 <b>Corpses</b>.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -314163,7 +314318,8 @@
 		},
 		"text": "Deal $3 damage to\n a minion. If it dies,\ngain a <b>Corpse</b>.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -314238,6 +314394,9 @@
 			"UNHOLYRUNE": 2
 		},
 		"text": "Gain 4 <b>Corpses</b>. Shuffle four Crates into your deck that summon a 2/2 Undead when drawn.",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"referencedTags": [
 			"CORPSE"
 		],
@@ -315285,6 +315444,10 @@
 		"attack": 5,
 		"health": 4,
 		"text": "<b>Dormant</b> for 3 turns. \nWhen this awakens, equip a 4/2 Greatbow.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		],
@@ -315767,7 +315930,11 @@
 		],
 		"set": "Stormwind",
 		"cost": 2,
-		"text": "Equip a 1/2 Dagger."
+		"text": "Equip a 1/2 Dagger.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 78447,
@@ -316830,7 +316997,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"text": "+1/+1 and <b>Elusive</b>."
 	},
 	{
@@ -316970,7 +317137,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -317172,9 +317339,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -317384,7 +317548,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"attack": 1,
 		"health": 1,
@@ -320531,7 +320695,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "UNDEAD",
 		"races": [
@@ -327695,7 +327859,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Shred a random minion in your deck to gain 4 <b>Corpses.</b>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -327795,9 +327960,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -331593,7 +331755,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -333964,7 +334126,8 @@
 		"health": 3,
 		"text": "<b>Battlecry</b>: Gain a <b>Corpse</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -334953,6 +335116,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Equip a 1/2 Dagger.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -334970,6 +335137,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Equip a 1/2 Dagger.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -334987,6 +335158,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Equip a 2/2 Dagger.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -335004,6 +335179,10 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Equip a 2/2 Dagger.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"referencedTags": [
 			"DORMANT"
 		]
@@ -335083,7 +335262,11 @@
 		"set": "Stormwind",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Equip a 2/2 Dagger."
+		"text": "Equip a 2/2 Dagger.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		]
 	},
 	{
 		"dbfId": 80928,
@@ -335922,7 +336105,8 @@
 		"cost": 2,
 		"text": "Equip a Warrior weapon.\nSwaps each turn.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -338615,7 +338799,8 @@
 		"health": 5,
 		"text": "[x]<b>Battlecry:</b> Destroy all other\nminions. Gain 1 <b>Corpse</b> for\neach enemy destroyed.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -339841,7 +340026,8 @@
 		"cost": 7,
 		"text": "<b>Discover</b> a weapon and equip it, then destroy all minions. <b>Allied:</b> Warrior.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"ALLIED"
@@ -347478,7 +347664,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 2,
 		"race": "ELEMENTAL",
 		"races": [
@@ -352713,9 +352899,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -355438,6 +355621,10 @@
 		"cost": 4,
 		"spellSchool": "FIRE",
 		"text": "Equip a 4/2 Sword.\nGive a random minion\nin your hand +4/+2.",
+		"mechanics": [
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
+		],
 		"relatedCardDbfIds": [
 			86415
 		]
@@ -362840,9 +363027,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -364115,7 +364299,8 @@
 		"cost": 2,
 		"text": "Equip a random weapon from your class and set its Durability to 1.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -367898,7 +368083,9 @@
 		"text": "<b>Rush</b>\n<b>Deathrattle:</b> Equip a 2/1 Claw.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -378727,7 +378914,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"race": "UNDEAD",
 		"races": [
@@ -383281,7 +383468,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 1,
 		"text": "<b>Casts When Drawn</b>\nSummon a 2/2 Undead Peasant.",
 		"mechanics": [
@@ -391166,6 +391353,7 @@
 		"cost": 3,
 		"text": "Add a random Warrior minion, spell, and weapon to your hand.",
 		"mechanics": [
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		]
 	},
@@ -398061,7 +398249,9 @@
 		"health": 6,
 		"text": "[x]Whenever your weapon is\ndestroyed, equip a random\nDemon Hunter weapon.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -400475,7 +400665,9 @@
 		"health": 5,
 		"text": "[x]<b>Battlecry:</b> Both players equip\n1/2 Microphones. Your\nopponent's increases all\ndamage they take by 1!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"availableAsSignature": true,
 		"relatedCardDbfIds": [
@@ -407482,7 +407674,8 @@
 		"text": "<b>Deathrattle:</b> <b>Discover</b> a weapon.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -409358,7 +409551,7 @@
 		"classes": [
 			"DEATHKNIGHT"
 		],
-		"set": "Core",
+		"set": "Old_core_230",
 		"cost": 3,
 		"race": "UNDEAD",
 		"races": [
@@ -419179,7 +419372,9 @@
 		"durability": 2,
 		"text": "[x]<b>Deathrattle:</b> Equip a 2/3\nWings of Glaciaxe.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			92738,
@@ -419438,6 +419633,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "[x]Gain 1<b> Corpses</b>,\ndestroy 1 enemy minions,\nand draw 1 cards.\n<i>(Improves during run.)</i>",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
 		},
@@ -420951,6 +421149,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Gain a <b>Corpse</b>.\nDraw a card.",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"referencedTags": [
 			"CORPSE"
 		]
@@ -441747,7 +441948,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -441774,7 +441975,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -441801,7 +442002,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -441825,7 +442026,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"attack": 1,
@@ -441846,7 +442047,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"attack": 4,
@@ -441866,7 +442067,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "BEAST",
@@ -441901,7 +442102,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -441932,7 +442133,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "FROST",
@@ -441955,7 +442156,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -441980,7 +442181,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 2,
@@ -442002,7 +442203,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -442026,7 +442227,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 10,
 		"health": 30,
@@ -442056,7 +442257,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "BEAST",
@@ -442080,7 +442281,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -442105,7 +442306,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -442132,7 +442333,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"race": "DRAGON",
@@ -442157,7 +442358,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 7,
 		"race": "UNDEAD",
@@ -442188,7 +442389,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"spellSchool": "FROST",
@@ -442210,7 +442411,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "Gain 10 Armor. Reduce the Cost of minions in your opponent's hand by (2).",
@@ -442228,7 +442429,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "MURLOC",
@@ -442259,7 +442460,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -442284,7 +442485,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -442311,7 +442512,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 3,
@@ -442338,7 +442539,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "BEAST",
@@ -442366,7 +442567,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -442399,7 +442600,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -442421,7 +442622,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -442446,7 +442647,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -442465,7 +442666,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "Shuffle a copy of your hand into your deck."
@@ -442480,7 +442681,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "MURLOC",
@@ -442505,7 +442706,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -442529,7 +442730,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -442556,7 +442757,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -442586,7 +442787,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"health": 30,
@@ -442633,7 +442834,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"spellSchool": "HOLY",
@@ -442681,7 +442882,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -442700,7 +442901,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -442724,7 +442925,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 1,
 		"text": "Throw your weapon at a minion. It deals its damage, then returns to your hand.",
@@ -442742,7 +442943,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 2,
@@ -442782,7 +442983,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"attack": 1,
@@ -442811,7 +443012,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"spellSchool": "SHADOW",
@@ -442831,7 +443032,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"spellSchool": "SHADOW",
@@ -442853,7 +443054,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "BEAST",
@@ -442878,7 +443079,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -442905,7 +443106,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -442937,7 +443138,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"text": "Draw 2 weapons from your deck."
@@ -442952,7 +443153,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -442985,7 +443186,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -443004,7 +443205,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -443028,7 +443229,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -443056,7 +443257,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 8,
 		"spellSchool": "FROST",
@@ -443075,7 +443276,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"text": "Give your hero +3 Attack this turn. Gain 3 Armor.",
@@ -443132,7 +443333,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "ELEMENTAL",
@@ -443157,7 +443358,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -443187,7 +443388,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -443208,7 +443409,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "DEMON",
@@ -443233,7 +443434,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -443260,7 +443461,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"attack": 4,
@@ -443283,7 +443484,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 1,
@@ -443306,7 +443507,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "FROST",
@@ -443322,7 +443523,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"race": "ELEMENTAL",
@@ -443346,7 +443547,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -443370,7 +443571,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"faction": "NEUTRAL",
@@ -443390,7 +443591,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"attack": 1,
@@ -443413,7 +443614,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -443437,7 +443638,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 7,
 		"health": 30,
@@ -443474,7 +443675,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "MECH",
@@ -443522,7 +443723,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 4,
@@ -443545,7 +443746,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 4,
@@ -443566,7 +443767,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -443597,7 +443798,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"attack": 5,
@@ -443617,7 +443818,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"attack": 3,
@@ -443675,7 +443876,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "PIRATE",
@@ -443700,7 +443901,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Trigger a friendly minion's <b>Deathrattle</b>.",
@@ -443721,7 +443922,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -443745,7 +443946,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -443772,7 +443973,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -443800,7 +444001,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -443827,7 +444028,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -443858,7 +444059,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "Draw a card.\nIf it has <b>Deathrattle</b>, cast this again.",
@@ -443876,7 +444077,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -443903,7 +444104,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -443927,7 +444128,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -443954,7 +444155,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "DRAENEI",
@@ -443982,14 +444183,16 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
 		"armor": 5,
 		"text": "<b>Battlecry</b>: Equip a 4/3 Shadowmourne that also damages adjacent minions.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 45585
@@ -444048,7 +444251,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 7,
 		"spellSchool": "SHADOW",
@@ -444067,7 +444270,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"attack": 3,
@@ -444090,7 +444293,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"health": 30,
@@ -444116,7 +444319,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -444140,7 +444343,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "FROST",
@@ -444156,7 +444359,7 @@
 			"MAGE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "DRAGON",
@@ -444184,7 +444387,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -444214,7 +444417,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -444258,7 +444461,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 11,
 		"race": "ELEMENTAL",
@@ -444282,7 +444485,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -444308,7 +444511,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 6,
 		"race": "UNDEAD",
@@ -444332,7 +444535,7 @@
 			"PRIEST"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"spellSchool": "SHADOW",
@@ -444352,7 +444555,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 6,
 		"spellSchool": "NATURE",
@@ -444377,7 +444580,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -444403,7 +444606,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"attack": 2,
@@ -444426,7 +444629,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -444450,7 +444653,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -444475,7 +444678,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 8,
 		"race": "UNDEAD",
@@ -444501,7 +444704,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 5,
 		"health": 30,
@@ -444527,7 +444730,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -444552,7 +444755,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -444579,7 +444782,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 2,
 		"spellSchool": "NATURE",
@@ -444604,7 +444807,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -444623,7 +444826,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 2,
 		"race": "UNDEAD",
@@ -444653,7 +444856,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Epic",
 		"cost": 10,
 		"text": "[x]Deal $5 damage. Draw\n5 cards. Gain 5 Armor.\nSummon a 5/5 Ghoul.",
@@ -444678,7 +444881,7 @@
 			"WARLOCK"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"spellSchool": "SHADOW",
@@ -444697,7 +444900,7 @@
 			"PALADIN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -444705,7 +444908,8 @@
 		"text": "<b>Battlecry:</b> Equip a 5/3 <b>Lifesteal</b> weapon.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"HERO_POWER": 43013
@@ -444732,7 +444936,7 @@
 			"ROGUE"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"health": 30,
@@ -444762,7 +444966,7 @@
 			"WARRIOR"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -444793,7 +444997,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"race": "UNDEAD",
@@ -444817,7 +445021,7 @@
 			"HUNTER"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "<b>Secret:</b> When one of your minions is attacked, summon a 2/3 <b>Poisonous</b> Cobra.",
@@ -444841,7 +445045,7 @@
 			"SHAMAN"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Rare",
 		"cost": 5,
 		"attack": 2,
@@ -444862,7 +445066,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 3,
 		"race": "UNDEAD",
@@ -444893,7 +445097,7 @@
 			"DRUID"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 5,
 		"spellSchool": "SHADOW",
@@ -444918,7 +445122,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 4,
 		"race": "UNDEAD",
@@ -444942,7 +445146,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Common",
 		"cost": 1,
 		"race": "UNDEAD",
@@ -452942,7 +453146,8 @@
 		"cost": 3,
 		"text": "Summon three {0} Silver Hand Recruits. Equip a 1/4 Weapon.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -459243,7 +459448,9 @@
 		"text": "<b>Titan</b>\n<b>Battlecry:</b> Equip a\n3/3 Taeshalach.",
 		"mechanics": [
 			"BATTLECRY",
-			"TITAN"
+			"TITAN",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"availableAsDiamond": true,
 		"relatedCardDbfIds": [
@@ -460114,7 +460321,8 @@
 		"text": "<b>Battlecry:</b> <b>Discover</b> a weapon from any class.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -467836,7 +468044,8 @@
 		"text": "<b>Passive</b>\nAfter the first time you gain a <b>Corpse</b> in a turn, gain 1 additional <b>Corpse</b>.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATE_CORPSE"
 		],
 		"hideStats": true,
 		"referencedTags": [
@@ -468773,7 +468982,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> If you've <b>Forged</b> a card this game, craft a custom weapon.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"FORGE"
@@ -475183,7 +475393,8 @@
 		"text": "[x]<b>Battlecry:</b> If your deck started\nwith no duplicates, equip the\nStaff of the Nine Frogs.",
 		"mechanics": [
 			"BATTLECRY",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"availableAsDiamond": true,
 		"relatedCardDbfIds": [
@@ -478767,7 +478978,8 @@
 		"mechanics": [
 			"TRIGGER_VISUAL",
 			"END_OF_TURN",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -479582,7 +479794,8 @@
 		"health": 3,
 		"text": "<b>Battlecry</b>: Gain a <b>Corpse</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -479977,7 +480190,8 @@
 		"durability": 2,
 		"text": "After your hero attacks and kills a minion, gain 2 <b>Corpses</b>.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -480251,7 +480465,8 @@
 		},
 		"text": "Deal $3 damage to a minion. If it dies, gain a <b>Corpse</b>.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -480475,7 +480690,8 @@
 		"health": 5,
 		"text": "[x]<b>Battlecry:</b> Destroy all other\nminions. Gain 1 <b>Corpse</b> for\neach enemy destroyed.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -480576,7 +480792,8 @@
 		"cost": 3,
 		"text": "Summon three {0} Silver Hand Recruits. Equip a 1/4 Weapon.",
 		"mechanics": [
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -480967,7 +481184,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Shred a random minion in your deck to gain 3 <b>Corpses.</b>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -484063,7 +484281,8 @@
 		"text": "<b>Discover</b> a weapon. Spend 3 <b>Corpses</b> to give it +1/+1.",
 		"mechanics": [
 			"DISCOVER",
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"CREATES_WEAPON"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -488603,9 +488822,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -490664,7 +490880,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"FORGED",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -492831,7 +493048,9 @@
 		"text": "<b>Taunt</b>\n<b>Battlecry:</b> Equip a 3/2 Sword.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			62240
@@ -507323,9 +507542,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -511895,9 +512111,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -515415,7 +515628,8 @@
 		"cost": 1,
 		"text": "<b>Discover</b> a Paladin weapon from the past. Give it +1/+1.",
 		"mechanics": [
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -528486,7 +528700,9 @@
 		"health": 5,
 		"text": "[x]<b>Battlecry:</b> Equip a 0/6\nWisdomball that casts\nhelpful Mage spells!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			103271,
@@ -531355,9 +531571,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -541169,7 +541382,8 @@
 		"health": 5,
 		"text": "[x]<b>Battlecry:</b> Destroy all other\nminions. Gain 1 <b>Corpse</b> for\neach enemy destroyed.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -541405,7 +541619,8 @@
 		"durability": 2,
 		"text": "After your hero attacks and kills a minion, gain 2 <b>Corpses</b>.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATE_CORPSE"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -545291,7 +545506,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 6,
 		"attack": 6,
@@ -545313,7 +545528,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 9,
 		"race": "BEAST",
@@ -545339,7 +545554,7 @@
 			"NEUTRAL"
 		],
 		"collectible": true,
-		"set": "Old_core_230",
+		"set": "Core",
 		"rarity": "Legendary",
 		"cost": 3,
 		"attack": 3,
@@ -549089,9 +549304,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -553236,7 +553448,9 @@
 		"cost": 0,
 		"text": "[x]<b>Passive.</b> At the start of your\nturn, if you have no weapon\nequipped, equip the leftmost\nweapon in your hand.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"hideStats": true
 	},
@@ -555032,7 +555246,8 @@
 		},
 		"text": "Deal $3 damage to\n a minion. If it dies,\ngain a <b>Corpse</b>.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATE_CORPSE"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -556379,7 +556594,9 @@
 		"set": "Tb",
 		"text": "[x]<b>Passive.</b> At the start of your\nturn, if you have no weapon\nequipped, equip the leftmost\nweapon in your hand.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -561307,9 +561524,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -561767,7 +561981,9 @@
 		"text": "<b>Battlecry:</b> If you're holding a\nDragon, equip a 2/2 Sword.",
 		"mechanics": [
 			"BATTLECRY",
-			"CRAFTABLE_OUTPUT_POWER"
+			"CRAFTABLE_OUTPUT_POWER",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"assembleHalves": {
 			"first": {
@@ -574490,9 +574706,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -574720,9 +574933,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -582304,7 +582514,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"COMBO",
-			"CREATES_FROM_ANOTHER_CLASS"
+			"CREATES_FROM_ANOTHER_CLASS",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -586203,7 +586414,8 @@
 		"text": "<b>Battlecry:</b> <b>Discover</b> a weapon. If your opponent guesses your choice, they get a copy.",
 		"mechanics": [
 			"BATTLECRY",
-			"DISCOVER"
+			"DISCOVER",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -586961,7 +587173,8 @@
 		"text": "<b>Rush</b>\nAfter this attacks, equip it.",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"EQUIPS_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			77705
@@ -588703,7 +588916,9 @@
 		"health": 4,
 		"text": "[x]<b>Battlecry:</b> Equip a 1/3\nDagger. <i>(+1 Attack for\neach other card you played\nthis turn, up to 10!)</i>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -595183,9 +595398,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -603010,9 +603222,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -604990,7 +605199,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"REWIND",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -611533,7 +611743,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"REBORN",
-			"EQUIPS_WEAPON"
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS",
@@ -615567,9 +615778,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -616606,6 +616814,9 @@
 			"UNHOLYRUNE": 2
 		},
 		"text": "Gain 4 <b>Corpses</b>. Shuffle four Crates into your deck that summon a 2/2 Undead when drawn.",
+		"mechanics": [
+			"GENERATE_CORPSE"
+		],
 		"referencedTags": [
 			"CORPSE"
 		]
@@ -631384,9 +631595,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -653890,9 +654098,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -657280,7 +657485,8 @@
 		"health": 2,
 		"text": "<b>Deathrattle:</b> Get a\nrandom weapon.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -662511,6 +662717,7 @@
 		"text": "[x]<b>Battlecry:</b> <b>Discover</b> a spell.\nTransform it into a 3/3\nweapon of the same Cost that\ncasts it each attack.",
 		"mechanics": [
 			"BATTLECRY",
+			"CREATES_WEAPON",
 			"GENERATES_SPELL"
 		],
 		"availableAsSignature": true,
@@ -666394,7 +666601,9 @@
 		"health": 1,
 		"text": "<b><b>Combo</b>:</b> Equip a\n1/2 Dagger.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		],
 		"relatedCardDbfIds": [
 			485
@@ -672145,9 +672354,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -673522,9 +673728,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -674154,6 +674357,7 @@
 			"TAG_SCRIPT_DATA_NUM_1": 1
 		},
 		"otherTags": [
+			"CARES_ABOUT_RUNES",
 			"SUMMONS_MINIONS"
 		]
 	},
@@ -674178,7 +674382,10 @@
 		"attack": 9,
 		"health": 6,
 		"text": "While in your hand, this transforms after you play\na card with a Rune.",
-		"availableAsSignature": true
+		"availableAsSignature": true,
+		"otherTags": [
+			"CARES_ABOUT_RUNES"
+		]
 	},
 	{
 		"dbfId": 131128,
@@ -687606,9 +687813,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
@@ -695571,7 +695775,9 @@
 		"health": 1,
 		"text": "[x]<b>Deathrattle:</b> If you had 7\nElwynn Boars die this game,\nequip a 15/3 Sword of a\n Thousand Truths. <i>(0/7)</i>",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"EQUIPS_WEAPON",
+			"CREATES_WEAPON"
 		]
 	},
 	{
@@ -695802,9 +696008,6 @@
 		"set": "Hero_skins",
 		"cost": 2,
 		"text": "<b>Hero Power</b>\nEquip a 2/2 Weapon.",
-		"mechanics": [
-			"EQUIPS_WEAPON"
-		],
 		"relatedCardDbfIds": [
 			2746
 		]
