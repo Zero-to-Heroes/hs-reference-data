@@ -87,6 +87,7 @@ export const BLACK_EMPIRE_RELATED_CARDS = {
 	[CardIds.Flamespitter_BE_552]: [CardIds.Tinker_OverdriveToken_BE_553t],
 	[CardIds.Tinker_BE_553]: [CardIds.Tinker_OverdriveToken_BE_553t],
 	[CardIds.Eyemaul_BE_349]: [CardIds.Eyemaul_TremoringElementalToken_BE_349t],
+	[CardIds.Setesh_BE_557]: [CardIds.ForgeOfOrigination_SteelGolemToken_BE_561t],
 	[CardIds.ForgeOfOrigination_BE_561]: [CardIds.ForgeOfOrigination_SteelGolemToken_BE_561t],
 	[CardIds.MarchToWar_BE_142]: [CardIds.MarchToWar_VanirSoldierToken_BE_142t],
 	[CardIds.OathbindersAura_BE_146]: [CardIds.MarchToWar_VanirSoldierToken_BE_142t],
