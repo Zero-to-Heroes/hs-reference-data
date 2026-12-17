@@ -7,7 +7,7 @@ import {
 } from '../models/reference-cards/related-cards-data';
 import { GameFormat, GameTag, hasMechanic } from '../public-api';
 import { CardsForDeckbuildingService } from './cards-for-deckbuilding.service';
-import { httpWithRetries } from './utils';
+import { fetchText } from './utils';
 
 const MIRRORS = ['https://static.zerotoheroes.com/data/cards', 'https://static.firestoneapp.com/data/cards'];
 
@@ -108,6 +108,7 @@ export class AllCardsService {
 	private async loadCards(baseUrl: string, cardsFile: string, version: string): Promise<readonly ReferenceCard[]> {
 		const versionString = !!version?.length ? `?v=${version}` : '';
 		const url = `${baseUrl}/${cardsFile}${versionString}`;
+		// Throws if the host doesn't answer: the next mirror is then a better bet than its other files
 		let cardsStr: string = await this.getCardsStr(url);
 		if (!!cardsStr?.length && !cardsStr.startsWith('<')) {
 			return JSON.parse(cardsStr) as readonly ReferenceCard[];
@@ -120,7 +121,7 @@ export class AllCardsService {
 			for (let i = 0; i < numberOfSplits; i++) {
 				const splitUrl = `${baseUrl}/split/${cardsFile}.${i}${versionString}`;
 				console.log('[all-cards] loading split', splitUrl);
-				cardsStr = await httpWithRetries(splitUrl, 1);
+				cardsStr = await fetchText(splitUrl);
 				if (!!cardsStr?.length && !cardsStr.startsWith('<')) {
 					const splitCards: readonly ReferenceCard[] = JSON.parse(cardsStr);
 					console.log('loaded split cards', splitCards?.length);
@@ -138,7 +139,7 @@ export class AllCardsService {
 
 		const urlNoAudio = `${baseUrl}/no_audio/${cardsFile}${versionString}`;
 		console.warn('[all-cards] could not load cards, defaulting to no_audio', urlNoAudio);
-		cardsStr = await httpWithRetries(urlNoAudio, 1);
+		cardsStr = await fetchText(urlNoAudio);
 		if (!!cardsStr?.length && !cardsStr.startsWith('<')) {
 			return JSON.parse(cardsStr) as readonly ReferenceCard[];
 		}
@@ -183,7 +184,7 @@ export class AllCardsService {
 	}
 
 	protected async getCardsStr(url: string): Promise<string> {
-		return await httpWithRetries(url, 1);
+		return await fetchText(url);
 	}
 }
 
