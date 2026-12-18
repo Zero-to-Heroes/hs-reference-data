@@ -1042,7 +1042,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj wszystkim twoim pozostałym stronnikom +2/+2; lub przyzwij dwa Drzewce 2/2 z <b>Prowokacją</b>.",
 		"flavor": "Tak, to półbóg. Nie, nie musi nosić koszuli.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -1842,6 +1843,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi\n+3 do ataku.",
 		"flavor": "Inspiracja dla słynnego przeboju: „Daj mi tę moc, tę jedną moc!”",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -2833,7 +2837,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj stronnikowi +4 do ataku; lub daj mu +4 do zdrowia oraz <b>Prowokację</b>.",
 		"flavor": "Druidzi nazywają to zaklęcie „znakiem natury”. Inni preferują nazwę „kąpiel potrzebna od zaraz”.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -3980,6 +3985,9 @@
 		"cost": 0,
 		"spellSchool": "SHADOW",
 		"text": "Daj stronnikowi +5/+5. Zniszcz go na początku twojej następnej tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -4359,7 +4367,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2 do ataku w tej turze.",
 		"flavor": "DODAJ MNIE DO SWOJEJ TALII, ŚMIECIU!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -4675,7 +4684,8 @@
 		"text": "Daj stronnikowi +2 do ataku. <b>Kombinacja:</b> Zamiast tego daj +4 do ataku.",
 		"flavor": "„Zachowuję zimną krew w każdej sytuacji!” - Krwawa królowa Lana'thel",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -6008,6 +6018,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Daj przyjaznemu stronnikowi +1/+1. <i>(+1 do ataku/+1 do zdrowia)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -6459,6 +6472,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj przyjaznemu stronnikowi +2 do ataku i <b>Szarżę</b>.",
 		"flavor": "Szarżować każdy może, jeden lepiej, inny trochę gorzej.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -6562,7 +6578,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2 do ataku w tej turze.",
 		"flavor": "Strażnicy rudy czarnorytu. Ruda ta, jak wskazuje nazwa, jest czarna, a nie ruda.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -8774,6 +8791,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Daj stronnikowi +4 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Clint Langley",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -9638,7 +9658,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj twoim stronnikom +1/+1; lub przyzwij Panterę 3/2.",
 		"flavor": "„A tera zje cię pantera!”",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -11803,7 +11824,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1/+1.",
 		"flavor": "Zawsze ma pod ręką napój energetyczny „Słoneczna Studnia™”!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -14785,7 +14807,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj sąsiednim stronnikom +1/+1 oraz <b>Prowokację</b>.",
 		"flavor": "Wydawałoby się, że Argus nie potrzebuje zbytnio obrony. A jednak.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"battlegroundsPremiumDbfId": 57404,
@@ -16819,6 +16842,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Daj twoim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -16942,6 +16968,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj przyjaznemu stronnikowi +4/+4 do końca tury. Następnie stronnik umrze. W męczarniach.",
 		"flavor": "Nie jesteśmy w stanie opisać, jak ogromne są to męczarnie. Są PRZERAŻAJĄCE! Albo jeszcze gorzej. Po prostu tego nie rób.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -19100,6 +19129,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +4/+4 <i>(+4 do ataku/+4 do zdrowia)</i>.",
 		"flavor": "Biorąc pod uwagę liczbę królów, którzy zostali skrytobójczo zabici, czy na pewno pragniesz ich daru?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -22922,7 +22954,10 @@
 		"set": "Legacy",
 		"cost": 8,
 		"faction": "NEUTRAL",
-		"text": "Daj twoim pozostałym stronnikom +2/+2."
+		"text": "Daj twoim pozostałym stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1147,
@@ -23195,6 +23230,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj twoim stronnikom +3 do ataku\nw tej turze.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -26135,7 +26173,10 @@
 		"set": "Missions",
 		"rarity": "Common",
 		"cost": 3,
-		"text": "Daj twoim stronnikom +2/+2. <i>(+2 do ataku/+2 do zdrowia).</i>"
+		"text": "Daj twoim stronnikom +2/+2. <i>(+2 do ataku/+2 do zdrowia).</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1673,
@@ -26613,6 +26654,9 @@
 		"set": "Legacy",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -31620,6 +31664,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +4/+4 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -32008,6 +32055,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+4 oraz <b>Obrażenia zaklęć +1</b>.",
 		"flavor": "Jak Velen kogoś wybierze, to nie ma zmiłuj!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -33285,7 +33335,8 @@
 		"text": "<b>Wybierz jedno:</b> Przyzwij 5 Ogników; lub daj stronnikowi +5/+5 oraz <b>Prowokację</b>.",
 		"flavor": "Nad nazwą tej karty pracowały najtęższe umysły!",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Trent Kaniuga",
 		"otherTags": [
@@ -38667,6 +38718,9 @@
 		"set": "Gvg",
 		"cost": 1,
 		"text": "Daj stronnikowi +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nutchapol Thitinunthakorn",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -46725,7 +46779,8 @@
 		"text": "<b>Inspiracja:</b> Daj twoim pozostałym stronnikom +1/+1.",
 		"flavor": "To elegancki goryl. Na bardziej cywilizowane czasy.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -49587,7 +49642,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +2 do ataku.",
 		"flavor": "Pierwszy stopień wtajemniczenia w armii orków.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyson Murphy",
 		"otherTags": [
@@ -51578,7 +51634,8 @@
 		"text": "<b>Sekret:</b> Na początku twojej tury, daj twoim stronnikom +1/+1.",
 		"flavor": "Rywalizacja może zachęcić do pracy nad sobą. Lub zlikwidowania wszystkich rywali.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson"
 	},
@@ -52088,6 +52145,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Daj stronnikowi +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -52516,7 +52576,8 @@
 		"health": 12,
 		"text": "Na początku twojej tury daj twoim stronnikom\n+3 do ataku.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -53152,6 +53213,7 @@
 		"text": "Daj stronnikowi\n+3 do ataku\noraz <b>Boską tarczę</b>.",
 		"flavor": "Notorycznie jest mylona z pieczenią mistrzów.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -59702,6 +59764,9 @@
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1 oraz opis: „<b>Agonia:</b> Otrzymujesz Kapelusz Odkrywcy”.",
 		"flavor": "Harrison Jones był bardzo rozczarowany, że nie dostał się do Ligi Odkrywców. Ale jego kapelusz dał radę.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -59743,6 +59808,9 @@
 		"cost": 7,
 		"text": "Daj twoim\nstronnikom +2/+2.\nKosztuje (1) mniej\nza każdego Murloka,\njakiego kontrolujesz.",
 		"flavor": "Poczuj chłodny świt, wszystko przejdzie ci.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Andrius Matijoshius",
 		"audio2": {
 			"BASIC_play": {
@@ -61596,6 +61664,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Daj twoim stronnikom +1/+1 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -61927,6 +61998,9 @@
 		"set": "Loe",
 		"cost": 10,
 		"text": "Daj stronnikowi +10/+10.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -64436,6 +64510,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +1/+1 za każdy z twoich totemów.",
 		"flavor": "Nowa dostawa totemów Golce i Dziarana dostępna u Haris Pilton na dolnym poziomie galerii w Shattrath.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -65349,6 +65426,9 @@
 		"cost": 2,
 		"text": "Daj stronnikowi +2/+2.\nJeśli jest to bestia,\ndobierz kartę.",
 		"flavor": "Y'Shaarj wymyślił sobie znak, ponieważ miał już dość tego, że nikt nie potrafi poprawnie wypowiedzieć jego imienia.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Efrem Palacios",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66028,6 +66108,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj stronnikowi +2/+6.",
 		"flavor": "W tym sezonie modne będą okrycia z macek głowonogów nałożone wprost na strój kąpielowy.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jesper Ejsing",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66700,7 +66783,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Dodaj\n2 banany do twojej ręki.",
 		"flavor": "Jest tak potwornie uroczy, że każdy dostaje banana na twarzy.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Sam Nielson",
 		"relatedCardDbfIds": [
@@ -68524,6 +68608,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Daj twoim stronnikom +3/+3 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -69246,6 +69333,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "Daj twoim stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan"
 	},
 	{
@@ -69328,7 +69418,8 @@
 		"text": "<b>Wybierz jedno:</b> Przyzwij siedem Ogników 1/1; lub daj twoim stronnikom +2/+2.",
 		"flavor": "To zwykłe ogniki, ale nasi marketingowcy kazali nazywać je „Ognikami Przedwiecznych”.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
@@ -71135,6 +71226,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +1/+2.",
 		"flavor": "Co roku kilku paladynów jest dyskwalifikowanych na zawodach w podnoszeniu ciężarów za używanie Boskiej Siły.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -71697,7 +71791,8 @@
 		"text": "<b>Agonia:</b> Daj twoim stronnikom +1/+1.",
 		"flavor": "Potomstwo N'Zotha liczone jest w milionach. Nie trzeba go było długo nakłaniać do pobierania 500 sztuk złota na dziecko.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"audio2": {
@@ -74173,6 +74268,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +3 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matthew O'Connor",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -76560,7 +76658,8 @@
 		"health": 5,
 		"text": "Za każdym razem gdy ginie wrogi stronnik, przyzywasz Szkielet 1/1 i dajesz twoim pozostałym stronnikom +1/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -80764,7 +80863,8 @@
 		"health": 3,
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & N. Thitinunthakorn",
 		"otherTags": [
@@ -81985,6 +82085,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2. Przyzwij losowego stronnika o koszcie (2).",
 		"flavor": "Co Mełko Gromiłło robi w Srebrnej Lunie?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -87229,6 +87332,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj stronnikowi +3 do ataku. Jeśli to Demon, daj mu również +3 do zdrowia.",
 		"flavor": "Cena tych mikstur zdecydowanie doprowadza do furii!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Raven Mimura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -87264,6 +87370,9 @@
 		"cost": 1,
 		"text": "Daj twoim stronnikom +1/+1.",
 		"flavor": "Jak zbierzesz trzydzieści takich, możesz odebrać pluszowego Kozakusa.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Wayne Reynolds"
 	},
 	{
@@ -89049,7 +89158,8 @@
 		"health": 4,
 		"text": "<b>Okrzyk bojowy:</b> Daj +2/+2 wszystkim stronnikom oprócz <b>Bossa</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -92886,7 +92996,8 @@
 		"health": 5,
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +3/+3.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -95714,6 +95825,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj przyjaznemu stronnikowi +1/+1. Otrzymujesz pancerz równy jego atakowi.",
 		"flavor": "Ziemne łuski w wersji zrób to sam! Krok 1: Wytarzaj się w ziemi. Krok 2: Podziwiaj w lustrze efekty swojej pracy!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -102718,7 +102832,8 @@
 		"health": 4,
 		"text": "<b>Okrzyk bojowy:</b> Daj +2/+2 wszystkim stronnikom oprócz <b>Bossa</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -103292,6 +103407,9 @@
 		"cost": 5,
 		"text": "Daj stronnikowi +2/+6 oraz <b>Prowokację</b>. Gdy zginie, przyzwij Stegodona.",
 		"flavor": "Jak zajechać z fasonem na pole bitwy? Na grzbiecie dinozaura, rzecz jasna!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -110664,6 +110782,9 @@
 		"spellSchool": "FROST",
 		"text": "Daj stronnikowi +3/+3 i <b>Zamroź</b> go.",
 		"flavor": "Bez obaw, odmrozimy cię! Musimy tylko najpierw wykombinować, jak to się robi.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -111837,7 +111958,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1 do ataku.",
 		"flavor": "Ostrze Mrozu to to nie jest, ale ja i mój miecz niejedno razem przeszliśmy.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -111980,7 +112102,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1/+1.",
 		"flavor": "Nie cierpi, kiedy ktoś ją myli z Kapłanką Straceńczego Słońca. Zupełnie. Co. Innego.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -112448,7 +112571,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +4/+4 oraz <b>Prowokację</b>.",
 		"flavor": "Jest naprawdę wielofunkcyjna! Daje prowokację! Wzmacnia stronników! A jak zdejmiesz jej siodło, to masz cymbałki!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -116020,6 +116144,7 @@
 		"mechanics": [
 			"CHOOSE_TWICE",
 			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR"
 		],
 		"artist": "Matt Dixon",
@@ -116051,6 +116176,9 @@
 		"set": "Lootapalooza",
 		"cost": 4,
 		"text": "Daj twoim stronnikom +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -118638,7 +118766,10 @@
 		],
 		"set": "Icecrown",
 		"cost": 5,
-		"text": "<b>Agonia:</b> Daj wszystkim stronnikom +2/+2."
+		"text": "<b>Agonia:</b> Daj wszystkim stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 43439,
@@ -120183,7 +120314,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj sąsiednim stronnikom +2/+2.",
 		"flavor": "Te czerwone z białymi kropkami są gorzkie, nie polecam.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"audio2": {
@@ -121893,6 +122025,9 @@
 		"cost": 4,
 		"spellSchool": "SHADOW",
 		"text": "Daj twoim stronnikom +2/+2 oraz <b>Nieuchwytność</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -124414,6 +124549,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2 oraz <b>Kradzież życia</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124449,6 +124587,7 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2 oraz <b>Boską tarczę</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ivan Fomin",
@@ -124499,6 +124638,9 @@
 		"cost": 3,
 		"spellSchool": "SHADOW",
 		"text": "Daj stronnikowi +2/+2. Przyzwij kopię 1/1 tego stronnika.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -124520,6 +124662,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2 oraz opis „<b>Agonia:</b> Cofnij tego stronnika do twojej ręki”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124556,6 +124701,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2. Zyskuje dodatkowy efekt w twojej ręce.",
 		"flavor": "„Masz, spróbuj tego” (pije). „Co to?” „Nie mam pojęcia, było w jakiejś menzurce”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Dan Scott",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124753,7 +124901,8 @@
 		"durability": 2,
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim stronnikom +1 do ataku.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec"
 	},
@@ -134711,7 +134860,8 @@
 		"text": "<b>Echo</b>\nDaj stronnikowi +1/+2.",
 		"flavor": "Dzwoni tylko do 22. Ciszę nocną traktują tu poważnie.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -136468,7 +136618,8 @@
 		"text": "<b>Agonia:</b> Daj twoim stronnikom +1 do ataku.",
 		"flavor": "Pytanie o drogę jest poniżej jej godności.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"audio2": {
@@ -137845,6 +137996,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Daj stronnikowi +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -139209,6 +139363,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +2/+2. Jeśli to Żywiołak, dodaj losowego Żywiołaka do twojej ręki.",
 		"flavor": "Kto rzuci kamieniem, żeby zademonstrować?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -139310,7 +139467,8 @@
 		"text": "Gdy twój bohater zaatakuje, daj twoim stronnikom +1/+1.",
 		"flavor": "Przez swą giętkość srebro nie sprawdza się zbyt dobrze w broni białej. Ale z drugiej strony... TAK ŁADNIE BŁYSZCZY!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Nutchapol Thitinunthakorn"
 	},
@@ -140863,7 +141021,10 @@
 		],
 		"set": "Lootapalooza",
 		"cost": 2,
-		"text": "Daj twoim stronnikom +1/+1."
+		"text": "Daj twoim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 47320,
@@ -146572,7 +146733,8 @@
 		"text": "[x]<b>Działanie pasywne:</b>\nZa każdym razem gdy\nwystrzelisz z twoich Dział,\ndaj twoim stronnikom\n+1 do ataku w tej turze.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"HERO_POWER": 47847
@@ -147498,6 +147660,9 @@
 		"cost": 3,
 		"text": "Daj stronnikowi +2/+2. Dodaj „Zręczność!” do twojej ręki. Daje +2/+2.",
 		"flavor": "Jak przytulać, to na całego!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -149780,7 +149945,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Daj wszystkim stronnikom +1/+1."
+		"text": "Daj wszystkim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48314,
@@ -150723,6 +150891,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Daj twoim stronnikom +2/+2 oraz <b>Prowokację</b>. Ulepsz tę kartę i wtasuj ją do twojej talii.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150744,6 +150915,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Daj twoim stronnikom +1/+1 oraz <b>Prowokację</b>. Ulepsz tę kartę i wtasuj ją do twojej talii.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150767,6 +150941,7 @@
 		"cost": 2,
 		"text": "Daj twoim stronnikom +4/+4, <b>Prowokację</b> i <b>Boską tarczę</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jason Kang",
@@ -154125,7 +154300,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj twoim pozostałym stronnikom +1/+1; lub przyzwij dwa Drzewce 2/2.",
 		"flavor": "Ta premia rasowa do Ziołozbieractwa w końcu się opłaciła.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -155611,6 +155787,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Daj twoim stronnikom +1/+1 oraz <b>Kradzież życia</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"referencedTags": [
 			"LIFESTEAL"
@@ -155768,6 +155947,9 @@
 		"cost": 2,
 		"text": "Daj przyjaznemu stronnikowi +3/+3 i <b>Zryw</b>. Zginie na koniec tury.",
 		"flavor": "„Ha, ha, ha! Tośmy urządzili Glorka! ...Glork? Glork?”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -156164,6 +156346,9 @@
 		"set": "Gilneas",
 		"cost": 4,
 		"text": "Daj stronnikowi +2/+2 za każdego stronnika, jakiego kontrolujesz.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156196,6 +156381,9 @@
 		"set": "Gilneas",
 		"cost": 1,
 		"text": "Daj stronnikowi +2/+2 oraz opis „<b>Agonia:</b> Daj Cylinder innemu losowemu przyjaznemu stronnikowi”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156741,7 +156929,8 @@
 		"health": 1,
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2 do ataku w tej turze.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156842,7 +157031,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Daj twoim stronnikom +1 do ataku."
+		"text": "Daj twoim stronnikom +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48873,
@@ -163426,7 +163618,8 @@
 		"text": "<b>Kombinacja:</b> Daj przyjaznemu stronnikowi +4 do ataku.",
 		"flavor": "W Laboratorium Huka szaleństwo nie jest wymogiem, ale to mile widziana cecha.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -164815,6 +165008,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Daj przyjaznym stronnikom +1/+1. <b>Zajączki</b> otrzymują +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"relatedCardDbfIds": [
 			49586
 		]
@@ -164869,6 +165065,9 @@
 		"cost": 6,
 		"faction": "NEUTRAL",
 		"text": "Daj twoim pozostałym stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -166327,6 +166526,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +2/+4 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -166563,6 +166765,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Zniszcz przyjaznego stronnika. Daj twoim stronnikom +1/+1.",
 		"flavor": "Czasem trzeba kogoś poświęcić dla drużyny.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -167096,7 +167301,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj stronnikowi +2/+4 i <b>Prowokację</b>; lub przyzwij dwa Raptory 3/2.",
 		"flavor": "Nie wszyscy loa czują, że ten znak odpowiednio ich reprezentuje.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -170073,7 +170279,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Dodaj\ndwa Banany do twojej ręki.",
 		"flavor": "Twierdzi, że jego nakrycie głowy wzięło się z inspiracji loa.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -172825,6 +173032,9 @@
 		"set": "Boomsday",
 		"cost": 3,
 		"text": "Daj stronnikowi +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -174409,7 +174619,8 @@
 		"health": 2,
 		"text": "<b>Kapliczka</b>\nTwoi pozostali stronnicy mają <b>Ukrycie</b>.\n<b>Agonia:</b> Daj twoim stronnikom +2 do ataku.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jason Kang",
 		"referencedTags": [
@@ -175879,7 +176090,8 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +1/+2 i opis „Na koniec twojej tury przywróć tego stronnika do pełni zdrowia”.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -177856,7 +178068,8 @@
 		"cost": 4,
 		"text": "<b>Zagraj po dobraniu</b>\nDaj twoim stronnikom +2/+2.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -178283,7 +178496,8 @@
 		"health": 5,
 		"text": "Gdy twój bohater zaatakuje, daj twoim stronnikom +2 do ataku.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -179081,7 +179295,10 @@
 		"set": "Tb",
 		"cost": 1,
 		"spellSchool": "FIRE",
-		"text": "Daj twoim stronnikom +2/+2."
+		"text": "Daj twoim stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 51531,
@@ -180489,7 +180706,8 @@
 		"text": "<b>Dwuczar</b>\nDaj twoim stronnikom +1/+1.",
 		"flavor": "Liga Leśnych Stworzeń nadciąga z odsieczą!",
 		"mechanics": [
-			"TWINSPELL"
+			"TWINSPELL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steven Prescott",
 		"audio2": {
@@ -192275,7 +192493,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1 do ataku i <b>Zryw</b>.",
 		"mechanics": [
 			"BATTLECRY",
-			"EVILZUG"
+			"EVILZUG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
@@ -197325,6 +197544,9 @@
 		"set": "Troll",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -199150,6 +199372,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Daj stronnikowi +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -199180,6 +199405,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Daj stronnikowi +2 do ataku w tej turze.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -200481,6 +200709,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Daj przyjaznemu stronnikowi +1/+1 oraz <b>Kradzież życia</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -204256,6 +204487,7 @@
 		"text": "Daj stronnikowi +4/+4, <b>Boską tarczę</b> oraz <b>Prowokację</b>.",
 		"flavor": "Spokojnie, nie chodzi o żadną klątwę.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Arthur Gimaldinov",
@@ -205265,6 +205497,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "Daj twoim stronnikom +2 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi"
 	},
 	{
@@ -210128,7 +210363,10 @@
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "NATURE",
-		"text": "Daj twoim stronnikom +1/+1."
+		"text": "Daj twoim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54129,
@@ -213876,6 +214114,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Daj przyjaznemu stronnikowi +2/+2. Przyzwij dwie jego kopie.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -216253,7 +216494,10 @@
 		"cost": 7,
 		"attack": 3,
 		"health": 3,
-		"text": "<b>Prowokacja</b>\n<b>Szał:</b> Daj twoim pozostałym stronnikom +2/+2."
+		"text": "<b>Prowokacja</b>\n<b>Szał:</b> Daj twoim pozostałym stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54518,
@@ -219166,6 +219410,9 @@
 		"set": "Dalaran",
 		"cost": 1,
 		"text": "Daj przyjaznemu stronnikowi +2/+2 w tej serii.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -220082,6 +220329,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj twoim stronnikom +2/+2 oraz <b>Prowokację</b>.",
 		"flavor": "Fauna, flora, furia!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
 			"TAUNT"
@@ -221797,6 +222047,9 @@
 		"cost": 1,
 		"text": "<b>Zadanie poboczne:</b> Przyzwij 5 stronników.\n<b>Nagroda:</b> Daj twoim stronnikom +1/+1.",
 		"flavor": "„Niniejszym ogłaszam cię kadetem Ligi Odkrywców. Następny!”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -222067,7 +222320,8 @@
 		"text": "Daj twoim stronnikom +1/+1.\n<b>Przeciążenie:</b> (1)",
 		"flavor": "Ile smoków potrzeba, żeby zniszczyć balon? Jeden, dwa, trzy, CHAPS!",
 		"mechanics": [
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -223542,6 +223796,7 @@
 		"text": "Daj stronnikowi +1/+2. Jeśli masz w ręce Smoka, daj mu <b>Boską tarczę</b>.",
 		"flavor": "Każdy, kto ma za sobą pobyt w Uldum, przez jakiś czas zieje piachem.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Anton Zemskov",
@@ -223722,6 +223977,7 @@
 		"text": "Daj stronnikowi\n+1 do ataku. <b>Inwokuj</b> do Galakronda.",
 		"flavor": "„Jak mawia nasz pan: »GRAAAR! WRAAAR! HAAAR!«. Rozważmy w skupieniu to przesłanie”.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Andrew Hou",
@@ -224070,7 +224326,8 @@
 		"health": 5,
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +4/+4 oraz <b>Prowokację</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -225135,6 +225392,7 @@
 		"text": "<b>Inwokuj</b> do Galakronda. Daj twoim stronnikom +1 do ataku.",
 		"flavor": "Przywracanie smoków do życia to ryzykowny interes...",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Dave Allsop"
@@ -230377,7 +230635,8 @@
 		"faction": "NEUTRAL",
 		"text": "Daj stronnikowi +2 do ataku. <b>Kombinacja:</b> Zamiast tego daj +4 do ataku.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -239954,6 +240213,9 @@
 		"cost": 3,
 		"text": "Daj stronnikowi +2/+2. Jeśli to Totem, przyzwij jego kopię.",
 		"flavor": "„No piękny jestem!”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Daria Tuzova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -241773,6 +242035,7 @@
 		"text": "Daj stronnikowi +1/+1 oraz opis „<b>Agonia:</b> Dodaj Księgę Mądrości do twojej ręki”.",
 		"flavor": "Najcenniejsza mądrość to ta, którą przekazujesz innym.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"artist": "Adam Byrne",
@@ -242110,6 +242373,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj stronnikowi +1/+2 i przyzwij jego kopię.",
 		"flavor": "Arakkoa w ten sposób znajdują przyjaciół.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -242454,6 +242720,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+3 oraz <b>Kradzież życia</b>.",
 		"flavor": "Przyjmij tę kradzież życia jako wyraz najwyższego uwielbienia.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -243215,6 +243484,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +1/+3 i <b>Prowokację</b>. \nKosztuje (0), jeśli masz co najmniej 7 kryształów many.",
 		"flavor": "„Najważniejsze, mój synu, to chronić swoje zarodniki. Rzekłem!”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -246690,7 +246962,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Daj twoim stronnikom +1/+1."
+		"text": "Daj twoim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 57104,
@@ -258833,6 +259108,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+1. Dobierz kartę.",
 		"flavor": "Ręka A'dala i Ręka Gul'dana wchodzą do baru...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -261021,6 +261299,9 @@
 		"cost": 1,
 		"text": "Daj stronnikowi\n+2/+2 oraz\n<b>Obrażenia zaklęć +2</b>.",
 		"flavor": "Chroni przed słońcem równie dobrze, co przed wrogami.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -262236,6 +262517,9 @@
 		"set": "Dragons",
 		"cost": 0,
 		"text": "Daj twoim pozostałym stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"hideStats": true
 	},
@@ -267427,6 +267711,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Daj przyjaznemu stronnikowi +10 do ataku do następnej tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -269981,6 +270268,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "Usuń przyjaznego stronnika z twojej Talii przygody. Daj sąsiednim stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -270122,7 +270412,8 @@
 		"health": 4,
 		"text": "<b>Agonia:</b>\nDaj twoim stronnikom +2/+2.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 96772,
 		"premium": true,
@@ -274939,7 +275230,8 @@
 		"set": "Yod",
 		"text": "Daj twoim stronnikom +1/+1 <i>(gdziekolwiek są)</i>.",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "SARIYA"
 	},
@@ -275130,7 +275422,8 @@
 		"text": "<b>Działanie pasywne:</b>\nGdy zginie przyjazny Smok, daj wszystkim stronnikom +1/+1.",
 		"mechanics": [
 			"HIDE_STATS",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -290443,6 +290736,9 @@
 		"cost": 2,
 		"text": "Daj stronnikowi +2/+2. Przywróć go do pełni zdrowia na koniec tej tury.",
 		"flavor": "Niektórzy są tu dla wspaniałego, uznanego na całym świecie programu nauczania. Innych przyciąga stołówka.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -290653,6 +290949,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +8/+8. W tej turze nie może atakować bohaterów.",
 		"flavor": "Paladyn walczy honorowo! Nie bije po twarzy... chyba że w następnej turze.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -292990,6 +293289,9 @@
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1. Przyzwij Szczenię 1/1. Dodaj Szczenię do twojej ręki.",
 		"flavor": "Niektóre karty budzą strach. Inne są zabójczo urocze.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -300996,6 +301298,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+6.",
 		"flavor": "Poprawia pamięć i zwiększa siły witalne.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -304575,7 +304880,10 @@
 		],
 		"set": "Black_temple",
 		"cost": 1,
-		"text": "Zniszcz Świecący kapelusz,\naby dać twoim stronnikom\n+1/+1 i dobrać kartę."
+		"text": "Zniszcz Świecący kapelusz,\naby dać twoim stronnikom\n+1/+1 i dobrać kartę.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60244,
@@ -308974,6 +309282,9 @@
 		],
 		"set": "Battlegrounds",
 		"text": "Usuń przyjaznego stronnika. Daj sąsiednim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -310533,7 +310844,10 @@
 		],
 		"set": "Yod",
 		"cost": 0,
-		"text": "Daj twoim stronnikom +2/+2."
+		"text": "Daj twoim stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60549,
@@ -310859,7 +311173,8 @@
 		"health": 2,
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -321355,7 +321670,8 @@
 		"cost": 1,
 		"text": "Daj twoim stronnikom +1/+1 <i>(gdziekolwiek są)</i>.",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -322197,7 +322513,8 @@
 		"mechanics": [
 			"AURA",
 			"HIDE_STATS",
-			"UNTOUCHABLE"
+			"UNTOUCHABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "MAR Studio",
 		"hideStats": true,
@@ -322278,7 +322595,8 @@
 		"set": "Battlegrounds",
 		"text": "<b>Początek walki:</b>\nDaj WSZYSTKIM stronnikom +2 do ataku na stałe.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -325274,7 +325592,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Dodaj\ndwa Banany do ręki każdego gracza.",
 		"flavor": "Stoisko z bananami to dochodowy biznes.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -325317,6 +325636,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -326272,6 +326594,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Odrzuć kartę o najniższym koszcie. Daj twoim stronnikom +1/+1.",
 		"flavor": "Gdy Przedwieczni szepczą, inni krzyczą.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "E. Li & K. Turovec",
 		"audio2": {
 			"BASIC_play": {
@@ -328253,7 +328578,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj sąsiednim stronnikom +1/+1.",
 		"flavor": "Cierpi na zespół niespokojnych macek.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -329896,7 +330222,8 @@
 		"text": "Daj stronnikowi +2 do ataku. <b>Splugawienie:</b> Daj też +2 do ataku twojej broni.",
 		"flavor": "Wlewanie mleka do baku nie zapewnia przyspieszenia, ale przynajmniej jest co wypić na mecie.",
 		"mechanics": [
-			"CORRUPT"
+			"CORRUPT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
@@ -330236,7 +330563,8 @@
 		"flavor": "„Zdejmijcie ze mnie tego potwora!!!”.",
 		"mechanics": [
 			"BATTLECRY",
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
@@ -330381,6 +330709,9 @@
 		"spellSchool": "NATURE",
 		"text": "Przyzwij dwa Drzewce 2/2. Daj twoim stronnikom +2/+1.",
 		"flavor": "Jeśli nie potrafisz wyprzedzić drzewa, to nie powinno cię tu w ogóle być.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -337101,7 +337432,8 @@
 		"text": "<b>Obłęd:</b> Daj twoim pozostałym stronnikom +2/+2.",
 		"flavor": "Może pewnego dnia załapie się do Gadżetonu.",
 		"mechanics": [
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"battlegroundsPremiumDbfId": 71533,
@@ -337209,7 +337541,8 @@
 		"text": "Nie może atakować. Za każdym razem gdy twój przeciwnik rzuci zaklęcie, daj twoim stronnikom +1/+1.",
 		"flavor": "Pod tą wieżą na tysiącach zwojów przechowywane są zapisy czatu na Pustkowiach.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -339441,6 +339774,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +3/+5. Kosztuje (1) mniej za każde zaklęcie w twojej ręce.",
 		"flavor": "Powtarzaj je codziennie rano przed lustrem!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -341573,6 +341909,9 @@
 		"cost": 4,
 		"text": "Daj twoim stronnikom +1/+3.",
 		"flavor": "Dzień 4: chyba zaczynają coś podejrzewać.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -342588,6 +342927,9 @@
 		"cost": 3,
 		"text": "Daj twoim stronnikom +1/+1. Daj twoim Murlokom dodatkowe +1/+1.",
 		"flavor": "Nie zadzieraj z gangiem Wściekłych Płetw!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -343806,6 +344148,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +2/+2. Jeśli ma <b>Prowokację</b>, dodaj jego kopię do twojej ręki.",
 		"flavor": "Powstaje niespiesznie.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Peter Stapleton",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -351320,6 +351665,9 @@
 		"rarity": "Rare",
 		"cost": 0,
 		"text": "Daj stronnikowi +1/+1 oraz opis „<b>Agonia:</b> Dodaj Kapelusz Odkrywcy do twojej ręki”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -354225,7 +354573,8 @@
 		"cost": 0,
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim pozostałym stronnikom +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Akkapoj T.",
 		"hideStats": true
@@ -355392,6 +355741,7 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +1/+1 oraz opis „<b>Agonia:</b> Dodaj Księgę Mądrości do twojej ręki”.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"otherTags": [
@@ -360649,7 +360999,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj twoim stronnikom +1 do ataku; lub przyzwij Drzewca 2/2.",
 		"flavor": "„Jestem sobie mała ogrodniczka!”",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jun Yan",
 		"otherTags": [
@@ -362058,6 +362409,9 @@
 		"cost": 4,
 		"text": "Daj stronnikowi +4/+2 oraz <b>Zryw</b>. Gdy zginie, przyzwij Kodo.",
 		"flavor": "Nieważne jak bardzo urosną lub jak często im zakazujesz, nie przestają włazić na kanapę.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -363703,6 +364057,9 @@
 		"cost": 7,
 		"text": "Daj stronnikowi +4/+7 oraz <b>Prowokację</b>. Gdy zginie, przyzwij Elekka.",
 		"flavor": "Różowe elekki na paradzie!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "James Ryman",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -366453,6 +366810,9 @@
 		"cost": 2,
 		"text": "Daj stronnikowi +1/+1 oraz <b>Boską tarczę</b>. Gdy zginie, przyzwij Rumaka.",
 		"flavor": "Horda pożałowała dnia, w którym pozwolono Cariel zabrać jej pupila do pracy.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
 			"TARGETS_MINION",
@@ -372911,7 +373271,8 @@
 		"flavor": "Zwykle wskazuje drogę, zamiast bronić miasta.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -381560,6 +381921,9 @@
 		"cost": 3,
 		"text": "Daj stronnikowi +1/+1. Gdy zginie, przyzwij nieskończonego Upiornego rumaka.",
 		"flavor": "Nie ma stronnika. Jest stronnik. Nie ma stronnika. Jest stronnik. Nie ma…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Gimaldinov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -382301,6 +382665,9 @@
 		"cost": 3,
 		"text": "Daj stronnikowi +2/+2 oraz <b>Niewrażliwość</b> podczas ataku. Gdy zginie, przyzwij Barana.",
 		"flavor": "Tawisz dostawał mandaty za agresywne prowadzenie wierzchowca.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -383718,6 +384085,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Daj stronnikowi +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -384064,7 +384434,8 @@
 		"cost": 0,
 		"text": "Daj stronnikowi +2 do ataku, następnie podwój jego atak.",
 		"mechanics": [
-			"IS_DARKMOON_PRIZE"
+			"IS_DARKMOON_PRIZE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -386396,6 +386767,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Daj twoim stronnikom +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Junru Zhuo & Zhefei Hou"
 	},
 	{
@@ -386614,6 +386988,9 @@
 		"set": "Darkmoon_faire",
 		"faction": "NEUTRAL",
 		"text": "Daj przyjaznemu stronnikowi +3 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -386632,6 +387009,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Zniszcz przyjaznego stronnika. Daj twoim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -388328,7 +388708,8 @@
 		"text": "<b>Wymiana</b>\nDaj stronnikowi +2/+3. Gdy <b>Wymienisz</b> tę kartę, daj <b>Zryw</b> przyjaznemu stronnikowi.",
 		"flavor": "Tylko dla pupilków Edwina.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -390232,7 +390613,8 @@
 		"text": "<b>Działanie pasywne</b>\nZa każdym razem gdy zginie przyjazny stronnik, daj sąsiednim stronnikom +1 do ataku.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -391508,6 +391890,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Daj przyjaznemu stronnikowi +2/+2. Przyzwij dwie jego kopie.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -394586,6 +394971,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Daj twoim stronnikom +1/+1 oraz <b>Kradzież życia</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"LIFESTEAL"
 		]
@@ -394904,7 +395292,8 @@
 		"text": "Na koniec tury daj przyjaznemu stronnikowi +1/+1. Powtórz 0 razy. <i>(Ulepsza się w każdej turze!)</i>",
 		"mechanics": [
 			"END_OF_TURN_TRIGGER",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 1
@@ -394975,6 +395364,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Daj twoim stronnikom +1/+1 oraz <b>Prowokację</b>. Ulepsz tę kartę i wtasuj ją do twojej talii.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -394996,6 +395388,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Daj twoim stronnikom +2/+2 oraz <b>Prowokację</b>. Ulepsz tę kartę i wtasuj ją do twojej talii.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -395017,6 +395412,7 @@
 		"cost": 3,
 		"text": "Daj twoim stronnikom +4/+4, <b>Prowokację</b> i <b>Boską tarczę</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -396481,6 +396877,9 @@
 		"set": "Stormwind",
 		"cost": 1,
 		"text": "Daj stronnikowi +2 do ataku i <b>Ukrycie</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -398952,6 +399351,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 2,
 		"text": "Daj stronnikowi +2/+2. Dobierz kartę.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -425551,6 +425953,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "<i>Możesz teraz walczyć z Małpim Królem!</i> Daj stronnikowi +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -427536,7 +427941,8 @@
 		"cost": 0,
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim pozostałym stronnikom +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -427554,7 +427960,8 @@
 		"cost": 0,
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim pozostałym stronnikom +4/+4.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -429471,6 +429878,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj twoim stronnikom +3 do ataku\nw tej turze.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -430281,6 +430691,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj stronnikowi +3 do ataku.",
 		"flavor": "Inspiracja dla słynnego przeboju: „Daj mi tę moc, tę jedną moc!”",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -430425,6 +430838,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj stronnikowi +4/+4 <i>(+4 do ataku/+4 do zdrowia)</i>.",
 		"flavor": "Biorąc pod uwagę liczbę królów, którzy zostali skrytobójczo zabici, czy na pewno pragniesz ich daru?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -430621,6 +431037,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj przyjaznemu stronnikowi +2 do ataku i <b>Szarżę</b>.",
 		"flavor": "Szarżować każdy może, jeden lepiej, inny trochę gorzej.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -433326,7 +433745,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1/+1.",
 		"flavor": "Zawsze ma pod ręką napój energetyczny „Słoneczna Studnia™”!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -437416,6 +437836,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +4/+4 <i>(+4 do ataku/+4 do zdrowia)</i>.",
 		"flavor": "Biorąc pod uwagę liczbę królów, którzy zostali skrytobójczo zabici, czy na pewno pragniesz ich daru?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -438731,6 +439154,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+6.",
 		"flavor": "Poprawia pamięć i zwiększa siły witalne.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -439394,7 +439820,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj twoim stronnikom +1/+1; lub przyzwij Panterę 3/2.",
 		"flavor": "„A tera zje cię pantera!”",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -439637,7 +440064,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj wszystkim twoim pozostałym stronnikom +2/+2; lub przyzwij dwa Drzewce 2/2 z <b>Prowokacją</b>.",
 		"flavor": "Tak, to półbóg. Nie, nie musi nosić koszuli.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -440716,7 +441144,8 @@
 		"text": "Daj stronnikowi +2 do ataku. <b>Kombinacja:</b> Zamiast tego daj +4 do ataku.",
 		"flavor": "„Zachowuję zimną krew w każdej sytuacji!” - Krwawa królowa Lana'thel",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -442456,7 +442885,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2 do ataku w tej turze.",
 		"flavor": "DODAJ MNIE DO SWOJEJ TALII, ŚMIECIU!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -443022,7 +443452,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2 do ataku w tej turze.",
 		"flavor": "Strażnicy rudy czarnorytu. Ruda ta, jak wskazuje nazwa, jest czarna, a nie ruda.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -443249,7 +443680,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj sąsiednim stronnikom +1/+1 oraz <b>Prowokację</b>.",
 		"flavor": "Wydawałoby się, że Argus nie potrzebuje zbytnio obrony. A jednak.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -447740,7 +448172,8 @@
 		"text": "Daj stronnikowi +2 do ataku. <b>Kombinacja:</b> Zamiast tego daj +4 do ataku.",
 		"flavor": "„Zachowuję zimną krew w każdej sytuacji!” - Krwawa królowa Lana'thel",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -448195,7 +448628,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2 do ataku w tej turze.",
 		"flavor": "DODAJ MNIE DO SWOJEJ TALII, ŚMIECIU!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -449794,7 +450228,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2 do ataku w tej turze.",
 		"flavor": "Strażnicy rudy czarnorytu. Ruda ta, jak wskazuje nazwa, jest czarna, a nie ruda.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -450692,7 +451127,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj sąsiednim stronnikom +1/+1 oraz <b>Prowokację</b>.",
 		"flavor": "Wydawałoby się, że Argus nie potrzebuje zbytnio obrony. A jednak.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -451756,7 +452192,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj stronnikowi +4 do ataku; lub daj mu +4 do zdrowia oraz <b>Prowokację</b>.",
 		"flavor": "Druidzi nazywają to zaklęcie „znakiem natury”. Inni preferują nazwę „kąpiel potrzebna od zaraz”.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -451829,7 +452266,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj twoim stronnikom +1/+1; lub przyzwij Panterę 3/2.",
 		"flavor": "„A tera zje cię pantera!”",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -453602,6 +454040,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj przyjaznemu stronnikowi +4/+4 do końca tury. Następnie stronnik umrze. W męczarniach.",
 		"flavor": "Nie jesteśmy w stanie opisać, jak ogromne są to męczarnie. Są PRZERAŻAJĄCE! Albo jeszcze gorzej. Po prostu tego nie rób.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -457727,7 +458168,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj wszystkim twoim pozostałym stronnikom +2/+2; lub przyzwij dwa Drzewce 2/2 z <b>Prowokacją</b>.",
 		"flavor": "Tak, to półbóg. Nie, nie musi nosić koszuli.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -461283,7 +461725,8 @@
 		"cost": 0,
 		"text": "<b>Sekret:</b> Na początku twojej tury, daj twoim stronnikom +1/+1.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"SECRET"
@@ -463164,7 +463607,8 @@
 		"health": 8,
 		"text": "Po zagraniu <b>Krwawego klejnotu</b> na tego stronnika daj twoim pozostałym stronnikom +2 do ataku do następnej tury.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 70189,
 		"referencedTags": [
@@ -463215,7 +463659,8 @@
 		"health": 16,
 		"text": "Po zagraniu <b>Krwawego klejnotu</b> na tego stronnika daj twoim pozostałym stronnikom +4 do ataku do następnej tury.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 70188,
 		"premium": true,
@@ -464085,7 +464530,8 @@
 		"text": "Za każdym razem gdy otrzyma obrażenia, twoi stronnicy otrzymują +1 do ataku.",
 		"flavor": "Krwiodawstwo po prostu nie jest dla każdego.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"audio2": {
@@ -464936,6 +465382,9 @@
 		"cost": 3,
 		"text": "Daj stronnikowi +2/+2, następnie daj twoim Bestiom +1/+1.",
 		"flavor": "Serce dziczy powiedzie do ataku każdą bestię.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -465174,6 +465623,7 @@
 		"text": "Daj stronnikowi +2/+1 i <b>Boską tarczę</b>. Otrzymuje <b>Kradzież życia</b> do końca tury.",
 		"flavor": "Nie! Przej! Dziecie!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ursula Dorada",
@@ -467596,6 +468046,9 @@
 		"set": "Vanilla",
 		"cost": 0,
 		"text": "Daj stronnikowi +5/+5. Zniszcz go na początku twojej następnej tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -475730,7 +476183,8 @@
 		"cost": 2,
 		"text": "Daj twoim Demonom +1 do ataku. <b>Kombinacja:</b> Daj wszystkim twoim stronnikom +1 do ataku.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -486132,6 +486586,9 @@
 		"cost": 2,
 		"text": "Daj stronnikowi +1/+2 oraz <b>Obrażenia zaklęć +1</b>. Gdy zginie, przyzwij Duchowego raptora.",
 		"flavor": "Duch Bru'kana nigdy nas nie opuści. Ale po co wszędzie taszczy ze sobą tego duchowego raptora?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -486631,7 +487088,8 @@
 		"text": "<b>Wymiana</b>\nDaj stronnikowi +2/+1 i <b>Zryw</b>.",
 		"flavor": "„Jeden… dwóch… zgadza się, wszyscy na miejscu!”",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"otherTags": [
@@ -486724,7 +487182,8 @@
 		"text": "<b>Wymiana</b>\nDaj stronnikowi +1/+1. Powtórz za każdego wrogiego stronnika.",
 		"flavor": "Jeszcze tylko Pierścień wiedzy i Pierścień mocy, i będzie komplet.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
@@ -491172,6 +491631,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Daj twoim stronnikom +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -491297,7 +491759,10 @@
 		"set": "Vanilla",
 		"cost": 9,
 		"faction": "NEUTRAL",
-		"text": "Daj twoim pozostałym stronnikom +2/+2."
+		"text": "Daj twoim pozostałym stronnikom +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 71507,
@@ -491827,7 +492292,8 @@
 		"text": "Na początku twojej tury\ndaj twoim stronnikom\n+2 do ataku.\n<b>Agonia:</b> Przejdź dalej.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -492283,6 +492749,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +2/+2. Jeśli to Żywiołak, dodaj losowego Żywiołaka do twojej ręki.",
 		"flavor": "Kto rzuci kamieniem, żeby zademonstrować?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -506594,6 +507063,9 @@
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+2. Jeśli udało ci się zagrać Nagę, mając tę kartę w ręce, dodaj Wężową perukę do twojej ręki.",
 		"flavor": "Legenda głosi, że każdy, kto na nią spojrzy, w plusz się obraca.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -507709,7 +508181,8 @@
 		"text": "<b>Obłęd:</b> Daj twoim pozostałym stronnikom +2/+2.\n<b>Agonia:</b>\nPrzechodzi w stan <b>Uśpienia</b> na dwie tury.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"DORMANT"
@@ -520339,6 +520812,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Daj stronnikowi +2/+2 do końca tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -520480,6 +520956,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Daj stronnikowi +4/+4 do końca tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -521039,6 +521518,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Daj przyjaznemu stronnikowi +1/+1 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -522534,6 +523016,7 @@
 		"text": "Daj stronnikowi +4/+4 i <b>Boską tarczę</b>. Kosztuje (1) mniej za każdy kryształ many wydany w tej grze na zaklęcia Świętości.",
 		"flavor": "„Uświęcone ogrody, dodajcie mi sił!”",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Grace Liu",
@@ -539512,7 +539995,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -539770,7 +540254,8 @@
 		"health": 9,
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim stronnikom +2/+2 oraz <b>Kradzież życia</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"LIFESTEAL"
@@ -543490,7 +543975,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Daj twoim stronnikom +1 do ataku."
+		"text": "Daj twoim stronnikom +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74808,
@@ -543555,7 +544043,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Daj twoim stronnikom +1 do ataku."
+		"text": "Daj twoim stronnikom +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74812,
@@ -550054,7 +550545,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim pozostałym stronnikom +1/+1, jeśli udało ci się rzucić zaklęcie Natury, mając tę kartę w ręce.",
 		"flavor": "Zieleń skryta w perle.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -555757,7 +556249,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -557032,6 +557525,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +4/+4 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -557667,6 +558163,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Daj przyjaznemu stronnikowi +2/+2. Przyzwij dwie jego kopie.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -582320,6 +582819,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+3 oraz <b>Kradzież życia</b>.",
 		"flavor": "Przyjmij tę kradzież życia jako wyraz najwyższego uwielbienia.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -592117,7 +592619,8 @@
 		"text": "Za każdym razem gdy zostanie zaatakowany przyjazny stronnik z <b>Prowokacją</b>, daj twoim stronnikom +1/+1 na stałe.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77545,
 		"referencedTags": [
@@ -593004,7 +593507,8 @@
 		"text": "Za każdym razem gdy zostanie zaatakowany przyjazny stronnik z <b>Prowokacją</b>, daj twoim stronnikom +2/+2 na stałe.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77502,
 		"premium": true,
@@ -593268,6 +593772,9 @@
 		"faction": "NEUTRAL",
 		"text": "Daj twoim stronnikom +3 do ataku\nw tej turze.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -601251,7 +601758,8 @@
 		"text": "Gdy przyzwiesz stronnika z twojego Poziomu,\ndaj twoim stronnikom +1/+1.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77858,
 		"audio2": {
@@ -601290,7 +601798,8 @@
 		"text": "Gdy przyzwiesz stronnika z twojego Poziomu,\ndaj twoim stronnikom +2/+2.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77857,
 		"premium": true,
@@ -606791,7 +607300,8 @@
 		"text": "Wystrzel 5 promieni w losowych stronników. Dają +2/+2 przyjaznym stronnikom i zadają $2 pkt. obrażeń wrogim stronnikom.",
 		"flavor": "Nigdy nie wiadomo, komu właśnie bije dzwon.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -612434,6 +612944,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj twoim stronnikom +1/+1 oraz <b>Nieuchwytność</b>.",
 		"flavor": "Używanie zaklęcia, żeby skontrować magię? Wieje hipokryzją.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -614526,6 +615039,9 @@
 		"health": 3,
 		"text": "Daj przyjaznemu stronnikowi +2 do ataku. Jeśli to Bestia, daj jej <b>Zryw</b>.",
 		"flavor": "„Leżeć! Ej, dlaczego nie wstaje?”",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -621230,6 +621746,9 @@
 		"health": 2,
 		"text": "Daj przyjaznemu stronnikowi +1/+1. Powtórz za każdego Chochlika, którego kontrolujesz.",
 		"flavor": "Skład fiolek bez fiolek? Co to się porobiło…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -630103,6 +630622,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj przyjaznemu stronnikowi +2/+3 i opis: „<b>Nieuchwytność</b> w turze przeciwnika”.",
 		"flavor": "Czy przysięgasz mówić nieprawdę, całą nieprawdę i tylko nieprawdę, tak mi dopomóżcie Przedwieczni Bogowie?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -639976,6 +640498,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "Za każdym razem gdy przyjazny Pirat zaatakuje, daj wszystkim przyjaznym stronnikom +2/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -650263,7 +650788,8 @@
 		"text": "Daj twoim stronnikom +1 do ataku. Poświęć 5 <b>Trupów</b>, aby zamiast tego dać im +3.",
 		"flavor": "Stoi i groźnie wygląda.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -651536,7 +652062,8 @@
 		"text": "<b>Czarodzieło:</b> Daj stronnikowi +2 do ataku do następnej tury.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 80757,
 		"audio2": {
@@ -652661,7 +653188,8 @@
 		"text": "<b>Czarodzieło:</b> Daj stronnikowi +4 do ataku do następnej tury.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 80738,
 		"premium": true,
@@ -664131,6 +664659,7 @@
 		"cost": 2,
 		"text": "Daj stronnikowi +1/+1 oraz <b>Zryw</b>, <b>Truciznę</b>, <b>Prowokację</b>, <b>Furię wichru</b>, <b>Boską tarczę</b> lub <b>Ukrycie</b> <i>(wybierane losowo)</i>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -665332,6 +665861,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Daj stronnikowi +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -668608,6 +669140,9 @@
 		"health": 3,
 		"text": "Daj stronnikowi +2/+1 i dobierz kartę.",
 		"flavor": "Jaka jest twoja pokuta? Zostaniesz wielokrotnie pokłuta!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -687125,6 +687660,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "Daj stronnikowi +2 do ataku do następnej tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsPremiumDbfId": 83919,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -687145,6 +687683,9 @@
 		"spellSchool": "SPELLCRAFT",
 		"techLevel": 1,
 		"text": "Daj stronnikowi +4 do ataku do następnej tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsNormalDbfId": 83914,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -697219,6 +697760,9 @@
 		"spellSchool": "FIRE",
 		"text": "Daj stronnikowi +1/+1. Powtórz za każdego zranionego przyjaznego stronnika.",
 		"flavor": "Uszkodzony obszar należy podgrzać.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -699854,6 +700398,7 @@
 		"text": "Daj przyjaznemu stronnikowi +3 do ataku. Daj twojemu bohaterowi +2 do ataku w tej turze.",
 		"flavor": "Za kłell-kell… za kell… za kłi... za miasto!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_HERO_ATTACK"
 		],
 		"artist": "Caroline Gariba",
@@ -700008,7 +700553,8 @@
 		"text": "Gdy twój bohater zaatakuje, daj twoim stronnikom +1/+1 <i>(gdziekolwiek są)</i>.",
 		"flavor": "Hej, daj mi chwilkę. Muszę tylko spakować moją… eee, nadzieję.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -701162,6 +701708,7 @@
 		"flavor": "Jedz szybciej, bo ci zupka skrzepnie.",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -708972,6 +709519,9 @@
 		"cost": 2,
 		"text": "Daj stronnikowi\n+2/+2 oraz\n<b>Obrażenia zaklęć +2</b>.",
 		"flavor": "Chroni przed słońcem równie dobrze, co przed wrogami.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -712130,7 +712680,10 @@
 		],
 		"set": "Tb",
 		"cost": 2,
-		"text": "Wystrzel z Dział!\nDaj twoim stronnikom +1 do ataku."
+		"text": "Wystrzel z Dział!\nDaj twoim stronnikom +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 85348,
@@ -720597,7 +721150,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim pozostałym stronnikom opis: „<b>Agonia:</b> Daj twoim stronnikom +1/+1”.",
 		"flavor": "Murlok na każdą porę roku.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"referencedTags": [
@@ -722208,6 +722762,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj przyjaznemu stronnikowi +1/+1. Otrzymujesz pancerz równy jego atakowi.",
 		"flavor": "Ziemne łuski w wersji zrób to sam! Krok 1: Wytarzaj się w ziemi. Krok 2: Podziwiaj w lustrze efekty swojej pracy!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -783425,6 +783982,7 @@
 		"health": 4,
 		"text": "<b>Wybierz jedno: </b>Daj twoim stronnikom +1/+2; lub otrzymaj 12 pkt. pancerza; lub <b>Odkryj</b> zaklęcie Cienia.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR",
 			"GENERATES_SPELL",
 			"GENERATES_SHADOW_SPELL"
@@ -785405,6 +785963,9 @@
 		"attack": 1,
 		"health": 1,
 		"text": "Graj jako stronnik lub daj stronnikowi +1/+1. <i>„Czy to jedzenie? Nie, to moje zwierzę”.</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -805488,7 +806049,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Początek walki:</b> Daj twoim stronnikom +12/+12.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -808899,7 +809461,8 @@
 		"cost": 2,
 		"text": "Daj przyjaznemu stronnikowi +3/+3. Ginie na koniec tury.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -808925,6 +809488,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "Za każdym razem gdy zaatakuje przyjazny <b>Legendarny</b> stronnik, daj wszystkim przyjaznym stronnikom +2/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -817964,6 +818530,9 @@
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+2. Jeśli udało ci się zagrać Nagę, mając tę kartę w ręce, dodaj Wężową perukę do twojej ręki.",
 		"flavor": "Legenda głosi, że każdy, kto na nią spojrzy, w plusz się obraca.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -826095,7 +826664,8 @@
 		"text": "<b>Wybierz jedno:</b> Przyzwij pięć Drzewców 2/2; lub daj twoim stronnikom +2/+4 i <b>Prowokację</b>.",
 		"flavor": "Właściwie to pięciokąt, a nie żaden krąg.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "BOSi Studio",
 		"otherTags": [
@@ -841305,7 +841875,8 @@
 		"health": 9,
 		"text": "Gdy przyjazny stronnik <b>Odrodzi się</b>, daj twoim stronnikom +1/+3 na stałe.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 95277,
 		"referencedTags": [
@@ -841357,7 +841928,8 @@
 		"health": 18,
 		"text": "Gdy przyjazny stronnik <b>Odrodzi się</b>, daj twoim stronnikom +2/+6 na stałe.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 95276,
 		"premium": true,
@@ -844018,7 +844590,8 @@
 		"text": "Na koniec twojej tury daj przyjaznym stronnikom +1/+1 za każdy rodzaj wśród przyjaznych stronników.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -844115,7 +844688,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1 do ataku.",
 		"flavor": "Ostrze Mrozu to to nie jest, ale ja i mój miecz niejedno razem przeszliśmy.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -845044,7 +845618,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +4/+4 oraz <b>Prowokację</b>.",
 		"flavor": "Jest naprawdę wielofunkcyjna! Daje prowokację! Wzmacnia stronników! A jak zdejmiesz jej siodło, to masz cymbałki!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -845568,6 +846143,9 @@
 		"spellSchool": "FROST",
 		"text": "Daj stronnikowi +3/+3 i <b>Zamroź</b> go.",
 		"flavor": "Bez obaw, odmrozimy cię! Musimy tylko najpierw wykombinować, jak to się robi.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -846625,7 +847203,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1/+1.",
 		"flavor": "Nie cierpi, kiedy ktoś ją myli z Kapłanką Straceńczego Słońca. Zupełnie. Co. Innego.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -858672,7 +859251,8 @@
 		"flavor": "Zagrają tak, że w pięty ci pójdzie!",
 		"mechanics": [
 			"OVERLOAD",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -866050,7 +866630,8 @@
 		"text": "<b>Agonia:</b> Daj twoim stronnikom +1/+1.",
 		"flavor": "Potomstwo N'Zotha liczone jest w milionach. Nie trzeba go było długo nakłaniać do pobierania 500 sztuk złota na dziecko.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"battlegroundsPremiumDbfId": 58168,
@@ -869883,6 +870464,9 @@
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1. <i>(Zostały 3 banany!)</i>",
 		"flavor": "Ta karta zawiera mnóstwo potasu.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -869966,7 +870550,8 @@
 		"flavor": "Zaraz wykona swój nowy przebój: Kroczny Mruk!",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Rafael Zanchetin",
 		"availableAsDiamond": true,
@@ -870216,7 +870801,8 @@
 		"text": "Gdy przyzwiesz stronnika z wyższym atakiem, daj wszystkim przyjaznym stronnikom +1 do ataku.",
 		"flavor": "„Oczom nie wierzę! Przecież to mit!”",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Arthur Bozonnet",
 		"audio2": {
@@ -870272,6 +870858,9 @@
 		"cost": 2,
 		"text": "Daj stronnikowi +2 do ataku i opis: „Nadmiar obrażeń zadanych przez ataki trafia wrogiego bohatera”.",
 		"flavor": "Widziałem to! Wielkie, straszne i niebieskie!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -875893,6 +876482,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "Daj twoim stronnikom +2/+4 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"referencedTags": [
 			"TAUNT"
@@ -876826,6 +877418,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1. <i>(Zostały 2 banany!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -876849,6 +877444,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1. <i>(Ostatni banan!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -879210,7 +879808,8 @@
 		"health": 7,
 		"text": "Za każdym razem gdy przyzwiesz stronnika podczas walki, twoi stronnicy otrzymują +3 do ataku.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 97556,
 		"audio2": {
@@ -879259,7 +879858,8 @@
 		"health": 14,
 		"text": "Za każdym razem gdy przyzwiesz stronnika podczas walki, twoi stronnicy otrzymują +6 do ataku.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 97555,
 		"premium": true,
@@ -881793,6 +882393,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Daj stronnikowi +5/+5 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881826,6 +882429,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Daj stronnikowi +5/+5 oraz <b>Furię wichru</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881847,6 +882453,7 @@
 		"cost": 0,
 		"text": "Daj a stronnikowi +5/+5 oraz <b>Boską tarczę</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -881870,6 +882477,7 @@
 		"cost": 0,
 		"text": "Daj stronnikowi +5/+5 oraz <b>Odrodzenie</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"otherTags": [
@@ -882425,6 +883033,9 @@
 		"set": "Titans",
 		"cost": 1,
 		"text": "Daj przyjaznemu stronnikowi +3 do ataku. Otrzymuje <b>Ukrycie</b> do twojej następnej tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -891150,7 +891761,8 @@
 		"cost": 0,
 		"text": "Daj twoim pozostałym stronnikom +2/+2.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vika Yarova",
 		"hideStats": true
@@ -892713,6 +893325,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj twoim stronnikom +2/+2. Kosztuje (1) mniej za każdego Drzewca przyzwanego przez ciebie w tej grze.",
 		"flavor": "Mówienie, że to karta za 8 kryształów many to jak widzenie drzew zamiast lasu.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"audio2": {
 			"BASIC_play": {
@@ -892863,6 +893478,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj przyjaznemu stronnikowi +3/+3 do twojej następnej tury.",
 		"flavor": "To żyje! Ech.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Grafit Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -896511,7 +897129,8 @@
 		"text": "<b>Wybierz jedno:</b> Daj przyjaznemu stronnikowi +2 do ataku i <b>Zryw</b> lub +2 do zdrowia i <b>Kradzież życia</b>.",
 		"flavor": "Jak się nazywa? Stanisław.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -896563,6 +897182,9 @@
 		"set": "Audiopocalypse",
 		"cost": 2,
 		"text": "Daj przyjaznemu stronnikowi +2 do ataku i <b>Zryw</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -908587,7 +909209,8 @@
 		"text": "<b>Agonia:</b> Daj twoim stronnikom +1 do ataku.",
 		"flavor": "Pytanie o drogę jest poniżej jej godności.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"battlegroundsPutridicePool1": true,
@@ -908961,7 +909584,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +4/+4 oraz <b>Prowokację</b>.",
 		"flavor": "Jest naprawdę wielofunkcyjna! Daje prowokację! Wzmacnia stronników! A jak zdejmiesz jej siodło, to masz cymbałki!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"otherTags": [
@@ -910484,7 +911108,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1 do ataku.",
 		"flavor": "Ostrze Mrozu to to nie jest, ale ja i mój miecz niejedno razem przeszliśmy.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"battlegroundsPutridicePool2": true,
@@ -910590,7 +911215,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj przyjaznemu stronnikowi +1/+1.",
 		"flavor": "Nie cierpi, kiedy ktoś ją myli z Kapłanką Straceńczego Słońca. Zupełnie. Co. Innego.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"battlegroundsPutridicePool2": true,
@@ -914425,6 +915051,9 @@
 		"cost": 4,
 		"text": "Daj stronnikowi +3/+3 i losowy <b>Efekt dodatkowy</b>. Gdy zginie, przyzwij Kameleona.",
 		"flavor": "Jaki wierzchowiec? Nie widzę żadnego wierzchowca.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -915603,6 +916232,9 @@
 		"cost": 2,
 		"text": "Daj stronnikowi +2/+3. Jeśli ma rodzaj, dobierz stronnika tego rodzaju.",
 		"flavor": "Podręcznikowy przykład relacji „duży brat – mały brat”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917727,6 +918359,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +3 do ataku.",
 		"flavor": "Inspiracja dla słynnego przeboju: „Daj mi tę moc, tę jedną moc!”",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917921,7 +918556,8 @@
 		"text": "<b>Echo</b>\nDaj stronnikowi +1/+2.",
 		"flavor": "Dzwoni tylko do 22. Ciszę nocną traktują tu poważnie.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -918043,6 +918679,7 @@
 		"text": "Daj stronnikowi\n+3 do ataku\noraz <b>Boską tarczę</b>.",
 		"flavor": "Notorycznie jest mylona z pieczenią mistrzów.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -918132,6 +918769,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +4/+4 <i>(+4 do ataku/+4 do zdrowia)</i>.",
 		"flavor": "Biorąc pod uwagę liczbę królów, którzy zostali skrytobójczo zabici, czy na pewno pragniesz ich daru?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -919373,7 +920013,8 @@
 		"health": 5,
 		"text": "Gdy zagrasz Żywiołaka, daj twoim stronnikom +2 do ataku. <i>(Zmienia się na zdrowie w następnej turze!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsPremiumDbfId": 100721,
@@ -919517,7 +920158,8 @@
 		"health": 10,
 		"text": "Gdy zagrasz Żywiołaka, daj twoim stronnikom +4 do ataku. <i>(Zmienia się na zdrowie w następnej turze!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsNormalDbfId": 100718,
@@ -920189,6 +920831,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +1/+2.",
 		"flavor": "Co roku kilku paladynów jest dyskwalifikowanych na zawodach w podnoszeniu ciężarów za używanie Boskiej Siły.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -920919,6 +921564,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj twoim stronnikom +1/+1 oraz <b>Nieuchwytność</b>.",
 		"flavor": "Używanie zaklęcia, żeby skontrować magię? Wieje hipokryzją.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -921249,7 +921897,8 @@
 		"text": "Daj twoim stronnikom +1 do ataku. Poświęć 5 <b>Trupów</b>, aby zamiast tego dać im +3.",
 		"flavor": "Stoi i groźnie wygląda.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -926316,7 +926965,8 @@
 		"text": "Daj przyjaznemu stronnikowi +2/+2. Zadaj jego obrażenia od ataku wszystkim pozostałym stronnikom.",
 		"flavor": "Dla strażniczki siła, dla przegranych mogiła.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -926741,6 +927391,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +3 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -926761,6 +927414,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +4/+4 <i>(+4 do ataku/+4 do zdrowia)</i>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -930567,7 +931223,8 @@
 		"health": 8,
 		"text": "Gdy zagrasz stronnika {0} Poziomu, ulepsz do następnego Poziomu i daj przyjaznym stronnikom +1/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -930629,7 +931286,8 @@
 		"health": 16,
 		"text": "Gdy zagrasz stronnika {0} Poziomu, ulepsz do następnego Poziomu i daj przyjaznym stronnikom +2/+4.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -932604,7 +933262,8 @@
 		"text": "Za każdym razem gdy otrzymujesz stronnika, którego masz już w składzie, daj przyjaznym stronnikom +2/+2.",
 		"mechanics": [
 			"BG_SOLO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 101564,
 		"audio2": {
@@ -932694,7 +933353,8 @@
 		"health": 10,
 		"text": "Za każdym razem gdy otrzymujesz stronnika, którego masz już w składzie, daj przyjaznym stronnikom +4/+4.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 101562,
 		"premium": true,
@@ -950103,7 +950763,8 @@
 		"text": "<b>Wymiana</b>\nDaj stronnikowi +2/+3. Gdy <b>Wymienisz</b> tę kartę, daj <b>Zryw</b> przyjaznemu stronnikowi.",
 		"flavor": "Tylko dla pupilków Edwina.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -950326,6 +950987,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+1. Dobierz kartę.",
 		"flavor": "Ręka A'dala i Ręka Gul'dana wchodzą do baru...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -955410,6 +956074,9 @@
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1 oraz opis „<b>Agonia:</b> Otrzymujesz Kapelusz Odkrywcy”.",
 		"flavor": "Harrison Jones był bardzo rozczarowany, że nie dostał się do Ligi Odkrywców. Ale jego kapelusz dał radę.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -964400,7 +965067,8 @@
 		"text": "Daj stronnikowi +2 do ataku. <b>Kombinacja:</b> Zamiast tego daj +4 do ataku.",
 		"flavor": "„Zachowuję zimną krew w każdej sytuacji!” – Krwawa królowa Lana'thel",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
@@ -966522,7 +967190,8 @@
 		"cost": 4,
 		"text": "<b>Zagraj po dobraniu</b>\nDaj twoim stronnikom +2/+2.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -967185,6 +967854,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2. Przyzwij losowego stronnika o koszcie 2.",
 		"flavor": "Co Mełko Gromiłło robi w Srebrnej Lunie?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -967981,7 +968653,8 @@
 		"text": "<b>Inspiracja:</b> Daj twoim pozostałym stronnikom +1/+1.",
 		"flavor": "To elegancki goryl. Na bardziej cywilizowane czasy.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -976133,7 +976806,8 @@
 		"health": 2,
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +1/+1 za każdy rodzaj kontrolowanego przez ciebie stronnika.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103669,
@@ -976174,7 +976848,8 @@
 		"health": 4,
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +2/+2 za każdy rodzaj kontrolowanego przez ciebie stronnika.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103668,
@@ -984816,6 +985491,7 @@
 		"faction": "NEUTRAL",
 		"text": "Daj przyjaznemu stronnikowi +1/+1 i <b>Boską tarczę</b>. (Zamienia się w Dawaj na parkiet).",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -987538,7 +988214,8 @@
 		"cost": 1,
 		"text": "Daj przyjaznemu stronnikowi +2/+2. Zadaj $2 pkt. obrażeń losowemu wrogiemu stronnikowi.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
@@ -999126,7 +999803,8 @@
 		"text": "<b>Odrodzenie</b>\n<b>Agonia:</b> Daj twoim stronnikom +1/+1.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 105443,
 		"otherTags": [
@@ -999207,7 +999885,8 @@
 		"text": "<b>Odrodzenie</b>\n<b>Agonia:</b> Daj twoim stronnikom +2/+2.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 105440,
 		"otherTags": [
@@ -1003027,6 +1003706,9 @@
 		"cost": 3,
 		"text": "Daj wszystkim przyjaznym stronnikom +2/+1 <i>(+2 do ataku/\n+1 do zdrowia)</i>.",
 		"flavor": "Stoi i groźnie wygląda.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Thomas Tenery"
 	},
 	{
@@ -1003579,6 +1004261,9 @@
 		"cost": 4,
 		"text": "Przyzwij Mecha 1/2 z <b>Boską tarczą</b> i <b>Prowokacją</b>. Daj twoim stronnikom +1/+2.",
 		"flavor": "Potrafisz odgadnąć, co jest na wyprzedaży?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1004113,6 +1004798,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Daj stronnikowi +1/+1 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1009941,7 +1010629,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Daj twoim stronnikom +1 do ataku."
+		"text": "Daj twoim stronnikom +1 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106442,
@@ -1010070,7 +1010761,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Daj twoim stronnikom +2 do ataku."
+		"text": "Daj twoim stronnikom +2 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106449,
@@ -1010162,6 +1010856,9 @@
 		"cost": 5,
 		"health": 8,
 		"text": "Daj przyjaznemu stronnikowi <b>Zryw</b> oraz +3 do ataku. Zamień z powrotem w stronnika.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1011236,7 +1011933,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj stronnikowi +3/+3 i <b>Zamroź</b> go.",
 		"flavor": "Pacjentów traktuje dość chłodno.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mike Sass",
 		"otherTags": [
@@ -1011592,6 +1012290,9 @@
 		"set": "Perils_in_paradise",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Caroline Gariba",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1014291,7 +1014992,8 @@
 		"health": 7,
 		"text": "Za każdym razem gdy przyjazny Pirat zaatakuje, daj wszystkim przyjaznym stronnikom +3/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 106854,
 		"audio2": {
@@ -1014353,7 +1015055,8 @@
 		"health": 14,
 		"text": "Za każdym razem gdy przyjazny Pirat zaatakuje, daj wszystkim przyjaznym stronnikom +6/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 106852,
 		"premium": true,
@@ -1025686,6 +1026389,7 @@
 		"flavor": "Podobno większość pamiątek jest tandetna i bez duszy. Może większość, ale na pewno nie ta.",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Alex Stone",
@@ -1025877,7 +1026581,8 @@
 		"flavor": "Fale strasznie się go boją.",
 		"mechanics": [
 			"BATTLECRY",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"audio2": {
@@ -1026699,7 +1027404,8 @@
 		"spellSchool": "TAVERN",
 		"text": "Daj twoim stronnikom +2 do ataku. <i>(<b>Przekazanie</b> daje dodatkowo +2 do ataku!)</i>",
 		"mechanics": [
-			"BG_DUO_EXCLUSIVE"
+			"BG_DUO_EXCLUSIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1043348,7 +1044054,8 @@
 		"flavor": "Dirdra mocno wierzy, że zielona energia ma przyszłość.",
 		"mechanics": [
 			"STARSHIP_PIECE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vlad Botos",
 		"availableAsSignature": true,
@@ -1047563,7 +1048270,8 @@
 		"health": 11,
 		"text": "Gdy przyzwiesz stronnika podczas walki, twoi stronnicy otrzymują +4 do ataku.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 110667,
 		"audio2": {
@@ -1047604,7 +1048312,8 @@
 		"health": 22,
 		"text": "Gdy przyzwiesz stronnika podczas walki, twoi stronnicy otrzymują +8 do ataku.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 110666,
 		"premium": true,
@@ -1053676,7 +1054385,8 @@
 		"flavor": "Ta filtrowana woda doskonale oczyszcza duszę.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"audio2": {
@@ -1054101,6 +1054811,9 @@
 		"cost": 4,
 		"text": "Dodaj 8 Bananów do twojej ręki. Tymi, które się nie zmieszczą, nakarm losowo przyjaznych stronników w grze.",
 		"flavor": "Spadaj na drzewo banany prostować.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"audio2": {
 			"BASIC_play": {
@@ -1057715,6 +1058428,7 @@
 		"text": "Daj stronnikowi +1/+1 i <b>Boską tarczę</b>. Kosztuje (0), jeśli w tej turze udało ci się zagrać sąsiednią kartę.",
 		"flavor": "Przynajmniej nie jest zielona i złowroga.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Vika Yarova",
@@ -1061273,7 +1061987,8 @@
 		"text": "<b>Echo</b>\nDaj stronnikowi +1/+2 oraz <b>Zryw</b>.",
 		"flavor": "Szybciej od błyskawicy.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -1061547,6 +1062262,9 @@
 		"spellSchool": "FEL",
 		"text": "Daj stronnikowi +3/+3. Jeśli jest Demonem, twój następny Demon kosztuje (2) mniej.",
 		"flavor": "Archimond upiera się, że określenie „fortel” po prostu brzmi lepiej od prostackiego „pomysłu”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1068593,6 +1069311,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2. Przyzwij losowego stronnika o koszcie (2).",
 		"flavor": "Co Mełko Gromiłło robi w Srebrnej Lunie?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -1068701,6 +1069422,9 @@
 		"cost": 5,
 		"text": "Daj stronnikowi +2/+6 oraz <b>Prowokację</b>. Gdy zginie, przyzwij Stegodona.",
 		"flavor": "Jak zajechać z fasonem na pole bitwy? Na grzbiecie dinozaura, rzecz jasna!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -1069607,7 +1070331,8 @@
 		"flavor": "Możesz mieć w talii tylko dwie, ponieważ mamy <i>absolutną pewność</i>, że draenei nigdy nie znajdą się w sytuacji, w której potrzeba byłoby ich więcej!",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Timur Shevtsov",
 		"audio2": {
@@ -1070026,6 +1070751,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Daj przyjaznemu stronnikowi +4/+4 do końca tury. Następnie ten stronnik ginie. W męczarniach.",
 		"flavor": "Nie jesteśmy w stanie opisać, jak ogromne są to męczarnie. Są PRZERAŻAJĄCE! Albo jeszcze gorzej. Po prostu tego nie rób.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -1073283,7 +1074011,8 @@
 		"text": "Daj stronnikowi +3/+3. Jeśli ta karta kosztuje (0), cofnij ją do twojej ręki na koniec twojej tury.",
 		"flavor": "Te teksty są naprawdę boskie!",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1075495,7 +1076224,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Początek walki:</b> Daj twoim stronnikom +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1075909,6 +1076639,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +4/+4 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -1076330,6 +1077063,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Daj przyjaznemu stronnikowi +2/+2. Przyzwij dwie jego kopie.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -1113186,7 +1113922,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "Za każdym razem gdy przyzwiesz stronnika niemieszczącego się w twoim składzie, daj twoim stronnikom +5 do ataku.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -1114648,6 +1115385,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Daj stronnikowi +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -1115367,7 +1116107,8 @@
 		"flavor": "Na pierwszego druida wybrał Malfuriona, a nie Illidana, zapoczątkowując długotrwały cykl bratobójczej rywalizacji.",
 		"mechanics": [
 			"CHOOSE_THRICE",
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "James Ryman",
 		"availableAsSignature": true,
@@ -1116450,7 +1117191,8 @@
 		"text": "Daj twoim stronnikom +1 do ataku. Daj twoim Zergom dodatkowo +1/+1.",
 		"flavor": "Najpierw ewolucja, później rewolucja.",
 		"mechanics": [
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"audio2": {
@@ -1120936,7 +1121678,8 @@
 		"text": "<b>Czarodzieło:</b> <b>Wybierz jedno: </b>Daj stronnikom +4 do ataku; lub +4 do zdrowia.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114100,
 		"audio2": {
@@ -1120985,7 +1121728,8 @@
 		"text": "<b>Czarodzieło:</b> <b>Wybierz jedno: </b>Daj stronnikom +8 do ataku; lub +8 do zdrowia.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Joseph Weston",
 		"battlegroundsNormalDbfId": 114099,
@@ -1121029,7 +1121773,8 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "<b>Wybierz jedno:</b> Daj stronnikom +4 do ataku; lub +4 do zdrowia.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114102
 	},
@@ -1121049,7 +1121794,8 @@
 		"techLevel": 4,
 		"text": "<b>Wybierz jedno:</b> Daj stronnikom +8 do ataku; lub +8 do zdrowia.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114101,
 		"premium": true
@@ -1124073,6 +1124819,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Daj stronnikowi +2/+2.\nJeśli jest <b><b>Wyciszony</b></b>, dobierz kartę.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vika Yarova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1130739,7 +1131488,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Daj twoim stronnikom +4 do ataku."
+		"text": "Daj twoim stronnikom +4 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 114384,
@@ -1130781,6 +1131533,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Daj twoim stronnikom +8 do ataku.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"premium": true
 	},
 	{
@@ -1131330,7 +1132085,8 @@
 		"health": 11,
 		"text": "Gdy zginie przyjazny stronnik z <b>Agonią</b>, daj twoim stronnikom +2/+2 na stałe.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114472,
 		"referencedTags": [
@@ -1131382,7 +1132138,8 @@
 		"health": 22,
 		"text": "Gdy zginie przyjazny stronnik z <b>Agonią</b>, daj twoim stronnikom +4/+4 na stałe.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114471,
 		"premium": true,
@@ -1132791,6 +1133548,9 @@
 		"spellSchool": "ARCANE",
 		"text": "Przyzwij trzy Żywiołaki 2/3 z <b>Prowokacją</b>. Jeśli twoja plansza jest pełna, daj twoim stronnikom +1/+1.",
 		"flavor": "Który fenomen? Otóż wszystkie.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1136624,6 +1137384,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj stronnikowi +2/+2 oraz opis: „<b>Agonia:</b> Daj przyjaznemu stronnikowi +2/+2 i tę <b>Agonię</b>”.",
 		"flavor": "O jeden wyskok za dużo.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1137910,7 +1138673,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Początek walki:</b> Daj twoim stronnikom +6/+6.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"otherTags": [
@@ -1141677,6 +1142441,9 @@
 		"spellSchool": "FIRE",
 		"text": "Daj twoim stronnikom +1/+1. Odrzuć losowe zaklęcie Natury, aby dać im dodatkowo +1/+1.",
 		"flavor": "„Przyniosłeś wodę?” „PRZECIEŻ TY MIAŁEŚ JĄ PRZYNIEŚĆ!”",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Timur Shevtsov"
 	},
 	{
@@ -1141740,7 +1142507,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Jeśli udało ci się użyć mocy specjalnej w tej turze, daj przyjaznemu stronnikowi +1/+2 i <b>Zryw</b>.",
 		"flavor": "Nadziewasz karmelem i masz pysznego karmeleona.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1142024,6 +1142792,9 @@
 		"spellSchool": "ARCANE",
 		"text": "Daj stronnikowi +3/+3. <i>(Rzuć 3 zaklęć, aby cofnąć tę kartę do ręki po zagraniu).</i>",
 		"flavor": "Nazywany również rogalikowym blaskiem.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1142059,6 +1142830,9 @@
 		"cost": 3,
 		"spellSchool": "ARCANE",
 		"text": "Daj stronnikowi +3/+3. Dodaj Blask nowiu księżyca do twojej ręki.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1161634,7 +1162408,8 @@
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "A. J. Nazzaro",
 		"assembleHalves": {
@@ -1168463,7 +1169238,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Gives your minions +3/+3. [DNT]"
+		"text": "Gives your minions +3/+3. [DNT]",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 117455,
@@ -1168531,6 +1169309,9 @@
 		"rarity": "Legendary",
 		"cost": 10,
 		"text": "Daj twoim pozostałym stronnikom +1/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen"
 	},
 	{
@@ -1170044,7 +1170825,8 @@
 		"health": 9,
 		"text": "Za każdym razem gdy dodasz 3 karty do twojej ręki, daj twoim pozostałym stronnikom +1/+1. <i>(Jeszcze 3!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1170096,7 +1170878,8 @@
 		"health": 18,
 		"text": "Za każdym razem gdy dodasz 3 karty do twojej ręki, daj twoim pozostałym stronnikom +2/+2. <i>(Jeszcze 3!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1171933,7 +1172716,8 @@
 		"durability": 5,
 		"text": "Gdy twój bohater zaatakuje, daj twoim stronnikom +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1176371,7 +1177155,8 @@
 		"text": "Gdy twoja drużyna <b>Przekaże</b> kartę, daj twoim stronnikom +2 do ataku.",
 		"mechanics": [
 			"BG_DUO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"BACON_PASS_TOOLTIP"
@@ -1176540,7 +1177325,8 @@
 		"text": "<b>Czarodzieło:</b> Daj stronnikowi +30/+30 do następnej tury.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1176563,6 +1177349,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "Daj stronnikowi +30/+30 do następnej tury.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1176750,6 +1177539,7 @@
 		"flavor": "Ido i ido, ale dojść nie mogo.",
 		"mechanics": [
 			"AURA",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"GENERATES_SPELL",
 			"GENERATES_HOLY_SPELL"
@@ -1176816,6 +1177606,7 @@
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+2 oraz <b>Boską tarczę</b>.\n<i>(Ta karta zostaje w twojej ręce, dopóki Ido jest w grze!)</i>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Slawomir Maniak",
@@ -1177883,6 +1178674,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj przyjaznemu stronnikowi +2/+3 i opis: „<b>Nieuchwytność</b> w turze przeciwnika”.",
 		"flavor": "Czy przysięgasz mówić nieprawdę, całą nieprawdę i tylko nieprawdę, tak mi dopomóżcie Przedwieczni Bogowie?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -1180031,6 +1180825,9 @@
 		"health": 3,
 		"text": "Daj stronnikowi +2/+1 i dobierz kartę.",
 		"flavor": "Jaka jest twoja pokuta? Zostaniesz wielokrotnie pokłuta!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -1181163,6 +1181960,9 @@
 		"health": 3,
 		"text": "Daj przyjaznemu stronnikowi +2 do ataku. Jeśli to Bestia, daj jej <b>Zryw</b>.",
 		"flavor": "„Leżeć! Ej, dlaczego nie wstają?”",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -1181397,6 +1182197,9 @@
 		"health": 2,
 		"text": "Daj przyjaznemu stronnikowi +1/+1. Powtórz za każdego Chochlika, którego kontrolujesz.",
 		"flavor": "Skład fiolek bez fiolek? Co to się porobiło…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -1184287,7 +1185090,8 @@
 		"text": "Wystrzel 5 promieni w losowych stronników. Dają +2/+2 przyjaznym stronnikom i zadają $2 pkt. obrażeń wrogim stronnikom.",
 		"flavor": "Nigdy nie wiadomo, komu właśnie bije dzwon.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -1187994,7 +1188798,8 @@
 		"text": "Na koniec twojej następnej tury daj twoim stronnikom +2/+2.",
 		"flavor": "Nie liczcie dinozaurów przed… no dobra, możecie je policzyć.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1188327,7 +1189132,8 @@
 		"flavor": "Małe długoszyjce nie są niestety nazywane krótkoszyjcami.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Todd Harris",
 		"assembleHalves": {
@@ -1189270,7 +1190076,8 @@
 		"text": "Daj twoim stronnikom +1 do ataku i <b>Zryw</b>. Giną na koniec twojej tury.",
 		"flavor": "Przy poszukiwaniu prawdziwie śmiercionośnych rozwiązań nie ma miejsca na sentymenty – konieczne może być nawet rozbicie kilku jaj.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"referencedTags": [
@@ -1206620,6 +1207427,9 @@
 		"spellSchool": "HOLY",
 		"text": "Daj przyjaznemu stronnikowi +4/+4 oraz opis: „<b>Agonia:</b> Przyzwij losowego stronnika o koszcie (4)”.",
 		"flavor": "Błogadsławieństwo.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1211576,6 +1212386,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Laura Galiano",
@@ -1211630,6 +1212441,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 119921,
@@ -1217947,6 +1218759,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 1,
 		"text": "Daj twojemu Krążownikowi opis: „<b>Natchnienie:</b> Daj twoim pozostałym stronnikom +2 do ataku”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
 		},
@@ -1219032,6 +1219847,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 2,
 		"text": "Daj twojemu Krążownikowi opis: „<b>Natchnienie:</b> Daj twoim pozostałym stronnikom +3 do ataku”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1219054,6 +1219872,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 3,
 		"text": "Daj twojemu Krążownikowi opis: „<b>Natchnienie:</b> Daj twoim pozostałym stronnikom +4 do ataku”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -1219076,6 +1219897,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 4,
 		"text": "Daj twojemu Krążownikowi opis: „<b>Natchnienie:</b> Daj twoim pozostałym stronnikom +5 do ataku”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 5
 		},
@@ -1219098,6 +1219922,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 5,
 		"text": "Daj twojemu Krążownikowi opis: „<b>Natchnienie:</b> Daj twoim pozostałym stronnikom +6 do ataku”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 6
 		},
@@ -1219120,6 +1219947,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 6,
 		"text": "Daj twojemu Krążownikowi opis: „<b>Natchnienie:</b> Daj twoim pozostałym stronnikom +8 do ataku”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 8
 		},
@@ -1219142,6 +1219972,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 7,
 		"text": "Daj twojemu Krążownikowi opis: „<b>Natchnienie:</b> Daj twoim pozostałym stronnikom +10 do ataku”.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 10
 		},
@@ -1220846,7 +1221679,8 @@
 		"text": "Za każdym razem gdy zagrasz kartę, daj twoim stronnikom +1/+1. <i>(Przekształca się w każdej turze!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsPremiumDbfId": 120385,
@@ -1220905,7 +1221739,8 @@
 		"text": "Za każdym razem gdy zagrasz kartę, daj twoim stronnikom +2/+2. <i>(Przekształca się w każdej turze!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsNormalDbfId": 120383,
@@ -1223357,6 +1224192,10 @@
 		"cost": 1,
 		"text": "Daj twoim stronnikom +1/+1. Wtasuj dwa Skrawki czasu do twojej talii.",
 		"flavor": "Dla dwóch skrawków czasu nie warto z nimi zadzierać.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK",
+			"DAMAGES_YOUR_HERO"
+		],
 		"artist": "Zoltan Boros",
 		"relatedCardDbfIds": [
 			120483
@@ -1223379,7 +1224218,8 @@
 		"text": "Zadaj $6 pkt. obrażeń rozdzielonych między wszystkich wrogów. Wtasuj dwa Skrawki czasu do twojej talii.",
 		"flavor": "Łatwo się tego nie zmyje.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Kevin Sidharta",
 		"relatedCardDbfIds": [
@@ -1228786,6 +1229626,9 @@
 		"set": "Across_the_timeways",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1. <i>(Ta karta zostaje w twojej ręce).</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Felideus Bubastis",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229333,6 +1230176,9 @@
 		"health": 3,
 		"text": "Daj stronnikowi +2/+1. <i>Przejdź do teraźniejszości!</i>",
 		"flavor": "Przed inwazją troggów Gnomoregan był tętniącą życiem metropolią pełną nowoczesnej technologii.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229358,7 +1230204,8 @@
 		"health": 3,
 		"text": "Daj stronnikowi +2/+1\noraz opis „<b>Agonia:</b> Zadaj 2 pkt. obrażeń wrogiemu bohaterowi”. <i>Przejdź do przyszłości!</i>",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
@@ -1229388,6 +1230235,7 @@
 		"text": "Daj stronnikowi +2/+1, <b>Boską tarczę</b> oraz opis „<b>Agonia:</b> Zadaj 2 pkt. obrażeń wrogiemu bohaterowi”.",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Kevin Sidharta",
@@ -1230778,6 +1231626,7 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "Daj stronnikowi +2/+2. Jeśli jest Nagą, daj mu również <b>Odrodzenie</b> do następnej tury.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsPremiumDbfId": 120897,
@@ -1230804,6 +1231653,7 @@
 		"techLevel": 4,
 		"text": "Daj stronnikowi +4/+4. Jeśli jest Nagą, daj mu również <b>Odrodzenie</b> do następnej tury.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 120896,
@@ -1233818,7 +1234668,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Jeśli wszyscy stronnicy w twojej talii są tego samego rodzaju, daj twoim pozostałym stronnikom +2/+2 <i>(gdziekolwiek są)</i>.",
 		"flavor": "„Pozwól, że cię oprowadzę i pokażę ci co nieszo!”",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsSignature": true,
@@ -1238016,7 +1238867,8 @@
 		"health": 6,
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim pozostałym stronnikom +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsDiamond": true,
 		"referencedTags": [
@@ -1239242,7 +1240094,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Pomsta (2):</b> Daj twoim stronnikom +1/+1.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Gabriel Lopes"
 	},
@@ -1239261,7 +1240114,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Pomsta (2):</b> Daj twoim stronnikom +4/+4.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1239292,7 +1240146,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "Otrzymujesz Arcylisza Kel'Thuzada. Gdy zniszczysz stronnika poza walką, daj twoim stronnikom +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1267087,7 +1267942,8 @@
 		"text": "<b>Rozbicie</b>\nDaj przyjaznemu stronnikowi +2/+3 i <b>Nieuchwytność</b>. Przyzwij jego kopię.122876Daj przyjaznemu stronnikowi +2/+3 i <b>Nieuchwytność</b>. Przyzwij jego kopię.",
 		"flavor": "Wymień czynniki, które doprowadziły do schizmy.",
 		"mechanics": [
-			"SHATTER"
+			"SHATTER",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 122876,
@@ -1267136,7 +1267992,8 @@
 		"text": "<b>Złączenie</b>\nDaj przyjaznemu stronnikowi +2/+3 i <b>Nieuchwytność</b>.",
 		"mechanics": [
 			"EVIL_GLOW",
-			"SHATTERED"
+			"SHATTERED",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 122877,
@@ -1267568,6 +1268425,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Daj stronnikowi +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1267598,6 +1268458,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Daj stronnikowi +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1268804,7 +1269667,8 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"ELUSIVE",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kati Sarin",
 		"assembleHalves": {
@@ -1269608,6 +1270472,9 @@
 		"spellSchool": "NATURE",
 		"text": "Daj przyjaznemu stronnikowi +1/+1 za każdego kontrolowanego przez ciebie stronnika.",
 		"flavor": "Liga Obrony Lasu nie zapomina i nie wybacza!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Milica Celikovic",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1273778,6 +1274645,7 @@
 		"flavor": "Najpierw pozwolimy wsiąść sekcjom od A do C, potem wystartujemy, pokręcimy się nad lotniskiem dla zabawy, wrócimy, i wpuścimy klasę ekonomiczną.",
 		"mechanics": [
 			"SHATTER",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"tags": {
@@ -1273932,6 +1274800,7 @@
 		"mechanics": [
 			"EVIL_GLOW",
 			"SHATTERED",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "BOSi Studio",
@@ -1291559,7 +1292428,8 @@
 		"text": "<b>Gotowość</b>\nDaj stronnikowi +5/+5 oraz <b>Kradzież życia</b>.",
 		"flavor": "Całe dożywocie upłynęło mi w <b>Gotowości</b> na ten moment.",
 		"mechanics": [
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1295986,7 +1296856,8 @@
 		"flavor": "To na pewno był tylko przeciąg.",
 		"mechanics": [
 			"BATTLECRY",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"availableAsSignature": true,
@@ -1298324,6 +1299195,9 @@
 		"set": "Battlegrounds",
 		"cost": 2,
 		"text": "Daj przyjaznemu stronnikowi +6/+6 oraz <b>Prowokację</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -1301819,7 +1302693,8 @@
 		"cost": 3,
 		"text": "Daj stronnikowi +3 do ataku. Kosztuje <b>Trupy</b> zamiast many.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
@@ -1303388,6 +1304263,9 @@
 		"set": "Violet_hold",
 		"cost": 4,
 		"text": "Daj stronnikowi +4/+4 oraz <b>Zryw</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1314178,7 +1315056,8 @@
 		"text": "Daj stronnikowi +3 do ataku. Jeśli ma <b>Ukrycie</b>, zadaj losowemu wrogiemu stronnikowi obrażenia równe jego atakowi.",
 		"flavor": "Cicho wszędzie, głucho wszędzie… Polowanie na Nieskornych będzie.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -1314864,6 +1315743,7 @@
 		"text": "Daj stronnikowi +2/+3, <b>Odrodzenie</b> i <b>Prowokację</b>.",
 		"flavor": "„No, chwilę poleżałem, a teraz z powrotem do roboty!”",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Jakub Kasper",
@@ -1334742,7 +1335622,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Melvin Chan",
 		"assembleHalves": {
@@ -1351159,7 +1352040,8 @@
 		"text": "<b>Okrzyk bojowy:</b> Daj twoim pozostałym stronnikom +1/+1, jeśli udało ci się rzucić zaklęcie Natury, mając tę kartę w ręce.",
 		"flavor": "Zieleń skryta w perle.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov"
 	},
@@ -1351282,6 +1352164,7 @@
 		"flavor": "Jedz szybciej, bo ci zupka skrzepnie.",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -1353141,7 +1354024,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"assembleHalves": {
@@ -1355897,6 +1356781,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Zniszcz stronnika. Przywróć jego zdrowie właścicielowi.",
 		"flavor": "Nikczemna obecność – w skrócie „nikczemność”.",
+		"mechanics": [
+			"RESTORE_HEALTH"
+		],
 		"artist": "Slawomir Maniak",
 		"availableAsSignature": true,
 		"otherTags": [
@@ -1366439,7 +1367326,8 @@
 		"text": "<b>Kombinacja:</b> Daj przyjaznemu stronnikowi +4 do ataku.",
 		"flavor": "W Laboratorium Huka szaleństwo nie jest wymogiem, ale to mile widziana cecha.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -1368403,6 +1369291,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "Daj stronnikowi +2/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Sergey Tsvelykh",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1368774,7 +1369665,8 @@
 		"spellSchool": "SHADOW",
 		"text": "Za 2 tur daj twoim stronnikom +6/+6 <i>(gdziekolwiek są)</i>.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2,
@@ -1386399,7 +1387291,8 @@
 		"flavor": "Pustkę zamieszkują najróżniejsze huncwoty, niecnoty i behemoty.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"assembleHalves": {
@@ -1393106,7 +1393999,8 @@
 		"health": 2,
 		"text": "<b>Aktywacja:</b> Daj stronnikowi +1/+1. (Raz na turę.)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1393350,7 +1394244,8 @@
 		"health": 2,
 		"text": "<b>Aktywacja:</b> Daj stronnikowi +1/+1. (Koszt: 1 szt. złota.)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{

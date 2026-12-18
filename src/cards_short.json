@@ -285,7 +285,8 @@
 		"health": 8,
 		"text": "<b>Choose One -</b> Give your other minions +2/+2; or Summon two 2/2 Treants with <b>Taunt</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsSignature": true,
 		"otherTags": [
@@ -687,6 +688,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -1211,7 +1215,8 @@
 		"spellSchool": "NATURE",
 		"text": "<b>Choose One -</b> Give a minion +4 Attack; or +4 Health and <b>Taunt</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1785,6 +1790,9 @@
 		"cost": 0,
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +5/+5. At the start of your next turn, destroy it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -2019,7 +2027,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -2180,7 +2189,8 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -2722,6 +2732,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +1/+1. <i>(+1 Attack/+1 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -2963,6 +2976,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +2 Attack and <b>Charge</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -3020,7 +3036,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -4118,6 +4135,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Give a minion\n+4 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -4435,7 +4455,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Choose One -</b> Give your minions +1/+1; or Summon a 3/2 Panther.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -5482,7 +5503,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -6844,7 +6866,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 57404,
 		"referencedTags": [
@@ -7576,7 +7599,10 @@
 		"set": "Legacy",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Give your minions +1/+1."
+		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 836,
@@ -7643,6 +7669,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "SHADOW",
 		"text": "Give a friendly minion +4/+4 until end of turn. Then, it dies. Horribly.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -8471,6 +8500,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -10171,7 +10203,10 @@
 		"set": "Legacy",
 		"cost": 8,
 		"faction": "NEUTRAL",
-		"text": "Give your other minions +2/+2."
+		"text": "Give your other minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1147,
@@ -10319,7 +10354,10 @@
 		"rarity": "Free",
 		"cost": 5,
 		"faction": "NEUTRAL",
-		"text": "Give your minions +3 Attack this turn."
+		"text": "Give your minions +3 Attack this turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1174,
@@ -11850,7 +11888,10 @@
 		"set": "Missions",
 		"rarity": "Common",
 		"cost": 3,
-		"text": "Give your minions +2/+2. <i>(+2 Attack/+2 Health)</i>"
+		"text": "Give your minions +2/+2. <i>(+2 Attack/+2 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1673,
@@ -12126,6 +12167,9 @@
 		"set": "Legacy",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -15159,6 +15203,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +4/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -15349,6 +15396,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+4 and <b>Spell Damage +1</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -16008,7 +16058,8 @@
 		"spellSchool": "NATURE",
 		"text": "<b>Choose One -</b> Summon 5 Wisps; or Give a minion +5/+5 and <b>Taunt</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -18638,6 +18689,9 @@
 		"set": "Gvg",
 		"cost": 1,
 		"text": "Give a minion +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -23101,7 +23155,8 @@
 		"health": 3,
 		"text": "<b>Inspire:</b> Give your other minions +1/+1.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -24504,7 +24559,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give a friendly minion +2 Attack.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -25495,7 +25551,8 @@
 		"cost": 1,
 		"text": "<b>Secret:</b> When your turn starts, give your minions +1/+1.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -25598,6 +25655,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -25848,7 +25908,8 @@
 		"health": 12,
 		"text": "At the start of your turn, give your minions +3 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -26174,6 +26235,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion\n+3 Attack and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -29179,6 +29241,9 @@
 		"rarity": "Rare",
 		"cost": 1,
 		"text": "Give a minion +1/+1 and \"<b>Deathrattle:</b> Get an Explorer's Hat.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -29211,7 +29276,10 @@
 		"set": "Loe",
 		"rarity": "Rare",
 		"cost": 7,
-		"text": "Give your minions +2/+2.\nCosts (1) less for each Murloc you control."
+		"text": "Give your minions +2/+2.\nCosts (1) less for each Murloc you control.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 3010,
@@ -30522,6 +30590,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Give your minions +1/+1 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -30773,6 +30844,9 @@
 		"set": "Loe",
 		"cost": 10,
 		"text": "Give a minion +10/+10.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -32324,6 +32398,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +1/+1 for each of your Totems.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -32872,6 +32949,9 @@
 		"rarity": "Common",
 		"cost": 2,
 		"text": "Give a minion +2/+2.\nIf it's a Beast, draw\na card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -33255,6 +33335,9 @@
 		"cost": 5,
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +2/+6.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -33619,7 +33702,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Add 2 Bananas to your hand.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"relatedCardDbfIds": [
 			1694
@@ -34484,6 +34568,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Give your minions +3/+3 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -34946,7 +35033,10 @@
 		"set": "Og",
 		"cost": 7,
 		"spellSchool": "NATURE",
-		"text": "Give your minions +2/+2."
+		"text": "Give your minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 38653,
@@ -34999,7 +35089,8 @@
 		"spellSchool": "NATURE",
 		"text": "<b>Choose One -</b> Summon seven 1/1 Wisps; or Give your minions +2/+2.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS",
@@ -36142,6 +36233,9 @@
 		"cost": 1,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +1/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -36403,7 +36497,8 @@
 		"health": 2,
 		"text": "<b>Deathrattle:</b> Give your minions +1/+1.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -37684,6 +37779,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -38938,7 +39036,8 @@
 		"health": 5,
 		"text": "Whenever an enemy minion dies, summon a 1/1 Skeleton and give your other minions +1/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -40735,7 +40834,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> Give a minion +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -41515,6 +41615,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Summon a random\n2-Cost minion.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -44445,6 +44548,9 @@
 		"cost": 3,
 		"spellSchool": "SHADOW",
 		"text": "[x]Give a minion +3 Attack.\nIf it's a Demon, also\ngive it +3 Health.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -44474,7 +44580,10 @@
 		"set": "Gangs",
 		"rarity": "Common",
 		"cost": 1,
-		"text": "Give your minions +1/+1."
+		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 40401,
@@ -45385,7 +45494,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give all other minions +2/+2, except the <b>Boss</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -47192,7 +47302,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Give a minion +3/+3.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -48867,6 +48978,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +1/+1, then gain Armor equal to its Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -53095,7 +53209,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give all other minions +2/+2, except the <b>Boss</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -53441,6 +53556,9 @@
 		"rarity": "Rare",
 		"cost": 5,
 		"text": "Give a minion +2/+6 and <b>Taunt</b>. When it dies, summon a Stegodon.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -57462,6 +57580,9 @@
 		"cost": 2,
 		"spellSchool": "FROST",
 		"text": "Give a minion +3/+3 and <b>Freeze</b> it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -58068,7 +58189,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -58149,7 +58271,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -58347,7 +58470,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -60400,6 +60524,7 @@
 		"mechanics": [
 			"CHOOSE_TWICE",
 			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR"
 		],
 		"relatedCardDbfIds": [
@@ -60419,7 +60544,10 @@
 		],
 		"set": "Lootapalooza",
 		"cost": 4,
-		"text": "Give your minions +1 Attack."
+		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 43298,
@@ -61580,7 +61708,10 @@
 		],
 		"set": "Icecrown",
 		"cost": 5,
-		"text": "<b>Deathrattle:</b> Give all minions +2/+2."
+		"text": "<b>Deathrattle:</b> Give all minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 43439,
@@ -62342,7 +62473,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give adjacent minions +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -63253,6 +63385,9 @@
 		"cost": 4,
 		"spellSchool": "SHADOW",
 		"text": "Give your minions +2/+2 and <b>Elusive</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"ELUSIVE"
 		]
@@ -65029,6 +65164,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -65060,6 +65198,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2 and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -65104,6 +65243,9 @@
 		"cost": 3,
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +2/+2. Summon a 1/1 copy of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -65123,6 +65265,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +2/+2\nand \"<b>Deathrattle:</b> Return\nthis minion to your hand.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -65154,6 +65299,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Gains a bonus effect in your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -65311,7 +65459,8 @@
 		"durability": 2,
 		"text": "<b>Battlecry:</b> Give your minions +1 Attack.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -71423,7 +71572,8 @@
 		"cost": 2,
 		"text": "<b>Echo</b>\nGive a minion +1/+2.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -72409,7 +72559,8 @@
 		"health": 1,
 		"text": "<b>Deathrattle:</b> Give your minions +1 Attack.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -73246,6 +73397,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -74133,6 +74287,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "[x]Give a minion +2/+2.\nIf it's an Elemental, add\na random Elemental\nto your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -74179,7 +74336,8 @@
 		"durability": 4,
 		"text": "After your hero attacks, give your minions +1/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -75269,7 +75427,10 @@
 		],
 		"set": "Lootapalooza",
 		"cost": 2,
-		"text": "Give your minions +1/+1."
+		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 47320,
@@ -78484,7 +78645,8 @@
 		"text": "[x]<b>Passive</b>\nWhenever you fire your\nCannons, give your minions\n+1 Attack this turn.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"HERO_POWER": 47847
@@ -79069,6 +79231,9 @@
 		"rarity": "Rare",
 		"cost": 3,
 		"text": "[x]Give a minion +2/+2.\nAdd 'More Arms!' to your\nhand that gives +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -80324,7 +80489,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Give all minions +1/+1."
+		"text": "Give all minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48314,
@@ -80965,6 +81133,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Give your minions +2/+2 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -80984,6 +81155,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Give your minions +1/+1 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -81005,6 +81179,7 @@
 		"cost": 2,
 		"text": "Give your minions +4/+4, <b>Taunt</b>, and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -82732,7 +82907,8 @@
 		"health": 4,
 		"text": "[x]<b>Choose One -</b> Give your\nother minions +1/+1;\nor Summon two\n2/2 Treants.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -83645,6 +83821,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Give your minions +1/+1 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"LIFESTEAL"
 		]
@@ -83778,6 +83957,9 @@
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "Give a friendly minion +3/+3 and <b>Rush</b>. It dies at end of turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -84067,6 +84249,9 @@
 		"set": "Gilneas",
 		"cost": 4,
 		"text": "Give a minion +2/+2 for each minion you control.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -84095,6 +84280,9 @@
 		"set": "Gilneas",
 		"cost": 1,
 		"text": "[x]Give a minion +2/+2\nand \"<b>Deathrattle:</b> Give\nyour Top Hat to another\nrandom friendly minion.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -84486,7 +84674,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -84550,7 +84739,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Give your minions +1 Attack."
+		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48873,
@@ -88734,7 +88926,8 @@
 		"health": 4,
 		"text": "<b>Combo:</b> Give a friendly minion +4 Attack.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -89361,6 +89554,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Give friendly minions +1/+1 or +2/+2 if it's a <b>Bunny</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"relatedCardDbfIds": [
 			49586
 		]
@@ -89410,7 +89606,10 @@
 		"set": "Boomsday",
 		"cost": 6,
 		"faction": "NEUTRAL",
-		"text": "Give your other minions +1/+1."
+		"text": "Give your other minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 49621,
@@ -90274,6 +90473,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "Give a minion +2/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -90420,6 +90622,9 @@
 		"cost": 1,
 		"spellSchool": "SHADOW",
 		"text": "Destroy a friendly minion. Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -90713,7 +90918,8 @@
 		"spellSchool": "NATURE",
 		"text": "<b>Choose One</b> -\nGive a minion +2/+4\nand <b>Taunt</b>; or Summon\ntwo 3/2 Raptors.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -92249,7 +92455,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Add 2 Bananas to your hand.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"relatedCardDbfIds": [
 			53215
@@ -93689,6 +93896,9 @@
 		"set": "Boomsday",
 		"cost": 3,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -94465,7 +94675,8 @@
 		"health": 2,
 		"text": "[x]<b>Shrine</b>\nYour other minions have <b>Stealth</b>.\n <b>Deathrattle:</b> Give your minions\n+2 Attack.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"STEALTH"
@@ -95466,7 +95677,8 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +1/+2 \nand \"At the end of\nyour turn, restore\n this to full Health.\"",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -96874,7 +97086,8 @@
 		"cost": 4,
 		"text": "<b>Casts When Drawn</b>\nGive your minions +2/+2.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -97184,7 +97397,8 @@
 		"health": 5,
 		"text": "After your hero attacks, give your minions\n+2 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -97586,7 +97800,10 @@
 		"set": "Tb",
 		"cost": 1,
 		"spellSchool": "FIRE",
-		"text": "Give your minions +2/+2."
+		"text": "Give your minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 51531,
@@ -98404,7 +98621,8 @@
 		"spellSchool": "NATURE",
 		"text": "<b>Twinspell</b>\nGive your minions +1/+1.",
 		"mechanics": [
-			"TWINSPELL"
+			"TWINSPELL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -104726,7 +104944,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack and <b>Rush</b>.",
 		"mechanics": [
 			"BATTLECRY",
-			"EVILZUG"
+			"EVILZUG",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -107827,6 +108046,9 @@
 		"set": "Troll",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -108439,6 +108661,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -108467,6 +108692,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Give a minion +2 Attack this turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -109358,6 +109586,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Give a friendly minion +1/+1 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -111799,6 +112030,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4, <b>Divine Shield</b>, and <b>Taunt</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -112406,7 +112638,10 @@
 		],
 		"set": "Uldum",
 		"cost": 2,
-		"text": "Give your minions +2 Attack."
+		"text": "Give your minions +2 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 53926,
@@ -114156,7 +114391,10 @@
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "NATURE",
-		"text": "Give your minions +1/+1."
+		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54129,
@@ -116520,6 +116758,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -118142,7 +118383,10 @@
 		"cost": 7,
 		"attack": 3,
 		"health": 3,
-		"text": "<b>Taunt</b>, <b>Enrage</b>: Give your other minions +2/+2"
+		"text": "<b>Taunt</b>, <b>Enrage</b>: Give your other minions +2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54518,
@@ -118786,6 +119030,9 @@
 		"set": "Dalaran",
 		"cost": 1,
 		"text": "Give a friendly minion +2/+2 for this run.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -119314,6 +119561,9 @@
 		"cost": 8,
 		"spellSchool": "NATURE",
 		"text": "Give your minions +2/+2 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -120217,7 +120467,10 @@
 		"set": "Dragons",
 		"rarity": "Rare",
 		"cost": 1,
-		"text": "<b>Sidequest:</b> Summon 5 minions.\n<b>Reward:</b> Give your minions +1/+1."
+		"text": "<b>Sidequest:</b> Summon 5 minions.\n<b>Reward:</b> Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54926,
@@ -120374,7 +120627,8 @@
 		"spellSchool": "NATURE",
 		"text": "Give your minions +1/+1.\n<b>Overload:</b> (1)",
 		"mechanics": [
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -121213,6 +121467,7 @@
 		"cost": 1,
 		"text": "[x]Give a minion +1/+2.\nGive it <b>Divine Shield</b> if\nyou're holding a Dragon.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -121328,6 +121583,7 @@
 		"cost": 1,
 		"text": "[x]Give a minion +1 Attack.\n<b>Invoke</b> Galakrond.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"otherTags": [
@@ -121511,7 +121767,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -122155,6 +122412,7 @@
 		"cost": 3,
 		"text": "<b>Invoke</b> Galakrond.\nGive your minions +1 Attack.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		]
 	},
@@ -125656,7 +125914,8 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -131632,6 +131891,9 @@
 		"rarity": "Common",
 		"cost": 3,
 		"text": "Give a minion +2/+2.\nIf it's a Totem, summon a copy of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -132442,6 +132704,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +1/+1\nand \"<b>Deathrattle:</b> Add\na 'Libram of Wisdom'\nspell to your hand.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"otherTags": [
@@ -132608,6 +132871,9 @@
 		"cost": 5,
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +1/+2. Summon a copy of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -132861,6 +133127,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+3 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -133217,6 +133486,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +1/+3 and <b>Taunt</b>.\nCosts (0) if you have at least 7 Mana Crystals.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -135148,7 +135420,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "[x]Give your minions\n+1/+1."
+		"text": "[x]Give your minions\n+1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 57104,
@@ -139918,6 +140193,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+1.\nDraw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -140695,6 +140973,9 @@
 		"set": "Uldum",
 		"cost": 1,
 		"text": "Give a minion +2/+2 and <b>Spell Damage +2</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -141621,6 +141902,9 @@
 		"set": "Dragons",
 		"cost": 0,
 		"text": "Give your other minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"hideStats": true
 	},
 	{
@@ -143710,6 +143994,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "[x]Give a friendly minion\n+10 Attack until\nnext turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -145763,6 +146050,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "[x]Remove a friendly minion\nfrom your Adventure Deck.\nGive adjacent minions \n+2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -145896,7 +146186,8 @@
 		"health": 4,
 		"text": "<b>Deathrattle:</b> Give your minions +2/+2.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 96772,
 		"premium": true
@@ -147266,7 +147557,8 @@
 		"set": "Yod",
 		"text": "Give your minions +1/+1\n<i>(wherever they are)</i>.",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -147331,7 +147623,8 @@
 		"text": "[x]<b>Passive</b>\nAfter a friendly Dragon\ndies, give all minions\n+1/+1.",
 		"mechanics": [
 			"HIDE_STATS",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -155271,6 +155564,9 @@
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "Give a minion +2/+2. Restore it to full Health at the end of this turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -155385,6 +155681,9 @@
 		"cost": 5,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +8/+8. It can't attack heroes this turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -156567,6 +156866,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Give a minion +1/+1. Summon a 1/1 Cub. Add a Cub to your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -159729,6 +160031,9 @@
 		"cost": 4,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+6.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -161253,7 +161558,10 @@
 		],
 		"set": "Black_temple",
 		"cost": 1,
-		"text": "Destroy a Glowcap Mushroom to give your minions +1/+1 and draw a card."
+		"text": "Destroy a Glowcap Mushroom to give your minions +1/+1 and draw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60244,
@@ -162495,6 +162803,9 @@
 		],
 		"set": "Battlegrounds",
 		"text": "[x]Remove a friendly minion.\nGive adjacent minions\n+1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -163439,7 +163750,10 @@
 		],
 		"set": "Yod",
 		"cost": 0,
-		"text": "Give your minions +2/+2."
+		"text": "Give your minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60549,
@@ -163650,7 +163964,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -168492,7 +168807,8 @@
 		"cost": 1,
 		"text": "Give your minions +1/+1\n<i>(wherever they are)</i>.",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -168978,7 +169294,8 @@
 		"mechanics": [
 			"AURA",
 			"HIDE_STATS",
-			"UNTOUCHABLE"
+			"UNTOUCHABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true,
 		"referencedTags": [
@@ -169032,7 +169349,8 @@
 		"set": "Battlegrounds",
 		"text": "[x]<b>Start of Combat:</b> Give\nALL minions +2 Attack\npermanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -170225,7 +170543,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Add 2 Bananas to each player's hand.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"relatedCardDbfIds": [
 			1694
@@ -170243,6 +170562,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -170647,7 +170969,10 @@
 		"rarity": "Rare",
 		"cost": 1,
 		"spellSchool": "SHADOW",
-		"text": "Discard your lowest Cost card. Give your minions +1/+1."
+		"text": "Discard your lowest Cost card. Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 61649,
@@ -171634,7 +171959,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -172486,7 +172812,8 @@
 		"spellSchool": "NATURE",
 		"text": "Give a minion +2 Attack.\n<b>Corrupt:</b> And your weapon.",
 		"mechanics": [
-			"CORRUPT"
+			"CORRUPT",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -172650,7 +172977,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +3/+3.\n<b>Overload:</b> (1)",
 		"mechanics": [
 			"BATTLECRY",
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -172737,6 +173065,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Summon two 2/2 Treants. Give your minions +2/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		],
@@ -175890,7 +176221,8 @@
 		"health": 5,
 		"text": "<b>Frenzy:</b> Give your other minions +2/+2.",
 		"mechanics": [
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 71533
 	},
@@ -175931,7 +176263,8 @@
 		"health": 6,
 		"text": "[x]Can't attack. Whenever your\nopponent casts a spell, give\nyour minions +1/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -177020,6 +177353,9 @@
 		"cost": 8,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3/+5. Costs (1) less for each spell in your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -178179,7 +178515,10 @@
 		"set": "The_barrens",
 		"rarity": "Common",
 		"cost": 4,
-		"text": "Give your minions +1/+3."
+		"text": "Give your minions +1/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 63028,
@@ -178706,7 +179045,10 @@
 		"set": "The_barrens",
 		"rarity": "Rare",
 		"cost": 3,
-		"text": "[x]Give your minions\n+1/+1. Give your\nMurlocs an extra +1/+1."
+		"text": "[x]Give your minions\n+1/+1. Give your\nMurlocs an extra +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 63070,
@@ -179208,6 +179550,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +2/+2.\nIf it has <b>Taunt</b>, add a copy of it to your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -182216,6 +182561,9 @@
 		"rarity": "Rare",
 		"cost": 0,
 		"text": "Give a minion +1/+1 and \"<b>Deathrattle:</b> Add an Explorer's Hat to your hand.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -183823,7 +184171,8 @@
 		"cost": 0,
 		"text": "<b>Battlecry:</b> Give your other minions +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -184525,6 +184874,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +1/+1\nand \"<b>Deathrattle:</b> Add\na 'Libram of Wisdom'\nspell to your hand.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"otherTags": [
@@ -187129,7 +187479,8 @@
 		"spellSchool": "NATURE",
 		"text": "<b>Choose One</b> - Give your minions +1 Attack; or Summon a 2/2 Treant.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -188087,6 +188438,9 @@
 		"rarity": "Rare",
 		"cost": 4,
 		"text": "Give a minion +4/+2 and <b>Rush</b>. When it dies, summon a Kodo.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -189116,6 +189470,9 @@
 		"rarity": "Rare",
 		"cost": 7,
 		"text": "Give a minion +4/+7 and <b>Taunt</b>. When it dies, summon an Elekk.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -190571,6 +190928,9 @@
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "G[x]ive a minion +1/+1\nand <b>Divine Shield</b>.\nWhen it dies, summon\na Warhorse.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION",
 			"SUMMONS_MINIONS"
@@ -193038,7 +193398,8 @@
 		"text": "<b>Taunt</b>\n<b>Battlecry:</b> Give adjacent minions +1/+1.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -195273,6 +195634,9 @@
 		"rarity": "Epic",
 		"cost": 3,
 		"text": "[x]Give a minion +1/+1.\nWhen it dies, summon\nan endless Dreadsteed.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -195772,6 +196136,9 @@
 		"rarity": "Rare",
 		"cost": 3,
 		"text": "[x]Give a minion +2/+2\nand <b>Immune</b> while\nattacking. When it dies,\nsummon a Ram.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -196832,6 +197199,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -197158,7 +197528,8 @@
 		"cost": 0,
 		"text": "[x]Give a minion +2 Attack,\nthen double its Attack.",
 		"mechanics": [
-			"IS_DARKMOON_PRIZE"
+			"IS_DARKMOON_PRIZE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -198615,7 +198986,10 @@
 		"set": "Stormwind",
 		"cost": 1,
 		"spellSchool": "NATURE",
-		"text": "Give your minions\n+1 Attack."
+		"text": "Give your minions\n+1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 65548,
@@ -198789,6 +199163,9 @@
 		"set": "Darkmoon_faire",
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -198806,6 +199183,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Destroy a friendly minion. Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -199488,7 +199868,8 @@
 		"cost": 2,
 		"text": "[x]<b>Tradeable</b>\nGive a minion +2/+3.\nAfter you <b>Trade</b> this, give\na friendly minion <b>Rush</b>.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -200687,7 +201068,8 @@
 		"text": "<b>Passive</b>\nWhenever a friendly minion dies, give adjacent minions +1 Attack.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -201605,6 +201987,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -204236,6 +204621,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Give your minions +1/+1 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"LIFESTEAL"
 		]
@@ -204472,7 +204860,8 @@
 		"text": "[x]At end of turn, give a\nfriendly minion +1/+1.\n Repeat 0 times.\n<i> (Improves each turn!)</i>",
 		"mechanics": [
 			"END_OF_TURN_TRIGGER",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 1
@@ -204539,6 +204928,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Give your minions +1/+1 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -204559,6 +204951,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Give your minions +2/+2 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -204579,6 +204974,7 @@
 		"cost": 3,
 		"text": "Give your minions +4/+4, <b>Taunt</b>, and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -205648,6 +206044,9 @@
 		"set": "Stormwind",
 		"cost": 1,
 		"text": "Give a minion +2 Attack and <b>Stealth</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -207654,6 +208053,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 2,
 		"text": "Give a minion +2/+2.\nDraw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -218960,6 +219362,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "<i>You can now fight the Monkey King!</i>\nGive a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -219816,7 +220221,8 @@
 		"cost": 0,
 		"text": "<b>Battlecry:</b> Give your other minions +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -219833,7 +220239,8 @@
 		"cost": 0,
 		"text": "<b>Battlecry:</b> Give your other minions +4/+4.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -220611,7 +221018,10 @@
 		"rarity": "Free",
 		"cost": 5,
 		"faction": "NEUTRAL",
-		"text": "Give your minions +3 Attack this turn."
+		"text": "Give your minions +3 Attack this turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 68338,
@@ -220975,6 +221385,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -221052,6 +221465,9 @@
 		"cost": 4,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -221149,6 +221565,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +2 Attack and <b>Charge</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -222301,7 +222720,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -224419,6 +224839,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -224996,6 +225419,9 @@
 		"cost": 4,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+6.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -225368,7 +225794,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Choose One -</b> Give your minions +1/+1; or Summon a 3/2 Panther.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -225497,7 +225924,8 @@
 		"health": 8,
 		"text": "<b>Choose One -</b> Give your other minions +2/+2; or Summon two 2/2 Treants with <b>Taunt</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsSignature": true,
 		"otherTags": [
@@ -226030,7 +226458,8 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -226704,7 +227133,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -226950,7 +227380,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -227053,7 +227484,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"TAUNT"
@@ -229025,7 +229457,8 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -229221,7 +229654,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -229899,7 +230333,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -230275,7 +230710,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"TAUNT"
@@ -230768,7 +231204,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Choose One -</b> Give a minion +4 Attack; or +4 Health and <b>Taunt</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -230812,7 +231249,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Choose One -</b> Give your minions +1/+1; or Summon a 3/2 Panther.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -231655,6 +232093,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +4/+4 until end of turn. Then, it dies. Horribly.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -233596,7 +234037,8 @@
 		"health": 8,
 		"text": "<b>Choose One -</b> Give your other minions +2/+2; or Summon two 2/2 Treants with <b>Taunt</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -235214,7 +235656,8 @@
 		"cost": 0,
 		"text": "<b>Secret:</b> When your turn starts, give your minions +1/+1.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"SECRET"
@@ -236292,7 +236735,8 @@
 		"health": 8,
 		"text": "After a <b>Blood Gem</b> is played on this, give your other minions +2 Attack until next turn.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 70189,
 		"referencedTags": [
@@ -236319,7 +236763,8 @@
 		"health": 16,
 		"text": "After a <b>Blood Gem</b> is played on this, give your other minions +4 Attack until next turn.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 70188,
 		"premium": true,
@@ -236774,7 +237219,8 @@
 		"health": 7,
 		"text": "Whenever this minion takes damage, give your minions +1 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -237097,6 +237543,9 @@
 		"rarity": "Common",
 		"cost": 3,
 		"text": "Give a minion +2/+2, then give your Beasts +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -237218,6 +237667,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +2/+1\nand <b>Divine Shield</b>.\nIt gains <b>Lifesteal</b> until\nend of turn.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -238773,6 +239223,9 @@
 		"set": "Vanilla",
 		"cost": 0,
 		"text": "Give a minion +5/+5. At the start of your next turn, destroy it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -244393,7 +244846,8 @@
 		"cost": 2,
 		"text": "Give your Demons +1 Attack.\n<b>Combo:</b> Give all your minions +1 Attack.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -247510,6 +247964,9 @@
 		"rarity": "Common",
 		"cost": 2,
 		"text": "[x]Give a minion +1/+2\nand <b>Spell Damage +1</b>.\nWhen it dies, summon\na Spirit Raptor.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS",
@@ -247801,7 +248258,8 @@
 		"cost": 1,
 		"text": "<b>Tradeable</b>\nGive a minion +2/+1 and <b>Rush</b>.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -247850,7 +248308,8 @@
 		"cost": 2,
 		"text": "<b>Tradeable</b>\nGive a minion +1/+1. Repeat for each enemy minion.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -250434,7 +250893,10 @@
 		"set": "Vanilla",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Give your minions +1/+1."
+		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 71498,
@@ -250552,7 +251014,10 @@
 		"set": "Vanilla",
 		"cost": 9,
 		"faction": "NEUTRAL",
-		"text": "Give your other minions +2/+2."
+		"text": "Give your other minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 71507,
@@ -250922,7 +251387,8 @@
 		"text": "At the start of your turn,\ngive your minions +2 Attack.\n <b>Deathrattle:</b> Advance fight.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -251281,6 +251747,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "[x]Give a minion +2/+2.\nIf it's an Elemental, add\na random Elemental\nto your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -257330,6 +257799,9 @@
 		"rarity": "Epic",
 		"cost": 1,
 		"text": "[x]Give a minion +1/+2.\nIf you played a Naga while\nholding this, add a Serpent\nWig to your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -257960,7 +258432,8 @@
 		"text": "<b>Frenzy:</b> Give your other minions +2/+2.\n<b>Deathrattle:</b> Go <b>Dormant</b> for 2 turns.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"DORMANT"
@@ -265205,6 +265678,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Give a minion +2/+2 until end of turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -265338,6 +265814,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Give a minion +4/+4 until end of turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -265714,6 +266193,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Give a friendly minion +1/+1 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -266646,6 +267128,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +4/+4 and\n<b>Divine Shield</b>. Costs (1) less\nfor each Mana you've spent\non Holy spells this game.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -274720,7 +275203,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -274906,7 +275390,8 @@
 		"health": 9,
 		"text": "<b>Battlecry:</b> Give your minions +2/+2 and <b>Lifesteal</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"LIFESTEAL"
@@ -275888,7 +276373,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Give your minions +1 Attack."
+		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74808,
@@ -275949,7 +276437,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Give your minions +1 Attack."
+		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74812,
@@ -280033,7 +280524,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> If you've cast a Nature spell while holding this, give your other minions +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -282385,7 +282877,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -283242,6 +283735,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +4/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -283746,6 +284242,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -299728,6 +300227,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+3 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -303355,7 +303857,8 @@
 		"text": "[x]Whenever a friendly <b>Taunt</b>\nminion is attacked, give\nyour minions +1/+1\npermanently.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77545,
 		"referencedTags": [
@@ -303838,7 +304341,8 @@
 		"text": "[x]Whenever a friendly <b>Taunt</b>\nminion is attacked, give\nyour minions +2/+2\npermanently.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77502,
 		"premium": true,
@@ -303985,7 +304489,10 @@
 		"rarity": "Common",
 		"cost": 5,
 		"faction": "NEUTRAL",
-		"text": "Give your minions +3 Attack this turn."
+		"text": "Give your minions +3 Attack this turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 77556,
@@ -308544,7 +309051,8 @@
 		"text": "After you summon a minion of your Tier, give your minions +1/+1.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77858
 	},
@@ -308566,7 +309074,8 @@
 		"text": "After you summon a minion of your Tier, give your minions +2/+2.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77857,
 		"premium": true
@@ -311574,7 +312083,8 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Shoot 5 rays at random\nminions. They give friendly\nminions +2/+2, and deal $2\ndamage to enemy minions.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -314442,6 +314952,9 @@
 		},
 		"spellSchool": "SHADOW",
 		"text": "Give your minions +1/+1 and <b>Elusive</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"ELUSIVE"
 		]
@@ -315548,6 +316061,9 @@
 		"cost": 2,
 		"health": 3,
 		"text": "[x]Give a friendly minion \n+2 Attack. If it's a \nBeast, give it <b>Rush</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -320453,6 +320969,9 @@
 		"cost": 2,
 		"health": 2,
 		"text": "Give a friendly minion +1/+1. Repeat for each Imp you control.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -324689,6 +325208,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a friendly minion +2/+3 and \"<b>Elusive</b> on your opponent's turn.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -326868,7 +327390,10 @@
 		],
 		"attack": 4,
 		"health": 6,
-		"text": "Whenever a friendly Pirate attacks, give all friendly minions +2/+1."
+		"text": "Whenever a friendly Pirate attacks, give all friendly minions +2/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 80035,
@@ -331821,7 +332346,8 @@
 		"spellSchool": "SHADOW",
 		"text": "[x]Give your minions +1\nAttack. Spend 5 <b>Corpses</b>\nto give them +3 instead.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -332803,7 +333329,8 @@
 		"text": "<b>Spellcraft:</b> Give a minion +2 Attack until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 80757
 	},
@@ -333220,7 +333747,8 @@
 		"text": "<b>Spellcraft:</b> Give a minion +4 Attack until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 80738,
 		"premium": true
@@ -339695,6 +340223,7 @@
 		"cost": 2,
 		"text": "[x]Give a minion +1/+1 and\n<b>Rush</b>, <b>Poisonous</b>, <b>Taunt</b>,\n<b>Windfury</b>, <b>Divine Shield</b>,\nor <b>Stealth</b> <i>(at random)</i>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -340690,6 +341219,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -343494,6 +344026,9 @@
 		"cost": 3,
 		"health": 3,
 		"text": "Give a minion +2/+1 and draw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -351734,6 +352269,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "[x]Give a minion +2 Attack\nuntil next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsPremiumDbfId": 83919,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -351753,6 +352291,9 @@
 		"spellSchool": "SPELLCRAFT",
 		"techLevel": 1,
 		"text": "[x]Give a minion +4 Attack\nuntil next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsNormalDbfId": 83914,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -355711,6 +356252,9 @@
 		"cost": 2,
 		"spellSchool": "FIRE",
 		"text": "[x]Give a minion +1/+1.\nRepeat for each damaged\nfriendly character.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -357517,6 +358061,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a friendly minion\n+3 Attack. Give your hero\n+2 Attack this turn.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_HERO_ATTACK"
 		],
 		"otherTags": [
@@ -357596,7 +358141,8 @@
 		"durability": 2,
 		"text": "[x]After your hero attacks,\ngive your minions +1/+1\n<i>(wherever they are).</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -358298,6 +358844,7 @@
 		"text": "Give a minion +3/+3 and <b>Divine Shield</b>. Deal $3 damage to your hero.",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -363731,6 +364278,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Give a minion +2/+2 and <b>Spell Damage +2</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -365285,7 +365835,10 @@
 		],
 		"set": "Tb",
 		"cost": 2,
-		"text": "Fire your Cannons! Give your minions\n+1 Attack."
+		"text": "Fire your Cannons! Give your minions\n+1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 85348,
@@ -370855,7 +371408,8 @@
 		"health": 6,
 		"text": "[x]<b>Battlecry:</b> Give your other\nminions \"<b>Deathrattle:</b> Give\n your minions +1/+1.\"",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"DEATHRATTLE"
@@ -371897,6 +372451,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +1/+1, then gain Armor equal to its Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -408128,6 +408685,7 @@
 		"health": 4,
 		"text": "<b>Choose One - </b>Give your minions +1/+2; or Gain 12 Armor; or <b>Discover</b> a Shadow spell.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR",
 			"GENERATES_SPELL",
 			"GENERATES_SHADOW_SPELL"
@@ -408770,7 +409328,10 @@
 		"cost": 1,
 		"attack": 1,
 		"health": 1,
-		"text": "Play as a minion or\nGive a minion +1/+1.\n<i>\"Is that food?\nNo that's my pet.\"</i>"
+		"text": "Play as a minion or\nGive a minion +1/+1.\n<i>\"Is that food?\nNo that's my pet.\"</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 91313,
@@ -418935,7 +419496,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Start of Combat:</b> Give\nyour minions +12/+12.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -421192,7 +421754,8 @@
 		"cost": 2,
 		"text": "Give a friendly minion +3/+3. It dies at the end of your turn.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -421216,7 +421779,10 @@
 		],
 		"attack": 4,
 		"health": 6,
-		"text": "Whenever a friendly <b>Legendary</b> minion attacks, give all friendly minions +2/+1."
+		"text": "Whenever a friendly <b>Legendary</b> minion attacks, give all friendly minions +2/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 93062,
@@ -425131,6 +425697,9 @@
 		"rarity": "Epic",
 		"cost": 1,
 		"text": "[x]Give a minion +1/+2.\nIf you played a Naga while\nholding this, add a Serpent\nWig to your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -428047,7 +428616,8 @@
 		"spellSchool": "NATURE",
 		"text": "<b>Choose One -</b> Summon five 2/2 Treants;\nor Give your minions +2/+4 and <b>Taunt</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -440193,7 +440763,8 @@
 		"health": 9,
 		"text": "After a friendly minion is <b>Reborn</b>, give your minions +1/+3 permanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 95277,
 		"referencedTags": [
@@ -440221,7 +440792,8 @@
 		"health": 18,
 		"text": "After a friendly minion is <b>Reborn</b>, give your minions +2/+6 permanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 95276,
 		"premium": true,
@@ -441932,7 +442504,8 @@
 		"text": "[x]At the end of your turn,\ngive your minions +1/+1\n for each different\nfriendly minion type.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -441996,7 +442569,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -442380,7 +442954,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -442615,6 +443190,9 @@
 		"cost": 2,
 		"spellSchool": "FROST",
 		"text": "Give a minion +3/+3 and <b>Freeze</b> it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -443100,7 +443678,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -450380,7 +450959,8 @@
 		"text": "[x]Give a friendly minion\n+3/+3. Deal $1 damage\nto all other minions.\n<b>Overload:</b> (1)",
 		"mechanics": [
 			"OVERLOAD",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -451694,7 +452274,8 @@
 		"health": 2,
 		"text": "<b>Deathrattle:</b> Give your minions +1/+1.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 58168
 	},
@@ -453817,6 +454398,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Give a minion +1/+1.\n<i>(3 Bananas left!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -453871,7 +454455,8 @@
 		"text": "<b>Rush</b>\nAfter a friendly <b>Rush</b>\nminion attacks, give your minions +1 Attack.",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsDiamond": true
 	},
@@ -454034,7 +454619,8 @@
 		"health": 4,
 		"text": "[x]After you summon a\nminion with more Attack\nthan this, give all friendly\nminions +1 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -454063,6 +454649,9 @@
 		"rarity": "Rare",
 		"cost": 2,
 		"text": "Give a minion +2 Attack and \"Excess damage dealt by attacks hits the enemy hero.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -458185,6 +458774,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "Give your minions +2/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -458709,6 +459301,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Give a minion +1/+1.\n<i>(2 Bananas left!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -458730,6 +459325,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Give a minion +1/+1.\n<i>(Last Banana!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -460104,7 +460702,8 @@
 		"health": 7,
 		"text": "[x]After you summon a\n minion in combat, give\n your minions +3 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 97556
 	},
@@ -460129,7 +460728,8 @@
 		"health": 14,
 		"text": "[x]After you summon a\n minion in combat, give\n your minions +6 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 97555,
 		"premium": true
@@ -461404,6 +462004,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -461435,6 +462038,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Windfury</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -461455,6 +462061,7 @@
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -461477,6 +462084,7 @@
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Reborn</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"otherTags": [
@@ -461794,6 +462402,9 @@
 		"set": "Titans",
 		"cost": 1,
 		"text": "Give a friendly minion +3 Attack.\nIt gains <b>Stealth</b> until\nyour next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -465136,7 +465747,8 @@
 		"cost": 0,
 		"text": "Give your other\nminions +2/+2.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -466213,7 +466825,10 @@
 		"rarity": "Common",
 		"cost": 8,
 		"spellSchool": "NATURE",
-		"text": "Give your minions +2/+2. Costs (1) less\nfor each Treant you've summoned this game."
+		"text": "Give your minions +2/+2. Costs (1) less\nfor each Treant you've summoned this game.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 98267,
@@ -466294,6 +466909,9 @@
 		"cost": 1,
 		"spellSchool": "SHADOW",
 		"text": "Give a friendly\nminion +3/+3 until your next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -467673,7 +468291,8 @@
 		"health": 2,
 		"text": "[x]<b>Choose One -</b> Give a friendly\nminion +2 Attack and <b>Rush</b>;\nor +2 Health and <b>Lifesteal</b>.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -467700,6 +468319,9 @@
 		"set": "Audiopocalypse",
 		"cost": 2,
 		"text": "Give a friendly minion +2 Attack and <b>Rush</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -473854,7 +474476,8 @@
 		"health": 1,
 		"text": "<b>Deathrattle:</b> Give your minions +1 Attack.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPutridicePool1": true
 	},
@@ -474017,7 +474640,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -474872,7 +475496,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPutridicePool2": true,
 		"otherTags": [
@@ -474926,7 +475551,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPutridicePool2": true,
 		"otherTags": [
@@ -477241,6 +477867,9 @@
 		"rarity": "Rare",
 		"cost": 4,
 		"text": "Give a minion +3/+3 and a random <b>Bonus Effect</b>. When it dies, summon a Chameleon.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -477842,6 +478471,9 @@
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "[x]Give a minion +2/+3.\nIf it has a minion type,\ndraw one of that type.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -479305,6 +479937,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -479436,7 +480071,8 @@
 		"cost": 2,
 		"text": "<b>Echo</b>\nGive a minion +1/+2.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -479546,6 +480182,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion\n+3 Attack and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -479605,6 +480242,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -480339,7 +480979,8 @@
 		"health": 5,
 		"text": "[x]After you play an Elemental,\ngive your minions +2 Attack.\n<i> (Swaps to Health next turn!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 100721
 	},
@@ -480406,7 +481047,8 @@
 		"health": 10,
 		"text": "[x]After you play an Elemental,\ngive your minions +4 Attack.\n<i> (Swaps to Health next turn!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 100718,
 		"premium": true
@@ -480721,6 +481363,9 @@
 		"cost": 1,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +1/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -481105,6 +481750,9 @@
 		},
 		"spellSchool": "SHADOW",
 		"text": "Give your minions +1/+1 and <b>Elusive</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"ELUSIVE"
 		]
@@ -481279,7 +481927,8 @@
 		"spellSchool": "SHADOW",
 		"text": "[x]Give your minions +1\nAttack. Spend 5 <b>Corpses</b>\nto give them +3 instead.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"CORPSE"
@@ -484205,7 +484854,8 @@
 		"spellSchool": "HOLY",
 		"text": "Give a friendly minion +2/+2. Deal\nits Attack damage to\nall other minions.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -484451,6 +485101,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -484470,6 +485123,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -486508,7 +487164,8 @@
 		"health": 8,
 		"text": "After you play a Tier {0} minion, progress to the\nnext Tier and give your minions +1/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -486544,7 +487201,8 @@
 		"health": 16,
 		"text": "After you play a Tier {0} minion, progress to the\nnext Tier and give your minions +2/+4.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -487612,7 +488270,8 @@
 		"text": "Whenever you get a minion you already have, give your minions +2/+2.",
 		"mechanics": [
 			"BG_SOLO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 101564
 	},
@@ -487652,7 +488311,8 @@
 		"health": 10,
 		"text": "Whenever you get a minion you already have, give your minions +4/+4.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 101562,
 		"premium": true
@@ -492541,7 +493201,8 @@
 		"cost": 2,
 		"text": "[x]<b>Tradeable</b>\nGive a minion +2/+3.\nAfter you <b>Trade</b> this, give\na friendly minion <b>Rush</b>.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -492669,6 +493330,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+1.\nDraw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -495307,6 +495971,9 @@
 		"rarity": "Rare",
 		"cost": 1,
 		"text": "Give a minion +1/+1 and \"<b>Deathrattle:</b> Get an Explorer's Hat.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -499822,7 +500489,8 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -500838,7 +501506,8 @@
 		"cost": 4,
 		"text": "<b>Casts When Drawn</b>\nGive your minions +2/+2.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -501293,6 +501962,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Summon a random\n2-Cost minion.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -501669,7 +502341,8 @@
 		"health": 3,
 		"text": "<b>Inspire:</b> Give your other minions +1/+1.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -505300,7 +505973,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give a minion +1/+1 for each type\nyou control.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 103669,
 		"otherTags": [
@@ -505323,7 +505997,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give a minion +2/+2 for each type\nyou control.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 103668,
 		"otherTags": [
@@ -507704,6 +508379,7 @@
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +1/+1\nand <b>Divine Shield</b>.\n(Swaps to Get on the Floor)",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -509532,7 +510208,8 @@
 		"cost": 1,
 		"text": "Give a friendly minion +2/+2. Deal $2 damage to a random enemy minion.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -515108,7 +515785,8 @@
 		"text": "<b><b>Reborn</b>. Deathrattle:</b> Give your minions +1/+1.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 105443,
 		"otherTags": [
@@ -515149,7 +515827,8 @@
 		"text": "<b><b>Reborn</b>. Deathrattle:</b> Give your minions +2/+2.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 105440,
 		"otherTags": [
@@ -517476,7 +518155,10 @@
 		],
 		"set": "Tutorial",
 		"cost": 3,
-		"text": "Give all friendly minions +2/+1.\n<i>(+2 Attack/+1 Health)</i>"
+		"text": "Give all friendly minions +2/+1.\n<i>(+2 Attack/+1 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 105759,
@@ -517856,6 +518538,9 @@
 		"rarity": "Epic",
 		"cost": 4,
 		"text": "Summon a 1/2 Mech with <b>Divine Shield</b> and <b>Taunt</b>. Give your minions +1/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		],
@@ -518154,6 +518839,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +1/+1 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -520693,7 +521381,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Gives your minions +1 Attack. [DNT]"
+		"text": "Gives your minions +1 Attack. [DNT]",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106442,
@@ -520788,7 +521479,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Gives your minions +2 Attack. [DNT]"
+		"text": "Gives your minions +2 Attack. [DNT]",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106449,
@@ -520833,6 +521527,9 @@
 		"cost": 5,
 		"health": 8,
 		"text": "[x]Give a friendly minion\n+3 Attack and <b>Rush</b>.\nTurn back into a minion.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -521565,7 +522262,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> Give a minion +3/+3 and <b>Freeze</b> it.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -521791,6 +522489,9 @@
 		"set": "Perils_in_paradise",
 		"cost": 1,
 		"text": "Give a minion +1/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -523476,7 +524177,8 @@
 		"health": 7,
 		"text": "Whenever a friendly Pirate attacks, give all friendly minions +3/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 106854
 	},
@@ -523513,7 +524215,8 @@
 		"health": 14,
 		"text": "Whenever a friendly Pirate attacks, give all friendly minions +6/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 106852,
 		"premium": true
@@ -526245,6 +526948,7 @@
 		"text": "Give a minion +3/+3 and \"At the start of your turn, deal 3 damage to your hero.\"",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"DAMAGES_YOUR_HERO"
 		],
 		"otherTags": [
@@ -526359,7 +527063,8 @@
 		"text": "<b>Battlecry:</b> Give all\nother minions -1/-1.\n<b>Deathrattle:</b> Give all\nother minions +1/+1.",
 		"mechanics": [
 			"BATTLECRY",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -526822,7 +527527,8 @@
 		"spellSchool": "TAVERN",
 		"text": "[x]Give your minions +2\nAttack. <i>(Improves by +2\nAttack after this is\n <b>Passed</b>!)</i>",
 		"mechanics": [
-			"BG_DUO_EXCLUSIVE"
+			"BG_DUO_EXCLUSIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -533847,7 +534553,8 @@
 		"text": "After this attacks, give your other minions +1 Attack. <b>Starship Piece</b>",
 		"mechanics": [
 			"STARSHIP_PIECE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsSignature": true,
 		"referencedTags": [
@@ -536027,7 +536734,8 @@
 		"health": 11,
 		"text": "After you summon a minion in combat, give your minions +4 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 110667
 	},
@@ -536052,7 +536760,8 @@
 		"health": 22,
 		"text": "After you summon a minion in combat, give your minions +8 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 110666,
 		"premium": true
@@ -536940,7 +537649,8 @@
 		"text": "[x]At the end of your\nturn, give adjacent\nminions +1/+1.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -537178,7 +537888,10 @@
 		"set": "Traveling_travel_agency",
 		"rarity": "Rare",
 		"cost": 4,
-		"text": "Add 8 Bananas to your hand. Any that can't fit are randomly fed to friendly minions in play."
+		"text": "Add 8 Bananas to your hand. Any that can't fit are randomly fed to friendly minions in play.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 110780,
@@ -537779,6 +538492,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +1/+1 and <b>Divine Shield</b>. Costs (0) if you played an adjacent card this turn.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -539860,7 +540574,8 @@
 		"spellSchool": "HOLY",
 		"text": "<b>Echo</b>\nGive a minion +1/+2 and <b>Rush</b>.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -540028,6 +540743,9 @@
 		"cost": 3,
 		"spellSchool": "FEL",
 		"text": "[x]Give a minion +3/+3.\nIf it's a Demon, your\nnext one costs (2) less.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -542237,6 +542955,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Summon a random\n2-Cost minion.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -542277,6 +542998,9 @@
 		"rarity": "Rare",
 		"cost": 5,
 		"text": "Give a minion +2/+6 and <b>Taunt</b>. When it dies, summon a Stegodon.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -542869,7 +543593,8 @@
 		"text": "[x]<b>Rush</b>\n <b>Deathrattle:</b> Give adjacent \nminions +1/+1 and <b>Rush</b>.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -543149,6 +543874,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "SHADOW",
 		"text": "Give a friendly minion +4/+4 until end of turn. Then, it dies. Horribly.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -545034,7 +545762,8 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3/+3. If this costs (0), return this to your hand\nat the end of your turn.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -546238,7 +546967,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Start of Combat:</b> Give your minions +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -546493,6 +547223,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +4/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -546814,6 +547547,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -556706,7 +557442,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "[x]Whenever you would\nsummon a minion that\ndoesn't fit in your warband,\ngive your minions +5 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -557429,6 +558166,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -557914,7 +558654,8 @@
 		"text": "[x]<b>Choose Thrice -</b> Give your\nother minions +1/+3; or\nSummon a 5/5 Ancient\nwith <b>Taunt</b>.",
 		"mechanics": [
 			"CHOOSE_THRICE",
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsSignature": true,
 		"otherTags": [
@@ -558494,7 +559235,8 @@
 		"cost": 2,
 		"text": "Give your minions +1 Attack. Give your Zerg an extra +1/+1.",
 		"mechanics": [
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -561372,7 +562114,8 @@
 		"text": "[x]<b><b>Spellcraft:</b> Choose One -\n</b>Give your minions\n+4 Attack; or +4 Health.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114100
 	},
@@ -561397,7 +562140,8 @@
 		"text": "[x]<b><b>Spellcraft:</b> Choose One -\n</b>Give your minions\n+8 Attack; or +8 Health.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114099,
 		"premium": true
@@ -561416,7 +562160,8 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "<b>Choose One -</b> Give your minions +4 Attack; or +4 Health.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114102
 	},
@@ -561435,7 +562180,8 @@
 		"techLevel": 4,
 		"text": "<b>Choose One -</b> Give your minions +8 Attack; or +8 Health.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114101,
 		"premium": true
@@ -562119,6 +562865,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Give a minion +2/+2. If it is <b><b>Silence</b>d</b>,\ndraw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -564020,7 +564769,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Give your minions\n+4 Attack."
+		"text": "Give your minions\n+4 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 114384,
@@ -564059,6 +564811,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give your minions\n+8 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"premium": true
 	},
 	{
@@ -564379,7 +565134,8 @@
 		"health": 11,
 		"text": "[x]After a friendly\n<b>Deathrattle</b> minion dies,\ngive your minions +2/+2\npermanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114472,
 		"referencedTags": [
@@ -564408,7 +565164,8 @@
 		"health": 22,
 		"text": "[x]After a friendly\n<b>Deathrattle</b> minion dies,\ngive your minions +4/+4\npermanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114471,
 		"premium": true,
@@ -565182,6 +565939,9 @@
 		"cost": 5,
 		"spellSchool": "ARCANE",
 		"text": "[x]Summon three 2/3\nElementals with <b>Taunt</b>.\nIf your board is full, give\nyour minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		],
@@ -566910,6 +567670,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "[x]Give a minion +2/+2\nand \"<b>Deathrattle:</b> Give a\nfriendly minion +2/+2\nand this <b>Deathrattle</b>.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -567792,7 +568555,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Start of Combat:</b> Give your minions +6/+6.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -570329,7 +571093,10 @@
 		"rarity": "Rare",
 		"cost": 3,
 		"spellSchool": "FIRE",
-		"text": "Give your minions +1/+1. Discard a random Nature spell to give them +1/+1 more."
+		"text": "Give your minions +1/+1. Discard a random Nature spell to give them +1/+1 more.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 115631,
@@ -570378,7 +571145,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> If you've used\nyour Hero Power this turn,\ngive a friendly minion\n+1/+2 and <b>Rush</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -570543,6 +571311,9 @@
 		"cost": 3,
 		"spellSchool": "ARCANE",
 		"text": "[x]Give a minion +3/+3.\n<i>(Cast 3 spells to return this\nto your hand when played.)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -570567,6 +571338,9 @@
 		"cost": 3,
 		"spellSchool": "ARCANE",
 		"text": "Give a minion +3/+3. Add a Light of the New Moon to your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -575907,7 +576681,8 @@
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"assembleHalves": {
 			"first": {
@@ -579898,7 +580673,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Gives your minions +3/+3. [DNT]"
+		"text": "Gives your minions +3/+3. [DNT]",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 117455,
@@ -579960,7 +580738,10 @@
 		"set": "Into_the_emerald_dream",
 		"rarity": "Legendary",
 		"cost": 10,
-		"text": "Give your other minions +1/+3."
+		"text": "Give your other minions +1/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 117484,
@@ -580729,7 +581510,8 @@
 		"health": 9,
 		"text": "[x]Whenever you add 3 cards\nto your hand, give your other\n minions +1/+1. <i>(3 left!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -580757,7 +581539,8 @@
 		"health": 18,
 		"text": "[x]Whenever you add 3 cards\nto your hand, give your other\n minions +2/+2. <i>(3 left!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -582020,7 +582803,8 @@
 		"durability": 5,
 		"text": "[x]After your hero attacks,\ngive your minions +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -585144,7 +585928,8 @@
 		"text": "After your team <b>Passes</b>, give your minions\n+2 Attack.",
 		"mechanics": [
 			"BG_DUO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"BACON_PASS_TOOLTIP"
@@ -585305,7 +586090,8 @@
 		"text": "<b>Spellcraft:</b> Give a minion +30/+30 until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -585327,6 +586113,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "[x]Give a minion +30/+30\nuntil next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -585447,6 +586236,7 @@
 		"text": "[x]While this is alive,\nyou get a 2-Cost Holy spell\nthat gives a minion +2/+2\nand <b>Divine Shield</b>.",
 		"mechanics": [
 			"AURA",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"GENERATES_SPELL",
 			"GENERATES_HOLY_SPELL"
@@ -585473,6 +586263,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2 and <b>Divine Shield</b>. <i>(This stays in your hand while Ido is alive!)</i>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -586063,6 +586854,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a friendly minion +2/+3 and \"<b>Elusive</b> on your opponent's turn.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -587011,6 +587805,9 @@
 		"cost": 3,
 		"health": 3,
 		"text": "Give a minion +2/+1 and draw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -587555,6 +588352,9 @@
 		"cost": 2,
 		"health": 3,
 		"text": "[x]Give a friendly minion \n+2 Attack. If it's a \nBeast, give it <b>Rush</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -587686,6 +588486,9 @@
 		"cost": 2,
 		"health": 2,
 		"text": "Give a friendly minion +1/+1. Repeat for each Imp you control.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -589082,7 +589885,8 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Shoot 5 rays at random\nminions. They give friendly\nminions +2/+2, and deal $2\ndamage to enemy minions.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -591295,7 +592099,8 @@
 		"cost": 3,
 		"text": "At the end of your next turn, give your minions +2/+2.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -591494,7 +592299,8 @@
 		"text": "<b>Deathrattle:</b> Summon a 3/3 Beast. Give your minions +1/+1.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"assembleHalves": {
 			"first": {
@@ -592033,7 +592839,8 @@
 		"spellSchool": "SHADOW",
 		"text": "[x]Give your minions\n+1 Attack and <b>Rush</b>. They\ndie at the end of your turn.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"RUSH"
@@ -596128,6 +596935,9 @@
 		"cost": 5,
 		"spellSchool": "HOLY",
 		"text": "Give a friendly minion +4/+4 and \"<b>Deathrattle:</b> Summon a random 4-Cost minion.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -598443,6 +599253,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsPremiumDbfId": 119922,
@@ -598472,6 +599283,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 119921,
@@ -601945,6 +602757,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 1,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +2 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
 		},
@@ -602747,6 +603562,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 2,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +3 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -602768,6 +603586,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 3,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +4 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -602789,6 +603610,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 4,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +5 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 5
 		},
@@ -602810,6 +603634,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 5,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +6 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 6
 		},
@@ -602831,6 +603658,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 6,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +8 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 8
 		},
@@ -602852,6 +603682,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 7,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +10 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 10
 		},
@@ -603788,7 +604621,8 @@
 		"text": "Whenever you play a card,\ngive your minions +1/+1. <i>(Morphs each turn!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 120385
 	},
@@ -603821,7 +604655,8 @@
 		"text": "Whenever you play a card,\ngive your minions +2/+2. <i>(Morphs each turn!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 120383,
 		"premium": true
@@ -604953,6 +605788,10 @@
 		"rarity": "Rare",
 		"cost": 1,
 		"text": "[x]Give your minions +1/+1.\nShuffle 2 Shreds of Time\ninto your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK",
+			"DAMAGES_YOUR_HERO"
+		],
 		"relatedCardDbfIds": [
 			120483
 		]
@@ -604972,7 +605811,8 @@
 		"cost": 2,
 		"text": "Deal $6 damage split among all enemies. Shuffle 2 Shreds of Time into your deck.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"DAMAGES_YOUR_HERO"
 		],
 		"relatedCardDbfIds": [
 			120483
@@ -608038,6 +608878,9 @@
 		"set": "Across_the_timeways",
 		"cost": 1,
 		"text": "[x]Give a minion +1/+1.\n<i>(This stays in your hand.)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -608388,6 +609231,9 @@
 		"cost": 2,
 		"health": 3,
 		"text": "[x]Give a minion +2/+1.\n<i>Advance to the present!</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -608411,7 +609257,8 @@
 		"health": 3,
 		"text": "[x]Give a minion +2/+1\nand \"<b>Deathrattle:</b> Deal 2\ndamage to the enemy hero.\"\n<i>Advance to the future!</i>",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -608439,6 +609286,7 @@
 		"text": "[x]Give a minion\n+2/+1, <b>Divine Shield</b>,\nand \"<b>Deathrattle:</b> Deal 2\ndamage to the enemy hero.\"",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -609372,6 +610220,7 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "Give a minion +2/+2.\nIf it's a Naga, also give it <b>Reborn</b> until next turn.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsPremiumDbfId": 120897,
@@ -609397,6 +610246,7 @@
 		"techLevel": 4,
 		"text": "Give a minion +4/+4.\nIf it's a Naga, also give it <b>Reborn</b> until next turn.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 120896,
@@ -611327,7 +612177,8 @@
 		"health": 7,
 		"text": "[x]<b>Battlecry:</b> If every minion in\nyour deck shares a minion type,\ngive your other minions +2/+2\n<i>(wherever they are)</i>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsSignature": true,
 		"otherTags": [
@@ -614104,7 +614955,8 @@
 		"health": 6,
 		"text": "<b>Battlecry:</b> Give your other\nminions +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsDiamond": true,
 		"referencedTags": [
@@ -614731,7 +615583,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Avenge (2):</b> Give your minions +1/+1.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -614748,7 +615601,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Avenge (2):</b> Give your minions +4/+4.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -614777,7 +615631,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "[x]Get an Archlich Kel'Thuzad.\nAfter you destroy a minion\noutside combat, give\nyour minions +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -624202,7 +625057,8 @@
 		"spellSchool": "SHADOW",
 		"text": "[x]<b>Shatter</b>\nGive a friendly minion\n+2/+3 and <b>Elusive</b>.\nSummon a copy of it.122876Give a friendly minion\n+2/+3 and <b>Elusive</b>.\nSummon a copy of it.",
 		"mechanics": [
-			"SHATTER"
+			"SHATTER",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 122876,
@@ -624248,7 +625104,8 @@
 		"text": "<b>Shattered</b>\nGive a friendly minion\n+2/+3 and <b>Elusive</b>.",
 		"mechanics": [
 			"EVIL_GLOW",
-			"SHATTERED"
+			"SHATTERED",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 122877,
@@ -624549,6 +625406,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -624577,6 +625437,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -625311,7 +626174,8 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"ELUSIVE",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"assembleHalves": {
 			"first": {
@@ -625632,6 +626496,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +1/+1 for each minion you control.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -627255,6 +628122,7 @@
 		"text": "[x]<b>Shatter</b>. Summon\ntwo 4/2 Drakes. Give\nyour minions +1 Attack\nand <b>Divine Shield</b>.123141Summon two 4/2 Drakes. Give your minions +1 Attack and <b>Divine Shield</b>.",
 		"mechanics": [
 			"SHATTER",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"tags": {
@@ -627342,6 +628210,7 @@
 		"mechanics": [
 			"EVIL_GLOW",
 			"SHATTERED",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -632598,7 +633467,8 @@
 		"spellSchool": "HOLY",
 		"text": "<b>Prepare</b>\nGive a minion +5/+5 and <b>Lifesteal</b>.",
 		"mechanics": [
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -634631,7 +635501,8 @@
 		"text": "<b>Prepare</b>. <b>Battlecry:</b>\nGive a friendly minion\n+2 Attack and <b>Rush</b>.",
 		"mechanics": [
 			"BATTLECRY",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsSignature": true,
 		"otherTags": [
@@ -635927,6 +636798,9 @@
 		"set": "Battlegrounds",
 		"cost": 2,
 		"text": "Give a friendly minion +6/+6 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -637744,7 +638618,8 @@
 		"cost": 3,
 		"text": "Give a minion +3 Attack.\nThis costs <b>Corpses</b> instead of Mana.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -638726,6 +639601,9 @@
 		"set": "Violet_hold",
 		"cost": 4,
 		"text": "Give a minion\n+4/+4 and <b>Rush</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -644622,7 +645500,8 @@
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +3 Attack. If it's <b><b>Stealth</b>ed</b>, deal its Attack damage to a random enemy minion.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -645049,6 +645928,7 @@
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +2/+3,\n<b>Reborn</b>, and <b>Taunt</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"otherTags": [
@@ -652957,7 +653837,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"assembleHalves": {
 			"first": {
@@ -659892,7 +660773,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> If you've cast a Nature spell while holding this, give your other minions +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -660002,6 +660884,7 @@
 		"text": "Give a minion +3/+3 and <b>Divine Shield</b>. Deal $3 damage to your hero.",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -661218,7 +662101,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"assembleHalves": {
 			"first": {
@@ -662639,6 +663523,9 @@
 		},
 		"spellSchool": "SHADOW",
 		"text": "Destroy a minion. Restore the minion's Health to its owner.",
+		"mechanics": [
+			"RESTORE_HEALTH"
+		],
 		"availableAsSignature": true,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -668518,7 +669405,8 @@
 		"health": 4,
 		"text": "<b>Combo:</b> Give a friendly minion +4 Attack.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -669465,6 +670353,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -669725,7 +670616,8 @@
 		"spellSchool": "SHADOW",
 		"text": "In 2 turns, give\nyour minions +6/+6 <i>(wherever they are)</i>.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2,
@@ -674929,7 +675821,8 @@
 		"text": "<b>Deathrattle:</b> Summon\ntwo random 1-Cost\nminions. Give your minions +3 Attack.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"assembleHalves": {
 			"first": {
@@ -678917,7 +679810,8 @@
 		"health": 2,
 		"text": "<b>Activate:</b> Give a minion +1/+1 (one per turn)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -679077,7 +679971,8 @@
 		"health": 2,
 		"text": "<b>Activate:</b> Give a minion +1/+1 (cost 1 gold)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{

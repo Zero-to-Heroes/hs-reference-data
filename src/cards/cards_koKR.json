@@ -1042,7 +1042,8 @@
 		"text": "<b>선택 -</b> 내 다른 하수인들에게 +2/+2를 부여합니다.\n또는 <b>도발</b> 능력이 있는\n2/2 나무정령을\n둘 소환합니다.",
 		"flavor": "반신반의하시나요? 네, 이 친구 반신반인 맞습니다. 그래서인지 반신욕을 싫어한다더군요.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -1842,6 +1843,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 공격력을 +3 부여합니다.",
 		"flavor": "\"이런 내가 힘까지 세지면 어떨 것 같아?\" - 토드 매클, 최근에 상향된 징벌 성기사",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -2833,7 +2837,8 @@
 		"text": "<b>선택 -</b> 하수인에게 공격력을 +4 부여합니다. 또는 생명력 +4와 <b>도발</b>을 부여합니다.",
 		"flavor": "드루이드들은 \"자연의 징표\"라고 합니다. 다른 사람들은 좀 씻고 다니라고 합니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -3980,6 +3985,9 @@
 		"cost": 0,
 		"spellSchool": "SHADOW",
 		"text": "하수인에게 +5/+5를 부여하고, 내 다음 턴이 시작될 때 처치합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -4359,7 +4367,8 @@
 		"text": "[x]<b>전투의 함성:</b> 이번 턴에\n하수인에게 공격력을\n+2 부여합니다.",
 		"flavor": "날 덱에 추가해라, 이 고문관 녀석아!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -4675,7 +4684,8 @@
 		"text": "[x]하수인에게 공격력을\n+2 부여합니다.\n<b>연계:</b> 대신 공격력을\n+4 부여합니다.",
 		"flavor": "나는야 차가운 도적 남자.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -6008,6 +6018,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "아군 하수인에게\n+1/+1을 부여합니다.\n<i>(공격력 +1/생명력 +1)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -6459,6 +6472,9 @@
 		"faction": "NEUTRAL",
 		"text": "아군 하수인 하나에게 공격력 +2와 <b>돌진</b>을 부여합니다.",
 		"flavor": "다음 턴까지 안전하리라는 상대의 믿음을 박살냅니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -6562,7 +6578,8 @@
 		"text": "[x]<b>전투의 함성:</b> 이번 턴에\n하수인에게 공격력을\n+2 부여합니다.",
 		"flavor": "검은무쇠 주괴의 수호자들입니다. 이 주괴가 필요한 자들에게는 참으로 귀찮은 존재가 아닐 수 없습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -8774,6 +8791,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "하수인에게 공격력을 +4 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Clint Langley",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -9638,7 +9658,8 @@
 		"text": "<b>선택 -</b> 내 하수인들에게 +1/+1을 부여합니다. 또는 3/2 표범을 소환합니다.",
 		"flavor": "표범을 만났을 땐 표범과 눈을 마주치지 마십시오. 아니, '계속 표범의 눈을 보십시오'였던가? 뭐 둘 중 하나였던 것 같습니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -11803,7 +11824,8 @@
 		"text": "[x]<b>전투의 함성:</b>\n아군 하수인에게\n+1/+1을 부여합니다.",
 		"flavor": "비결이 뭐냐고요? 태양샘 에너지 드링크라고 하네요.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -14785,7 +14807,8 @@
 		"text": "<b>전투의 함성:</b> 양옆의 하수인들에게 +1/+1과 <b>도발</b>을 부여합니다.",
 		"flavor": "아르거스에도 수호자가 필요할까 싶으셨겠지만, 네. 보시다시피 필요한 것 같네요.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"battlegroundsPremiumDbfId": 57404,
@@ -16819,6 +16842,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "내 하수인들에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -16942,6 +16968,9 @@
 		"spellSchool": "SHADOW",
 		"text": "아군 하수인에게 +4/+4를 부여합니다. 턴이 끝나면 그 하수인은 죽습니다. 처참하게.",
 		"flavor": "얼마나 처참하게 죽는지 차마 말로 표현할 수 없을 정도입니다. 너무 끔찍합니다! 아니, 끔찍 그 이상입니다. 그냥 상상하지 마십시오.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -19100,6 +19129,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +4/+4를 부여합니다.",
 		"flavor": "여태까지 암살당한 왕이 몇 명인데, 정말 그들의 축복을 받고 싶으세요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -22922,7 +22954,10 @@
 		"set": "Legacy",
 		"cost": 8,
 		"faction": "NEUTRAL",
-		"text": "내 다른 하수인들에게 +2/+2를 부여합니다."
+		"text": "내 다른 하수인들에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1147,
@@ -23195,6 +23230,9 @@
 		"faction": "NEUTRAL",
 		"text": "이번 턴에 내 하수인들에게 공격력을 +3 부여합니다.",
 		"flavor": "우워오우아오어오우오우아우어오얽!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -26135,7 +26173,10 @@
 		"set": "Missions",
 		"rarity": "Common",
 		"cost": 3,
-		"text": "내 하수인들에게 +2/+2를 부여합니다. <i>(공격력 +2/생명력 +2)</i>"
+		"text": "내 하수인들에게 +2/+2를 부여합니다. <i>(공격력 +2/생명력 +2)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1673,
@@ -26613,6 +26654,9 @@
 		"set": "Legacy",
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -31620,6 +31664,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +4/+4와 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -32008,6 +32055,9 @@
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게 +2/+4와\n<b>주문 공격력 +1</b>을\n부여합니다.",
 		"flavor": "벨렌이 누군가를 선택할 때마다 이렇게 외친다고 합니다. \"그래, 너로 정했다!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -33285,7 +33335,8 @@
 		"text": "<b>선택 -</b> 1/1 위습을 5마리 소환합니다. 또는 하수인에게 +5/+5와 <b>도발</b>을 부여합니다.",
 		"flavor": "\"하일 하이드라.\" (소근)",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Trent Kaniuga",
 		"otherTags": [
@@ -38667,6 +38718,9 @@
 		"set": "Gvg",
 		"cost": 1,
 		"text": "하수인에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nutchapol Thitinunthakorn",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -46725,7 +46779,8 @@
 		"text": "<b>격려:</b> 내 다른 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "고상한 시대에 어울리는 우아한 고릴라입니다.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -49587,7 +49642,8 @@
 		"text": "[x]<b>전투의 함성:</b> 아군\n하수인에게 공격력을\n+2 부여합니다.",
 		"flavor": "창 운반꾼은 오크가 입대를 하면 처음으로 복무하게 되는 직책입니다. 창을 쓰는 오크가 별로 없는데 왜 저런 직책이 있는지 모르겠네요.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyson Murphy",
 		"otherTags": [
@@ -51578,7 +51634,8 @@
 		"text": "[x]<b>비밀:</b> 내 턴이 시작될\n때, 내 하수인들에게\n+1/+1을 부여합니다.",
 		"flavor": "경쟁에서 이기는 방법은 두 가지입니다. 내 실력을 연마하거나 경쟁자를 모두 죽이는 거죠.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson"
 	},
@@ -52088,6 +52145,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "하수인에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -52516,7 +52576,8 @@
 		"health": 12,
 		"text": "내 턴이 시작될 때, 내 하수인들에게 공격력을 +3 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -53152,6 +53213,7 @@
 		"text": "하수인에게 공격력 +3과 <b>천상의 보호막</b>을 부여합니다.",
 		"flavor": "용사의 문장은 정말 수려합니다. 문법도 완벽하고요.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -59702,6 +59764,9 @@
 		"cost": 1,
 		"text": "[x]하수인에게 +1/+1과\n\"<b>죽음의 메아리:</b> 탐험가의\n모자를 얻음\"\n능력을 부여합니다.",
 		"flavor": "해리슨 존스는 탐험가 연맹 모험에 등장하지 못했습니다. 하지만 그의 모자는 등장하게 되었죠.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -59743,6 +59808,9 @@
 		"cost": 7,
 		"text": "내 하수인들에게 +2/+2를 부여합니다. 내 멀록 하나당 비용이 (1)씩 감소합니다.",
 		"flavor": "멀록과 함께라면 모든 것이 멋지다옳!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Andrius Matijoshius",
 		"audio2": {
 			"BASIC_play": {
@@ -61596,6 +61664,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "내 하수인들에게 +1/+1과 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -61927,6 +61998,9 @@
 		"set": "Loe",
 		"cost": 10,
 		"text": "하수인에게 +10/+10을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -64436,6 +64510,9 @@
 		"spellSchool": "NATURE",
 		"text": "하수인에게\n내 토템 하나당\n+1/+1을 부여합니다.",
 		"flavor": "골체와 다바나가 이번 연휴에 신상 대지의 토템을 선보입니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -65349,6 +65426,9 @@
 		"cost": 2,
 		"text": "하수인에게 +2/+2를 부여합니다. 대상이 야수면,\n카드를 뽑습니다.",
 		"flavor": "사실 촉수로만 봐서는 어느 고대 신이 내린 징표인지 구분하기가 어렵습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Efrem Palacios",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66028,6 +66108,9 @@
 		"spellSchool": "SHADOW",
 		"text": "하수인에게 +2/+6을 부여합니다.",
 		"flavor": "촉수에 휘감길 것을 알기에... 당신의 의지가 충만해진다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jesper Ejsing",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66700,7 +66783,8 @@
 		"text": "<b>전투의 함성:</b>\n바나나 2개를 내\n손으로 가져옵니다.",
 		"flavor": "아니요, 바나나 안 주셔도 됩니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Sam Nielson",
 		"relatedCardDbfIds": [
@@ -68524,6 +68608,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "내 하수인들에게 +3/+3과 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -69246,6 +69333,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "내 하수인들에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan"
 	},
 	{
@@ -69328,7 +69418,8 @@
 		"text": "<b>선택 -</b> 1/1 위습을 7마리 소환합니다.\n또는 내 하수인들에게 +2/+2를 부여합니다.",
 		"flavor": "사실 보통 위습이랑 다를 바가 없습니다. \"고대 신의\"라는 호칭이 몸값을 올려줘서 선택했다고 하는군요.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
@@ -71135,6 +71226,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +1/+2를 부여합니다.",
 		"flavor": "매년 열리는 서부 몰락지대 역도 대회에서는 천상의 힘 주문을 몰래 사용하다 적발되는 성기사들이 종종 있습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -71697,7 +71791,8 @@
 		"text": "<b>죽음의 메아리:</b>\n내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "고대 신의 피조물이 어떻게 귀여울 수 있냐고요? 멀록도 귀여울 수 있는 마당에 그게 무슨 문제입니까.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"audio2": {
@@ -74173,6 +74268,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "하수인에게 공격력을 +3 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matthew O'Connor",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -76560,7 +76658,8 @@
 		"health": 5,
 		"text": "[x]적 하수인이 죽을 때마다\n1/1 해골을 소환하고 내 다른\n하수인들에게 +1/+1을\n부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -80764,7 +80863,8 @@
 		"health": 3,
 		"text": "<b>전투의 함성:</b> 하수인에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & N. Thitinunthakorn",
 		"otherTags": [
@@ -81985,6 +82085,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+2를 부여합니다. 비용이 2인 무작위 하수인을 소환합니다.",
 		"flavor": "밀하우스 마나스톰이 왜 실버문에 있을까요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -87229,6 +87332,9 @@
 		"spellSchool": "SHADOW",
 		"text": "하수인에게 공격력을 +3 부여합니다. 대상이 악마면, 생명력도 +3 부여합니다.",
 		"flavor": "내 속을 부글부글 끓게 하는 게 뭔지 알아? 바로 혈폭풍 물약의 치솟는 가격이지!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Raven Mimura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -87264,6 +87370,9 @@
 		"cost": 1,
 		"text": "내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "조직의 일원들의 무릎에 유성 매직으로 새겨집니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Wayne Reynolds"
 	},
 	{
@@ -89049,7 +89158,8 @@
 		"health": 4,
 		"text": "<b>전투의 함성:</b> <b>우두머리</b>가 아닌 다른 모든 하수인에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -92886,7 +92996,8 @@
 		"health": 5,
 		"text": "<b>전투의 함성:</b> 하수인에게 +3/+3을 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -95714,6 +95825,9 @@
 		"spellSchool": "NATURE",
 		"text": "아군 하수인에게 +1/+1을 부여하고,\n그 하수인의 공격력만큼 방어도를 얻습니다.",
 		"flavor": "대지의 비늘을 만드는 방법은 간단합니다. 1단계: 흙바닥에 뒹구세요. 2단계: 마법!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -102718,7 +102832,8 @@
 		"health": 4,
 		"text": "<b>전투의 함성:</b> <b>우두머리</b>가 아닌 다른 모든 하수인에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -103292,6 +103407,9 @@
 		"cost": 5,
 		"text": "하수인에게 +2/+6과 <b>도발</b>을 부여합니다.\n그 하수인이 죽으면, 스테고돈을 소환합니다.",
 		"flavor": "기병보다 강한 게 뭐냐고요? 공룡기병이죠.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -110664,6 +110782,9 @@
 		"spellSchool": "FROST",
 		"text": "하수인에게 +3/+3을 부여하고 <b>빙결</b> 상태로 만듭니다.",
 		"flavor": "해독제를 발견하면 녹여는 드릴게!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -111837,7 +111958,8 @@
 		"text": "[x]<b>전투의 함성:</b> 아군\n하수인에게 공격력을\n+1 부여합니다.",
 		"flavor": "이건 제 룬검입니다. 세상엔 많은 룬검이 있지만 이것이야말로 제 룬검이죠.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -111980,7 +112102,8 @@
 		"text": "[x]<b>전투의 함성:</b>\n아군 하수인에게\n+1/+1을 부여합니다.",
 		"flavor": "무너진 그녀가 마침내 타락했습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -112448,7 +112571,8 @@
 		"text": "<b>전투의 함성:</b> 아군 하수인에게 +4/+4와 <b>도발</b>을 부여합니다.",
 		"flavor": "백골마인지 천골마인지는 중요하지 않습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -116020,6 +116144,7 @@
 		"mechanics": [
 			"CHOOSE_TWICE",
 			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR"
 		],
 		"artist": "Matt Dixon",
@@ -116051,6 +116176,9 @@
 		"set": "Lootapalooza",
 		"cost": 4,
 		"text": "내 하수인들에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -118638,7 +118766,10 @@
 		],
 		"set": "Icecrown",
 		"cost": 5,
-		"text": "<b>죽음의 메아리:</b>\n<b>모든</b> 하수인에게\n+2/+2를 부여합니다."
+		"text": "<b>죽음의 메아리:</b>\n<b>모든</b> 하수인에게\n+2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 43439,
@@ -120183,7 +120314,8 @@
 		"text": "[x]<b>전투의 함성:</b>\n양옆의 하수인들에게\n+2/+2를 부여합니다.",
 		"flavor": "하수인에게 먹이는 곰팡이 버섯을 힐끔 보니 갓이 빨갛고 흰 반점이 나 있더군요. 가만, 어디서 많이 보던 건데...",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"audio2": {
@@ -121893,6 +122025,9 @@
 		"cost": 4,
 		"spellSchool": "SHADOW",
 		"text": "내 하수인들에게 +2/+2와 <b>모면</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -124414,6 +124549,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게 +2/+2와\n<b>생명력 흡수</b>를\n부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124449,6 +124587,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게 +2/+2와\n<b>천상의 보호막</b>을\n부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ivan Fomin",
@@ -124499,6 +124638,9 @@
 		"cost": 3,
 		"spellSchool": "SHADOW",
 		"text": "하수인에게 +2/+2를 부여하고 그 하수인을 복사하여 1/1 하수인으로 소환합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -124520,6 +124662,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+2와 \"<b>죽음의 메아리:</b> 이 하수인을 내 손으로 다시 가져옴\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124556,6 +124701,9 @@
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게 +2/+2를\n부여합니다. 내 손에서\n추가 효과를 얻습니다.",
 		"flavor": "\"목 말라 죽을 것 같아.\"\n\"그럼 이거 마셔.\"\n(꿀꺽)\n\"켁! 이게 뭐야?!\"\n\"알면 널 줬겠니?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Dan Scott",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124753,7 +124901,8 @@
 		"durability": 2,
 		"text": "<b>전투의 함성:</b>\n내 하수인들에게 공격력을 +1 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec"
 	},
@@ -134711,7 +134860,8 @@
 		"text": "<b>잔상</b>, 하수인에게 +1/+2를 부여합니다.",
 		"flavor": "이상하게도 5번보다 많이 울린 적은 없습니다.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -136468,7 +136618,8 @@
 		"text": "[x]<b>죽음의 메아리:</b>\n내 하수인들에게 공격력을\n+1 부여합니다.",
 		"flavor": "그러게 길을 물으면서 가라고 했는데 말을 통 듣지 않는군요.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"audio2": {
@@ -137845,6 +137996,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "하수인에게 +3/+3을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -139209,6 +139363,9 @@
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +2/+2를 부여합니다. 대상이 정령이면, 무작위 정령을 내 손으로 가져옵니다.",
 		"flavor": "왜 대지만 차별하는진 모르겠네요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -139310,7 +139467,8 @@
 		"text": "내 영웅이 공격한 후에 내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "은장검의 가장 큰 장점은... 반짝인다는 거죠!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Nutchapol Thitinunthakorn"
 	},
@@ -140863,7 +141021,10 @@
 		],
 		"set": "Lootapalooza",
 		"cost": 2,
-		"text": "내 하수인들에게 +1/+1을 부여합니다."
+		"text": "내 하수인들에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 47320,
@@ -146572,7 +146733,8 @@
 		"text": "<b>지속 능력</b>\n내가 대포를 발사할 때마다 이번 턴에 내 하수인들에게 공격력을 +1 부여합니다.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"HERO_POWER": 47847
@@ -147498,6 +147660,9 @@
 		"cost": 3,
 		"text": "[x]하수인에게 +2/+2를\n부여합니다. +2/+2를\n부여하는 '더 많은 팔!'을\n내 손으로 가져옵니다.",
 		"flavor": "안아 줄 팔이 더 생겼군요!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -149780,7 +149945,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "<b>모든</b> 하수인에게 +1/+1을 부여합니다."
+		"text": "<b>모든</b> 하수인에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48314,
@@ -150723,6 +150891,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "[x]내 하수인들에게\n+2/+2와 <b>도발</b>을 부여합니다.\n이 카드를 강화한 후\n내 덱에 섞어 넣습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150744,6 +150915,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "[x]내 하수인들에게\n+1/+1과 <b>도발</b>을 부여합니다.\n이 카드를 강화한 후\n내 덱에 섞어 넣습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150767,6 +150941,7 @@
 		"cost": 2,
 		"text": "내 하수인들에게 +4/+4와 <b>도발</b>과 <b>천상의 보호막</b>을 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jason Kang",
@@ -154125,7 +154300,8 @@
 		"text": "[x]<b>선택 -</b> 내 다른 하수인들에게\n+1/+1을 부여합니다.\n또는 2/2 나무정령을\n둘 소환합니다.",
 		"flavor": "종족 특성인 약초채집을 마침내 활용할 수 있게 되었군요.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -155611,6 +155787,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "[x]내 하수인들에게\n+1/+1과 <b>생명력 흡수</b>를\n부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"referencedTags": [
 			"LIFESTEAL"
@@ -155768,6 +155947,9 @@
 		"cost": 2,
 		"text": "아군 하수인에게 +3/+3과 <b>속공</b>을 부여합니다. 턴이 끝나면 그 하수인은 죽습니다.",
 		"flavor": "\"하하! 속았지?! ...야, 괜찮아?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -156164,6 +156346,9 @@
 		"set": "Gilneas",
 		"cost": 4,
 		"text": "[x]하수인에게 내 전장에\n있는 하수인의 수만큼\n+2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156196,6 +156381,9 @@
 		"set": "Gilneas",
 		"cost": 1,
 		"text": "[x]하수인에게 +2/+2와\n\"<b>죽음의 메아리:</b> 신사의 모자를\n다른 무작위 아군 하수인에게\n줌\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156741,7 +156929,8 @@
 		"health": 1,
 		"text": "[x]<b>전투의 함성:</b> 이번 턴에\n하수인에게 공격력을\n+2 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156842,7 +157031,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "내 하수인들에게 공격력을 +1 부여합니다."
+		"text": "내 하수인들에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48873,
@@ -163426,7 +163618,8 @@
 		"text": "<b>연계:</b> 아군 하수인에게\n공격력을 +4 부여합니다.",
 		"flavor": "굳이 미쳐버릴 필요는 없지만, 그래야 편합니다.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -164815,6 +165008,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "[x]아군 하수인들에게\n+1/+1을 부여합니다.\n<b>토끼</b>에게는 +2/+2를\n부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"relatedCardDbfIds": [
 			49586
 		]
@@ -164869,6 +165065,9 @@
 		"cost": 6,
 		"faction": "NEUTRAL",
 		"text": "[x]내 다른 하수인들에게\n+1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -166327,6 +166526,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +2/+4와 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -166563,6 +166765,9 @@
 		"spellSchool": "SHADOW",
 		"text": "아군 하수인을 처치합니다.\n내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "\"다 좋은데 말이야, 자네만 없으면 좋겠군.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -167096,7 +167301,8 @@
 		"text": "<b>선택</b> - 하수인에게 +2/+4와 <b>도발</b>을 부여합니다. 또는 3/2 랩터를 2마리 소환합니다.",
 		"flavor": "징표의 로아인 로아의 징표입니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -170073,7 +170279,8 @@
 		"text": "<b>전투의 함성:</b>\n바나나 2개를 내\n손으로 가져옵니다.",
 		"flavor": "바나나 많아요! 드셔보세요!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -172825,6 +173032,9 @@
 		"set": "Boomsday",
 		"cost": 3,
 		"text": "[x]하수인에게\n+2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -174409,7 +174619,8 @@
 		"health": 2,
 		"text": "[x]<b>제단</b>, 내 다른 하수인들이\n<b>은신</b>을 얻습니다. <b>죽음의 메아리:</b>\n 내 하수인들에게 공격력을\n+2 부여합니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jason Kang",
 		"referencedTags": [
@@ -175879,7 +176090,8 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +1/+2와 \"내 턴이 끝날 때 이 하수인이 생명력을 모두 회복함\" 능력을 부여합니다.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -177856,7 +178068,8 @@
 		"cost": 4,
 		"text": "<b>뽑을 때 시전</b>\n내 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -178283,7 +178496,8 @@
 		"health": 5,
 		"text": "[x]내 영웅이 공격한 후에,\n내 하수인들에게 공격력을\n+2 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -179081,7 +179295,10 @@
 		"set": "Tb",
 		"cost": 1,
 		"spellSchool": "FIRE",
-		"text": "내 하수인들에게 +2/+2를 부여합니다."
+		"text": "내 하수인들에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 51531,
@@ -180489,7 +180706,8 @@
 		"text": "<b>이중 주문</b>\n내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "매우 깜찍한 축복입니다.",
 		"mechanics": [
-			"TWINSPELL"
+			"TWINSPELL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steven Prescott",
 		"audio2": {
@@ -192275,7 +192493,8 @@
 		"text": "<b>전투의 함성:</b> 아군 하수인에게 공격력 +1과 <b>속공</b>을 부여합니다.",
 		"mechanics": [
 			"BATTLECRY",
-			"EVILZUG"
+			"EVILZUG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
@@ -197325,6 +197544,9 @@
 		"set": "Troll",
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -199150,6 +199372,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "하수인에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -199180,6 +199405,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "이번 턴에 하수인에게 공격력을 +2 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -200481,6 +200709,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "아군 하수인에게 +1/+1과 <b>생명력 흡수</b>를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -204256,6 +204487,7 @@
 		"text": "[x]하수인에게 +4/+4와\n<b>천상의 보호막</b>과\n<b>도발</b>을 부여합니다.",
 		"flavor": "파라오가 전생에 안녕로봇이었을 수도 있겠군요.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Arthur Gimaldinov",
@@ -205265,6 +205497,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "내 하수인들에게 공격력을 +2 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi"
 	},
 	{
@@ -210128,7 +210363,10 @@
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "NATURE",
-		"text": "내 하수인들에게 +1/+1을 부여합니다."
+		"text": "내 하수인들에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54129,
@@ -213876,6 +214114,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "아군 하수인에게 +2/+2를 부여합니다. 그 하수인을 둘 복사하여 소환합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -216253,7 +216494,10 @@
 		"cost": 7,
 		"attack": 3,
 		"health": 3,
-		"text": "[x]<b>도발</b>, <b>격노:</b>\n내 다른 하수인들에게\n+2/+2를 부여합니다."
+		"text": "[x]<b>도발</b>, <b>격노:</b>\n내 다른 하수인들에게\n+2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54518,
@@ -219166,6 +219410,9 @@
 		"set": "Dalaran",
 		"cost": 1,
 		"text": "이번 모험 동안 아군 하수인 하나에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -220082,6 +220329,9 @@
 		"spellSchool": "NATURE",
 		"text": "내 하수인들에게 +2/+2와 <b>도발</b>을 부여합니다.",
 		"flavor": "온 누리에 발바닥을!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
 			"TAUNT"
@@ -221797,6 +222047,9 @@
 		"cost": 1,
 		"text": "[x]<b>부가 퀘스트:</b> 하수인을\n5회 소환해야 합니다.\n<b>보상:</b> 내 하수인들에게\n+1/+1을 부여합니다.",
 		"flavor": "\"...이 자리에서 그대를 탐험가 연맹의 견습생으로 임명하노라! 다음!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -222067,7 +222320,8 @@
 		"text": "내 하수인들에게 +1/+1을 부여합니다.\n<b>과부하:</b> (1)",
 		"flavor": "열기구를 부수려면 용이 얼마나 필요할까요? 하나, 둘 셋, 우지끈!",
 		"mechanics": [
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -223542,6 +223796,7 @@
 		"text": "하수인에게\n+1/+2를 부여합니다.\n내 손에 용족이 있으면,\n<b>천상의 보호막</b>도 부여합니다.",
 		"flavor": "울둠을 거쳐온 이후로 모두가 쓸 수 있게 되었습니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Anton Zemskov",
@@ -223722,6 +223977,7 @@
 		"text": "[x]하수인에게 공격력을\n+1 부여합니다.\n갈라크론드의 강림을\n<b>기원</b>합니다.",
 		"flavor": "\"갈라크론드, 3장 12절, '으르렁! 크아아! 크아아앙!' 이 지혜로운 말을 함께 되뇝시다.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Andrew Hou",
@@ -224070,7 +224326,8 @@
 		"health": 5,
 		"text": "<b>전투의 함성:</b> 아군 하수인에게 +4/+4와 <b>도발</b>을 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -225135,6 +225392,7 @@
 		"text": "갈라크론드의 강림을 <b>기원</b>합니다.\n내 하수인들에게 공격력을 +1 부여합니다.",
 		"flavor": "\"당신은 아군을 희생할 권리가 있습니다. 아군이 없다면, 대신 희생할 이를 지정해줄 것입니다.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Dave Allsop"
@@ -230377,7 +230635,8 @@
 		"faction": "NEUTRAL",
 		"text": "[x]하수인에게 공격력을\n+2 부여합니다.\n<b>연계:</b> 대신 공격력을\n+4 부여합니다.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -239954,6 +240213,9 @@
 		"cost": 3,
 		"text": "하수인에게 +2/+2를 부여합니다. 그 하수인이 토템이면, 복사하여 소환합니다.",
 		"flavor": "\"아아... 그건 제 잔상입니다만?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Daria Tuzova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -241773,6 +242035,7 @@
 		"text": "[x]하수인에게 +1/+1과\n\"<b>죽음의 메아리:</b> '지혜의 성서'\n주문을 내 손으로 가져옴\"\n능력을 부여합니다.",
 		"flavor": "최고의 지혜는 대물림되는 것이죠.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"artist": "Adam Byrne",
@@ -242110,6 +242373,9 @@
 		"spellSchool": "SHADOW",
 		"text": "하수인에게 +1/+2를 부여합니다. 그 하수인을 복사하여 소환합니다.",
 		"flavor": "아라코아가 새 친구를 사귀는 방법이라고 하네요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -242454,6 +242720,9 @@
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게 +2/+3과\n <b>생명력 흡수</b>를\n부여합니다.",
 		"flavor": "\"하수인, 힘을 원하는가? 원한다면... 주겠다! 생명력 흡수도 함께.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -243215,6 +243484,9 @@
 		"spellSchool": "NATURE",
 		"text": "[x]하수인에게 +1/+3과\n<b>도발</b>을 부여합니다.\n내 마나 수정이 7개 이상이면,\n비용이 (0)이 됩니다.",
 		"flavor": "\"어디 보자, 포자는 잘 지키고 있나?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -246690,7 +246962,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "내 하수인들에게 +1/+1을 부여합니다."
+		"text": "내 하수인들에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 57104,
@@ -258833,6 +259108,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+1을 부여합니다. 카드를 뽑습니다.",
 		"flavor": "아달의 수호자가 되는 것은 험난하지만 위대한 업적이라 할 수 있습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -261021,6 +261299,9 @@
 		"cost": 1,
 		"text": "하수인에게 +2/+2와 <b>주문 공격력 +2</b>를 부여합니다.",
 		"flavor": "카자쿠스와 재회하고 돌려받은 모자입니다. 둘은 부자가 되었...겠죠?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -262236,6 +262517,9 @@
 		"set": "Dragons",
 		"cost": 0,
 		"text": "내 다른 하수인들에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"hideStats": true
 	},
@@ -267427,6 +267711,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "다음 턴까지 아군 하수인에게 공격력을 +10 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -269981,6 +270268,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "아군 하수인을 내 모험 덱에서 제거합니다. 양옆의 하수인들에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -270122,7 +270412,8 @@
 		"health": 4,
 		"text": "<b>죽음의 메아리:</b>\n내 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 96772,
 		"premium": true,
@@ -274939,7 +275230,8 @@
 		"set": "Yod",
 		"text": "내 하수인들에게 +1/+1을 부여합니다. <i>(어디에 있든)</i>",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "SARIYA"
 	},
@@ -275130,7 +275422,8 @@
 		"text": "<b>지속 능력</b>\n아군 용족이 죽은 후에,\n모든 하수인에게 +1/+1을 부여합니다.",
 		"mechanics": [
 			"HIDE_STATS",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -290443,6 +290736,9 @@
 		"cost": 2,
 		"text": "하수인에게 +2/+2를 부여합니다. 이번 턴이 끝날 때, 그 하수인의 생명력을 모두 회복시킵니다.",
 		"flavor": "세계에서 인정받는 명문 강의를 듣기 위해 온 이들이 있는가 하면, 뷔페식 학식을 먹으러 온 이들도 있습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -290653,6 +290949,9 @@
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게\n+8/+8을 부여합니다.\n그 하수인은 이번 턴에\n영웅을 공격할 수 없습니다.",
 		"flavor": "성기사는 명예롭게 싸운다네! 그러니 이번 턴에 명치는 때리지 않을 것이네... 다음 턴에 두고 보세!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -292990,6 +293289,9 @@
 		"cost": 1,
 		"text": "하수인에게 +1/+1을\n부여합니다. 1/1 새끼 야수를\n소환합니다. 새끼 야수를\n내 손으로 가져옵니다.",
 		"flavor": "강력한 성능을 뽐내는 카드도 있지만, 애정을 담아 쓰는 카드들도 있답니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -300996,6 +301298,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+6을 부여합니다.",
 		"flavor": "마력 주입으로 전율하는 젊음을 느껴보세요!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -304575,7 +304880,10 @@
 		],
 		"set": "Black_temple",
 		"cost": 1,
-		"text": "초롱버섯을 처치하고\n내 하수인들에게\n+1/+1을 부여하고\n카드를 뽑습니다."
+		"text": "초롱버섯을 처치하고\n내 하수인들에게\n+1/+1을 부여하고\n카드를 뽑습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60244,
@@ -308974,6 +309282,9 @@
 		],
 		"set": "Battlegrounds",
 		"text": "아군 하수인을 없앱니다. 양옆의 하수인들에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -310533,7 +310844,10 @@
 		],
 		"set": "Yod",
 		"cost": 0,
-		"text": "내 하수인들에게 +2/+2를 부여합니다."
+		"text": "내 하수인들에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60549,
@@ -310859,7 +311173,8 @@
 		"health": 2,
 		"text": "[x]<b>전투의 함성:</b>\n아군 하수인에게\n+1/+2를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -321355,7 +321670,8 @@
 		"cost": 1,
 		"text": "내 하수인들에게 +1/+1을 부여합니다. <i>(어디에 있든)</i>",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -322197,7 +322513,8 @@
 		"mechanics": [
 			"AURA",
 			"HIDE_STATS",
-			"UNTOUCHABLE"
+			"UNTOUCHABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "MAR Studio",
 		"hideStats": true,
@@ -322278,7 +322595,8 @@
 		"set": "Battlegrounds",
 		"text": "<b>기선 제압:</b> <b>모든</b> 하수인에게\n영구히 공격력을 +2 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -325274,7 +325592,8 @@
 		"text": "<b>전투의 함성:</b>\n각 플레이어가 바나나 2개를 손으로 가져옵니다.",
 		"flavor": "혹시 철분이 부족하시다면 바나나를 흔들어주세요!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -325317,6 +325636,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -326272,6 +326594,9 @@
 		"spellSchool": "SHADOW",
 		"text": "비용이 가장 낮은 카드를 버립니다.\n내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "ASMR 방송을 해볼까 하는데, 주변에서 모두 뜯어말린다고 합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "E. Li & K. Turovec",
 		"audio2": {
 			"BASIC_play": {
@@ -328253,7 +328578,8 @@
 		"text": "[x]<b>전투의 함성:</b>\n양옆의 하수인들에게\n+1/+1을 부여합니다.",
 		"flavor": "생긴 건 공포스럽지만, 알고 보면 타고난 춤꾼입니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -329896,7 +330222,8 @@
 		"text": "하수인에게 공격력을 +2 부여합니다.\n<b>타락:</b> 내 무기에도 부여합니다.",
 		"flavor": "우리 머리를 순간가속하려면 과자라는 연료를 투입해야 합니다.",
 		"mechanics": [
-			"CORRUPT"
+			"CORRUPT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
@@ -330236,7 +330563,8 @@
 		"flavor": "\"얘 좀 떼 줘!\"",
 		"mechanics": [
 			"BATTLECRY",
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
@@ -330381,6 +330709,9 @@
 		"spellSchool": "NATURE",
 		"text": "2/2 나무정령을 둘 소환합니다.\n내 하수인들에게 +2/+1을 부여합니다.",
 		"flavor": "겨우 나무 하나도 제치지 못한다면 이 경주에 참가할 자격도 없습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -337101,7 +337432,8 @@
 		"text": "<b>광폭:</b> 내 다른 하수인들에게 +2/+2를 부여합니다.",
 		"flavor": "\"너같은 애송이가 가젯잔까지 가게 될 날이 올지도 모르지.\"",
 		"mechanics": [
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"battlegroundsPremiumDbfId": 71533,
@@ -337209,7 +337541,8 @@
 		"text": "[x]공격할 수 없습니다.\n상대편이 주문을 시전할\n때마다 내 하수인들에게\n+1/+1을 부여합니다.",
 		"flavor": "불모의 땅의 모든 채팅 내용은 수천 개의 두루마리에 기록되어 이 탑 아래에 보관되고 있습니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -339441,6 +339774,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +3/+5를 부여합니다. 내 손에 있는 주문 하나당 비용이 (1)씩 감소합니다.",
 		"flavor": "다이어트 할 때도 필요합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -341573,6 +341909,9 @@
 		"cost": 4,
 		"text": "내 하수인들에게 +1/+3을 부여합니다.",
 		"flavor": "4일 차: 내가 놈들과 다르다는 걸 슬슬 의심하는 것 같군.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -342588,6 +342927,9 @@
 		"cost": 3,
 		"text": "내 하수인들에게 +1/+1을 부여합니다. 내 멀록들에게 추가로 +1/+1을 부여합니다.",
 		"flavor": "\"아무도 멀록을 막을 순 없으셈 ㅋㅋ\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -343806,6 +344148,9 @@
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +2/+2를\n부여합니다. 그 하수인에게\n<b>도발</b> 능력이 있으면,\n그 카드를 복사하여\n내 손으로 가져옵니다.",
 		"flavor": "\"나도 거북이 모임에 끼워 줘!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Peter Stapleton",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -351320,6 +351665,9 @@
 		"rarity": "Rare",
 		"cost": 0,
 		"text": "[x]하수인에게 +1/+1과\n\"<b>죽음의 메아리:</b> 탐험가의\n모자를 내 손으로 가져옴\"\n능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -354225,7 +354573,8 @@
 		"cost": 0,
 		"text": "<b>전투의 함성: </b>내 다른 하수인들에게 +1/+1을 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Akkapoj T.",
 		"hideStats": true
@@ -355392,6 +355741,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게 +1/+1과\n\"<b>죽음의 메아리:</b> '지혜의 성서'\n주문을 내 손으로 가져옴\"\n능력을 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"otherTags": [
@@ -360649,7 +360999,8 @@
 		"text": "<b>선택</b> - 내 하수인들에게 공격력을 +1 부여합니다. 또는 2/2 나무정령을 소환합니다.",
 		"flavor": "\"흙을 메울 때 꾹꾹 눌러줘야 식물이 잘 자란다고요.\"",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jun Yan",
 		"otherTags": [
@@ -362058,6 +362409,9 @@
 		"cost": 4,
 		"text": "하수인에게 +4/+2와 <b>속공</b>을 부여합니다. 그 하수인이 죽으면, 코도를 소환합니다.",
 		"flavor": "항상 집 안으로 들어오려고 해 말썽인 녀석입니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -363703,6 +364057,9 @@
 		"cost": 7,
 		"text": "하수인에게 +4/+7과 <b>도발</b>을 부여합니다.\n그 하수인이 죽으면,\n엘레크를 소환합니다.",
 		"flavor": "행진하는 분홍 엘레크다!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "James Ryman",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -366453,6 +366810,9 @@
 		"cost": 2,
 		"text": "하수인에게 +1/+1과 <b>천상의 보호막</b>을 부여합니다. 그 하수인이 죽으면, 전투마를 소환합니다.",
 		"flavor": "호드는 카리엘이 애완동물을 일터에 데려올 수 있게 허락한 것을 뼈저리게 후회했습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
 			"TARGETS_MINION",
@@ -372911,7 +373271,8 @@
 		"flavor": "실상은 경비 일보다 길 안내를 더 많이 합니다.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -381560,6 +381921,9 @@
 		"cost": 3,
 		"text": "하수인에게 +1/+1을 부여합니다. 그 하수인이 죽으면, 끝없는 공포마를 소환합니다.",
 		"flavor": "공포마가 참 편리하다니까. 하나를 놓쳐도 다음 공포마가 바로바로 온다니까.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Gimaldinov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -382301,6 +382665,9 @@
 		"cost": 3,
 		"text": "하수인에게 +2/+2와 \"공격할 때 <b>면역</b> 상태가 됨\" 능력을 부여합니다.\n그 하수인이 죽으면, 산양을 소환합니다.",
 		"flavor": "타비쉬도 산양만 올라탔다 하면 성격이 돌변합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -383718,6 +384085,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "[x]하수인에게\n+2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -384064,7 +384434,8 @@
 		"cost": 0,
 		"text": "하수인에게 공격력을 +2 부여하고 공격력을 2배 증가시킵니다.",
 		"mechanics": [
-			"IS_DARKMOON_PRIZE"
+			"IS_DARKMOON_PRIZE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -386396,6 +386767,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "내 하수인들에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Junru Zhuo & Zhefei Hou"
 	},
 	{
@@ -386614,6 +386988,9 @@
 		"set": "Darkmoon_faire",
 		"faction": "NEUTRAL",
 		"text": "아군 하수인에게 공격력을 +3 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -386632,6 +387009,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "[x]아군 하수인을 처치합니다.\n아군 하수인들에게 \n+1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -388328,7 +388708,8 @@
 		"text": "<b>교환성</b>, 하수인에게 +2/+3을 부여합니다.\n내가 이 카드를 <b>교환</b>한 후에, 아군 하수인에게\n<b>속공</b>을 부여합니다.",
 		"flavor": "에드윈이 아끼는 소형견의 간식입니다.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -390232,7 +390613,8 @@
 		"text": "<b>지속 효과</b>\n아군 하수인이 죽을 때마다 양옆의 하수인들에게 공격력을 +1 부여합니다.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -391508,6 +391890,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "아군 하수인에게 +2/+2를 부여합니다. 그 하수인을 둘 복사하여 소환합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -394586,6 +394971,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "[x]내 하수인들에게\n+1/+1과 <b>생명력 흡수</b>를\n부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"LIFESTEAL"
 		]
@@ -394904,7 +395292,8 @@
 		"text": "[x]턴이 끝날 때, 아군 하수인에게\n+1/+1을 부여합니다.\n0번 반복합니다.\n<i>(매 턴마다 강화됩니다!)</i>",
 		"mechanics": [
 			"END_OF_TURN_TRIGGER",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 1
@@ -394975,6 +395364,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "[x]내 하수인들에게\n+1/+1과 <b>도발</b>을 부여합니다.\n이 카드를 강화한 후\n내 덱에 섞어 넣습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -394996,6 +395388,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "[x]내 하수인들에게\n+2/+2와 <b>도발</b>을 부여합니다.\n이 카드를 강화한 후\n내 덱에 섞어 넣습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -395017,6 +395412,7 @@
 		"cost": 3,
 		"text": "내 하수인들에게 +4/+4와 <b>도발</b>과 <b>천상의 보호막</b>을 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -396481,6 +396877,9 @@
 		"set": "Stormwind",
 		"cost": 1,
 		"text": "[x]하수인에게 공격력 +2와\n<b>은신</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -398952,6 +399351,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 2,
 		"text": "하수인에게 +2/+2를 부여합니다. 카드를 뽑습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -425551,6 +425953,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "<i>이제 원숭이 왕과 싸울 수 있습니다!</i>\n하수인에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -427536,7 +427941,8 @@
 		"cost": 0,
 		"text": "<b>전투의 함성: </b>내 다른 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -427554,7 +427960,8 @@
 		"cost": 0,
 		"text": "<b>전투의 함성: </b>내 다른 하수인들에게 +4/+4를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -429471,6 +429878,9 @@
 		"faction": "NEUTRAL",
 		"text": "이번 턴에 내 하수인들에게 공격력을 +3 부여합니다.",
 		"flavor": "우워오우아오어오우오우아우어오얽!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -430281,6 +430691,9 @@
 		"faction": "NEUTRAL",
 		"text": "하수인에게 공격력을 +3 부여합니다.",
 		"flavor": "\"이런 내가 힘까지 세지면 어떨 것 같아?\" - 토드 매클, 최근에 상향된 징벌 성기사",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -430425,6 +430838,9 @@
 		"faction": "NEUTRAL",
 		"text": "하수인에게 +4/+4를 부여합니다.",
 		"flavor": "여태까지 암살당한 왕이 몇 명인데, 정말 그들의 축복을 받고 싶으세요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -430621,6 +431037,9 @@
 		"faction": "NEUTRAL",
 		"text": "아군 하수인 하나에게 공격력 +2와 <b>돌진</b>을 부여합니다.",
 		"flavor": "다음 턴까지 안전하리라는 상대의 믿음을 박살냅니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -433326,7 +433745,8 @@
 		"text": "[x]<b>전투의 함성:</b>\n아군 하수인에게\n+1/+1을 부여합니다.",
 		"flavor": "비결이 뭐냐고요? 태양샘 에너지 드링크라고 하네요.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -437416,6 +437836,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +4/+4를 부여합니다.",
 		"flavor": "여태까지 암살당한 왕이 몇 명인데, 정말 그들의 축복을 받고 싶으세요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -438731,6 +439154,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+6을 부여합니다.",
 		"flavor": "마력 주입으로 전율하는 젊음을 느껴보세요!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -439394,7 +439820,8 @@
 		"text": "<b>선택 -</b> 내 하수인들에게 +1/+1을 부여합니다. 또는 3/2 표범을 소환합니다.",
 		"flavor": "표범을 만났을 땐 표범과 눈을 마주치지 마십시오. 아니, '계속 표범의 눈을 보십시오'였던가? 뭐 둘 중 하나였던 것 같습니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -439637,7 +440064,8 @@
 		"text": "<b>선택 -</b> 내 다른 하수인들에게 +2/+2를 부여합니다.\n또는 <b>도발</b> 능력이 있는\n2/2 나무정령을\n둘 소환합니다.",
 		"flavor": "반신반의하시나요? 네, 이 친구 반신반인 맞습니다. 그래서인지 반신욕을 싫어한다더군요.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -440716,7 +441144,8 @@
 		"text": "[x]하수인에게 공격력을\n+2 부여합니다.\n<b>연계:</b> 대신 공격력을\n+4 부여합니다.",
 		"flavor": "나는야 차가운 도적 남자.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -442456,7 +442885,8 @@
 		"text": "[x]<b>전투의 함성:</b> 이번 턴에\n하수인에게 공격력을\n+2 부여합니다.",
 		"flavor": "날 덱에 추가해라, 이 고문관 녀석아!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -443022,7 +443452,8 @@
 		"text": "[x]<b>전투의 함성:</b> 이번 턴에\n하수인에게 공격력을\n+2 부여합니다.",
 		"flavor": "검은무쇠 주괴의 수호자들입니다. 이 주괴가 필요한 자들에게는 참으로 귀찮은 존재가 아닐 수 없습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -443249,7 +443680,8 @@
 		"text": "<b>전투의 함성:</b> 양옆의 하수인들에게 +1/+1과 <b>도발</b>을 부여합니다.",
 		"flavor": "아르거스에도 수호자가 필요할까 싶으셨겠지만, 네. 보시다시피 필요한 것 같네요.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -447740,7 +448172,8 @@
 		"text": "[x]하수인에게 공격력을\n+2 부여합니다.\n<b>연계:</b> 대신 공격력을\n+4 부여합니다.",
 		"flavor": "나는야 차가운 도적 남자.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -448195,7 +448628,8 @@
 		"text": "[x]<b>전투의 함성:</b> 이번 턴에\n하수인에게 공격력을\n+2 부여합니다.",
 		"flavor": "날 덱에 추가해라, 이 고문관 녀석아!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -449794,7 +450228,8 @@
 		"text": "[x]<b>전투의 함성:</b> 이번 턴에\n하수인에게 공격력을\n+2 부여합니다.",
 		"flavor": "검은무쇠 주괴의 수호자들입니다. 이 주괴가 필요한 자들에게는 참으로 귀찮은 존재가 아닐 수 없습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -450692,7 +451127,8 @@
 		"text": "<b>전투의 함성:</b> 양옆의 하수인들에게 +1/+1과 <b>도발</b>을 부여합니다.",
 		"flavor": "아르거스에도 수호자가 필요할까 싶으셨겠지만, 네. 보시다시피 필요한 것 같네요.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -451756,7 +452192,8 @@
 		"text": "<b>선택 -</b> 하수인에게 공격력을 +4 부여합니다. 또는 생명력 +4와 <b>도발</b>을 부여합니다.",
 		"flavor": "드루이드들은 \"자연의 징표\"라고 합니다. 다른 사람들은 좀 씻고 다니라고 합니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -451829,7 +452266,8 @@
 		"text": "<b>선택 -</b> 내 하수인들에게 +1/+1을 부여합니다. 또는 3/2 표범을 소환합니다.",
 		"flavor": "표범을 만났을 땐 표범과 눈을 마주치지 마십시오. 아니, '계속 표범의 눈을 보십시오'였던가? 뭐 둘 중 하나였던 것 같습니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -453602,6 +454040,9 @@
 		"faction": "NEUTRAL",
 		"text": "아군 하수인에게 +4/+4를 부여합니다. 턴이 끝나면 그 하수인은 죽습니다. 처참하게.",
 		"flavor": "얼마나 처참하게 죽는지 차마 말로 표현할 수 없을 정도입니다. 너무 끔찍합니다! 아니, 끔찍 그 이상입니다. 그냥 상상하지 마십시오.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -457727,7 +458168,8 @@
 		"text": "<b>선택 -</b> 내 다른 하수인들에게 +2/+2를 부여합니다.\n또는 <b>도발</b> 능력이 있는\n2/2 나무정령을\n둘 소환합니다.",
 		"flavor": "반신반의하시나요? 네, 이 친구 반신반인 맞습니다. 그래서인지 반신욕을 싫어한다더군요.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -461283,7 +461725,8 @@
 		"cost": 0,
 		"text": "[x]<b>비밀:</b> 내 턴이 시작될\n때, 내 하수인들에게\n+1/+1을 부여합니다.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"SECRET"
@@ -463164,7 +463607,8 @@
 		"health": 8,
 		"text": "이 하수인에게 <b>혈석</b>을 낸 후에, 다음 턴까지 내 다른 하수인들에게 공격력을 +2 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 70189,
 		"referencedTags": [
@@ -463215,7 +463659,8 @@
 		"health": 16,
 		"text": "이 하수인에게 <b>혈석</b>을 낸 후에, 다음 턴까지 내 다른 하수인들에게 공격력을 +4 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 70188,
 		"premium": true,
@@ -464085,7 +464530,8 @@
 		"text": "[x]이 하수인은 피해를\n받을 때마다 아군\n하수인들에게 공격력을\n+1 부여합니다.",
 		"flavor": "헌혈을 한 적이 없고 앞으로도 할 계획이 없습니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"audio2": {
@@ -464936,6 +465382,9 @@
 		"cost": 3,
 		"text": "하수인에게 +2/+2를 부여한 후에, 내 야수들에게 +1/+1을 부여합니다.",
 		"flavor": "우리 모두 가슴 속에 야성이 뛰고 있습니다. 포세이큰만 빼고요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -465174,6 +465623,7 @@
 		"text": "하수인에게 +2/+1과 <b>천상의 보호막</b>을 부여합니다. 그 하수인은 이번 턴에만 <b>생명력 흡수</b>를 얻습니다.",
 		"flavor": "넌 못 지나간다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ursula Dorada",
@@ -467596,6 +468046,9 @@
 		"set": "Vanilla",
 		"cost": 0,
 		"text": "하수인에게 +5/+5를 부여하고, 내 다음 턴이 시작될 때 처치합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -475730,7 +476183,8 @@
 		"cost": 2,
 		"text": "내 악마들에게 공격력을 +1 부여합니다. <b>연계:</b> 내 모든 하수인에게 공격력을 +1 부여합니다.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -486132,6 +486586,9 @@
 		"cost": 2,
 		"text": "하수인에게 +1/+2와 <b>주문 공격력 +1</b>을 부여합니다. 그 하수인이 죽으면, 영혼 랩터를 소환합니다.",
 		"flavor": "브루칸은 자신의 영혼이 언제나 우리와 함께할 거라 말했었죠. 랩터들도 함께할 거란 말은 없었지만요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -486631,7 +487088,8 @@
 		"text": "<b>교환성</b>\n하수인에게 +2/+1과 <b>속공</b>을 부여합니다.",
 		"flavor": "출퇴근길에 자주 당해보셨죠?",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"otherTags": [
@@ -486724,7 +487182,8 @@
 		"text": "<b>교환성</b>\n하수인에게 +1/+1을 부여합니다. 적 하수인의 수만큼 반복합니다.",
 		"flavor": "이제 지혜의 반지와 힘의 반지를 찾아볼까요?",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
@@ -491172,6 +491631,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "내 하수인들에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -491297,7 +491759,10 @@
 		"set": "Vanilla",
 		"cost": 9,
 		"faction": "NEUTRAL",
-		"text": "내 다른 하수인들에게 +2/+2를 부여합니다."
+		"text": "내 다른 하수인들에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 71507,
@@ -491827,7 +492292,8 @@
 		"text": "[x]내 턴이 시작될 때, 아군\n하수인들에게 공격력을\n+2 부여합니다.\n<b>죽음의 메아리:</b> 전투에서\n나아갑니다.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -492283,6 +492749,9 @@
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +2/+2를 부여합니다. 대상이 정령이면, 무작위 정령을 내 손으로 가져옵니다.",
 		"flavor": "왜 대지만 차별하는진 모르겠네요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -506594,6 +507063,9 @@
 		"cost": 1,
 		"text": "하수인에게 +1/+2를 부여합니다. 내 손에 있을 때 나가를 냈으면, 뱀 가발을 내 손으로 가져옵니다.",
 		"flavor": "눈을 마주치면 봉제인형으로 변한다는 이야기가 전해집니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -507709,7 +508181,8 @@
 		"text": "[x]<b>광폭:</b> 내 다른 하수인들에게\n+2/+2를 부여합니다.\n<b>죽음의 메아리:</b> 2턴 동안\n<b>휴면</b> 상태가 됩니다.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"DORMANT"
@@ -520339,6 +520812,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "이번 턴에만 하수인에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -520480,6 +520956,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "이번 턴에만 하수인에게 +4/+4를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -521039,6 +521518,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "아군 하수인에게 +1/+1과 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -522534,6 +523016,7 @@
 		"text": "하수인에게 +4/+4와 <b>천상의 보호막</b>을 부여합니다.\n이번 게임에서 내가 신성 주문에 소모한 마나 하나당 비용이 (1)씩 감소합니다.",
 		"flavor": "마나를 던지고 기도하면 좋은 일이 생기지 않을까요?",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Grace Liu",
@@ -539512,7 +539995,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -539770,7 +540254,8 @@
 		"health": 9,
 		"text": "<b>전투의 함성:</b> 내 하수인들에게 +2/+2와 <b>생명력 흡수</b>를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"LIFESTEAL"
@@ -543490,7 +543975,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "내 하수인들에게 공격력을 +1 부여합니다."
+		"text": "내 하수인들에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74808,
@@ -543555,7 +544043,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "내 하수인들에게 공격력을 +1 부여합니다."
+		"text": "내 하수인들에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74812,
@@ -550054,7 +550545,8 @@
 		"text": "<b>전투의 함성:</b> 내 손에 있을 때 자연 주문을 시전했으면, 내 다른 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "진주의 어머니 안에 식물의 어머니가 있습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -555757,7 +556249,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -557032,6 +557525,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +4/+4와 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -557667,6 +558163,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "아군 하수인에게 +2/+2를 부여합니다. 그 하수인을 둘 복사하여 소환합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -582320,6 +582819,9 @@
 		"spellSchool": "HOLY",
 		"text": "[x]하수인에게 +2/+3과\n<b>생명력 흡수</b>를\n부여합니다.",
 		"flavor": "\"하수인, 힘을 원하는가? 원한다면... 주겠다! 생명력 흡수도 함께.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -592117,7 +592619,8 @@
 		"text": "아군 <b>도발</b> 하수인이 공격받을\n때마다 내 하수인들에게 영구히 +1/+1을 부여합니다.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77545,
 		"referencedTags": [
@@ -593004,7 +593507,8 @@
 		"text": "아군 <b>도발</b> 하수인이 공격받을\n때마다 내 하수인들에게 영구히 +2/+2를 부여합니다.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77502,
 		"premium": true,
@@ -593268,6 +593772,9 @@
 		"faction": "NEUTRAL",
 		"text": "이번 턴에 내 하수인들에게 공격력을 +3 부여합니다.",
 		"flavor": "우워오우아오어오우오우아우어오얽!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -601251,7 +601758,8 @@
 		"text": "[x]내 단계의 하수인을 소환한\n후에, 내 하수인들에게\n+1/+1을 부여합니다.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77858,
 		"audio2": {
@@ -601290,7 +601798,8 @@
 		"text": "[x]내 단계의 하수인을 소환한\n후에, 내 하수인들에게\n+2/+2를 부여합니다.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77857,
 		"premium": true,
@@ -606791,7 +607300,8 @@
 		"text": "아군 하수인들에게 +2/+2를 부여하거나\n적 하수인들에게 피해를 $2씩 주는 광선 5개를 무작위 하수인들에게 발사합니다.",
 		"flavor": "어떤 종소리인지 듣기만 해서는 구분할 수 없습니다.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -612434,6 +612944,9 @@
 		"spellSchool": "SHADOW",
 		"text": "내 하수인들에게 +1/+1과 <b>모면</b>을 부여합니다.",
 		"flavor": "마법을 막는 주문이라니. 나중에 마법을 막는 주문을 막는 마법이 나오진 않겠죠?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -614526,6 +615039,9 @@
 		"health": 3,
 		"text": "아군 하수인에게 공격력을 +2 부여합니다. 대상이 야수면, <b>속공</b>을 부여합니다.",
 		"flavor": "개는 잘못이 없습니다. 누가 어떻게 훈련시키느냐에 따라 달라지죠.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -621230,6 +621746,9 @@
 		"health": 2,
 		"text": "아군 하수인에게 +1/+1을 부여합니다. 내 임프의 수만큼 반복합니다.",
 		"flavor": "시험이 있든 없든 끔찍한 곳입니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -630103,6 +630622,9 @@
 		"spellSchool": "HOLY",
 		"text": "아군 하수인에게 +2/+3과 \"상대편의 턴에 <b>모면</b> 상태가 됨\" 능력을 부여합니다.",
 		"flavor": "양심에 따라 숨김과 보탬이 없이 버프 그대로를 주고 만일 제대로 주지 않으면 위증의 벌을 받기로 맹세합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -639976,6 +640498,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "아군 해적이 공격할 때마다 모든 아군 하수인에게 +2/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -650263,7 +650788,8 @@
 		"text": "내 하수인들에게 공격력을 +1 부여합니다. <b>시체</b>를 5개 소모해 대신 공격력을 +3 부여합니다.",
 		"flavor": "서 있을 뿐입니다... 매우 위협적으로.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -651536,7 +652062,8 @@
 		"text": "<b>주문제작:</b> 다음 턴까지 하수인에게 공격력을 +2 부여합니다.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 80757,
 		"audio2": {
@@ -652661,7 +653188,8 @@
 		"text": "<b>주문제작:</b> 다음 턴까지 하수인에게 공격력을 +4 부여합니다.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 80738,
 		"premium": true,
@@ -664131,6 +664659,7 @@
 		"cost": 2,
 		"text": "하수인에게 +1/+1을 부여하고, <b>속공</b>, <b>독성</b>, <b>도발</b>, <b>질풍</b>,\n<b>천상의 보호막</b>, 또는 <b>은신</b>을 <i>무작위</i>로 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -665332,6 +665861,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "하수인에게 +3/+3을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -668608,6 +669140,9 @@
 		"health": 3,
 		"text": "하수인에게 +2/+1을 부여하고 카드를 뽑습니다.",
 		"flavor": "오늘도 정의로운 영혼이 되게 해 주세요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -687125,6 +687660,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "다음 턴까지 하수인에게 공격력을 +2 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsPremiumDbfId": 83919,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -687145,6 +687683,9 @@
 		"spellSchool": "SPELLCRAFT",
 		"techLevel": 1,
 		"text": "다음 턴까지 하수인에게 공격력을 +4 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsNormalDbfId": 83914,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -697219,6 +697760,9 @@
 		"spellSchool": "FIRE",
 		"text": "하수인에게 +1/+1을 부여합니다. 피해를 받은 아군 캐릭터의 수만큼 반복합니다.",
 		"flavor": "상처에 직접 열을 가하세요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -699854,6 +700398,7 @@
 		"text": "아군 하수인에게 공격력을 +3 부여하고 이번 턴에 내 영웅에게 공격력을 +2 부여합니다.",
 		"flavor": "크웰... 아니, 쿠웰... 크엘... 에잇, 도시를 위하여!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_HERO_ATTACK"
 		],
 		"artist": "Caroline Gariba",
@@ -700008,7 +700553,8 @@
 		"text": "내 영웅이 공격한 후에,\n내 하수인들에게 +1/+1을 부여합니다.\n<i>(어디에 있든)</i>",
 		"flavor": "모두에게 꿈과 희망을 쏴 줍니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -701162,6 +701708,7 @@
 		"flavor": "피는 잘 멎죠?",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -708972,6 +709519,9 @@
 		"cost": 2,
 		"text": "하수인에게 +2/+2와 <b>주문 공격력 +2</b>를 부여합니다.",
 		"flavor": "카자쿠스와 재회하고 돌려받은 모자입니다. 둘은 부자가 되었...겠죠?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -712130,7 +712680,10 @@
 		],
 		"set": "Tb",
 		"cost": 2,
-		"text": "내 대포들을 발사합니다!\n내 하수인들에게 공격력을 +1 부여합니다."
+		"text": "내 대포들을 발사합니다!\n내 하수인들에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 85348,
@@ -720597,7 +721150,8 @@
 		"text": "[x]<b>전투의 함성:</b> 내 다른\n하수인들에게 \"<b>죽음의 메아리:</b>\n내 하수인들에게 +1/+1을\n부여함\" 능력을 부여합니다.",
 		"flavor": "여름엔 안 덥길, 상대는 봇이길, 월요일 아니길.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"referencedTags": [
@@ -722208,6 +722762,9 @@
 		"spellSchool": "NATURE",
 		"text": "아군 하수인에게 +1/+1을 부여하고,\n그 하수인의 공격력만큼 방어도를 얻습니다.",
 		"flavor": "대지의 비늘을 만드는 방법은 간단합니다. 1단계: 흙바닥에 뒹구세요. 2단계: 마법!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -783425,6 +783982,7 @@
 		"health": 4,
 		"text": "[x]<b>선택 - </b>내 하수인들에게\n+1/+2를 줍니다. 또는\n방어도를 +12 얻습니다.\n또는 암흑 주문을\n<b>발견</b>합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR",
 			"GENERATES_SPELL",
 			"GENERATES_SHADOW_SPELL"
@@ -785405,6 +785963,9 @@
 		"attack": 1,
 		"health": 1,
 		"text": "하수인으로 내거나 하수인에게 +1/+1을 부여합니다.\n<i>\"그거 먹을 거야? 아니,\n내 반려동물이야.\"</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -805488,7 +806049,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>기선 제압:</b>\n내 하수인들에게 +12/+12를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -808899,7 +809461,8 @@
 		"cost": 2,
 		"text": "[x]아군 하수인에게\n+3/+3을 부여합니다.\n내 턴이 끝날 때, 그\n하수인은 죽습니다.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -808925,6 +809488,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "[x]아군 <b>전설</b> 하수인이 공격할\n때마다 모든 아군 하수인에게\n+2/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -817964,6 +818530,9 @@
 		"cost": 1,
 		"text": "하수인에게 +1/+2를 부여합니다. 내 손에 있을 때 나가를 냈으면, 뱀 가발을 내 손으로 가져옵니다.",
 		"flavor": "눈을 마주치면 봉제인형으로 변한다는 이야기가 전해집니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -826095,7 +826664,8 @@
 		"text": "[x]<b>선택 -</b> 2/2 나무정령을\n다섯 소환합니다. 또는\n내 하수인들에게 +2/+4와\n<b>도발</b>을 부여합니다.",
 		"flavor": "주위의 꽃들이 얼마나 잘 자랐는지를 보면 드럼 실력을 가늠할 수 있습니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "BOSi Studio",
 		"otherTags": [
@@ -841305,7 +841875,8 @@
 		"health": 9,
 		"text": "[x]아군 하수인이 <b>환생</b>한 후에,\n내 하수인들에게 영구히\n+1/+3을 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 95277,
 		"referencedTags": [
@@ -841357,7 +841928,8 @@
 		"health": 18,
 		"text": "[x]아군 하수인이 <b>환생</b>한 후에,\n내 하수인들에게 영구히\n+2/+6을 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 95276,
 		"premium": true,
@@ -844018,7 +844590,8 @@
 		"text": "내 턴이 끝날 때,\n다른 아군 종족 하나당\n내 하수인들에게 +1/+1을 부여합니다.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -844115,7 +844688,8 @@
 		"text": "[x]<b>전투의 함성:</b> 아군\n하수인에게 공격력을\n+1 부여합니다.",
 		"flavor": "이건 제 룬검입니다. 세상엔 많은 룬검이 있지만 이것이야말로 제 룬검이죠.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -845044,7 +845618,8 @@
 		"text": "<b>전투의 함성:</b> 아군 하수인에게 +4/+4와 <b>도발</b>을 부여합니다.",
 		"flavor": "백골마인지 천골마인지는 중요하지 않습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -845568,6 +846143,9 @@
 		"spellSchool": "FROST",
 		"text": "하수인에게 +3/+3을 부여하고 <b>빙결</b> 상태로 만듭니다.",
 		"flavor": "해독제를 발견하면 녹여는 드릴게!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -846625,7 +847203,8 @@
 		"text": "[x]<b>전투의 함성:</b>\n아군 하수인에게\n+1/+1을 부여합니다.",
 		"flavor": "무너진 그녀가 마침내 타락했습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -858672,7 +859251,8 @@
 		"flavor": "이들의 합주 실력은 부러움의 대상입니다.",
 		"mechanics": [
 			"OVERLOAD",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -866050,7 +866630,8 @@
 		"text": "<b>죽음의 메아리:</b>\n내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "고대 신의 피조물이 어떻게 귀여울 수 있냐고요? 멀록도 귀여울 수 있는 마당에 그게 무슨 문제입니까.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"battlegroundsPremiumDbfId": 58168,
@@ -869883,6 +870464,9 @@
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다.\n<i>(바나나 3개 남음!)</i>",
 		"flavor": "이 카드에 바나나 안 바나나?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -869966,7 +870550,8 @@
 		"flavor": "고독하고 외로운 늑대의 아이콘입니다.",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Rafael Zanchetin",
 		"availableAsDiamond": true,
@@ -870216,7 +870801,8 @@
 		"text": "내가 이 하수인보다 공격력이 높은 하수인을 소환한 후에,\n모든 아군 하수인에게 공격력을 +1 부여합니다.",
 		"flavor": "\"오, 저기 봐! 신화야!\"",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Arthur Bozonnet",
 		"audio2": {
@@ -870272,6 +870858,9 @@
 		"cost": 2,
 		"text": "하수인에게 공격력 +2와 \"초과한 피해량만큼 적 영웅에게 피해를 줌\" 능력을 부여합니다.",
 		"flavor": "뛰는 놈 위에 나는 놈 있고, 나보다 큰 놈은 어디에나 있습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -875893,6 +876482,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "내 하수인들에게 +2/+4와 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"referencedTags": [
 			"TAUNT"
@@ -876826,6 +877418,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다.\n<i>(바나나 2개 남음!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -876849,6 +877444,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다.\n<i>(바나나 1개 남음!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -879210,7 +879808,8 @@
 		"health": 7,
 		"text": "내가 전투 중에 하수인을 소환한 후에, 내 하수인들에게 공격력을 +3 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 97556,
 		"audio2": {
@@ -879259,7 +879858,8 @@
 		"health": 14,
 		"text": "내가 전투 중에 하수인을 소환한 후에, 내 하수인들에게 공격력을 +6 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 97555,
 		"premium": true,
@@ -881793,6 +882393,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "하수인에게 +5/+5와 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881826,6 +882429,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "하수인에게 +5/+5와 <b>질풍</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881847,6 +882453,7 @@
 		"cost": 0,
 		"text": "하수인에게 +5/+5와 <b>천상의 보호막</b>을 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -881870,6 +882477,7 @@
 		"cost": 0,
 		"text": "하수인에게 +5/+5와 <b>환생</b>을 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"otherTags": [
@@ -882425,6 +883033,9 @@
 		"set": "Titans",
 		"cost": 1,
 		"text": "아군 하수인에게 공격력 +3을 부여합니다. 내 다음 턴까지 그 하수인이 <b>은신</b>을 얻습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -891150,7 +891761,8 @@
 		"cost": 0,
 		"text": "[x]내 다른 하수인들에게\n+2/+2를 부여합니다.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vika Yarova",
 		"hideStats": true
@@ -892713,6 +893325,9 @@
 		"spellSchool": "NATURE",
 		"text": "내 하수인들에게 +2/+2를 부여합니다. 이번 게임에서 내가 소환한 나무정령 하나당 비용이 (1)씩 감소합니다.",
 		"flavor": "이걸 8 마나 카드라고 단정짓는 건 나무만 보고 숲을 보지 못하는 것입니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"audio2": {
 			"BASIC_play": {
@@ -892863,6 +893478,9 @@
 		"spellSchool": "SHADOW",
 		"text": "내 다음 턴까지 아군 하수인에게 +3/+3을 부여합니다.",
 		"flavor": "그 후에는 끔찍한 모습으로 살아갑니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Grafit Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -896511,7 +897129,8 @@
 		"text": "<b>선택 -</b> 아군 하수인에게 공격력 +2와 <b>속공</b>을 부여합니다. 또는 생명력 +2와 <b>생명력 흡수</b>를 부여합니다.",
 		"flavor": "확실히 입덕하고 내 인생이 달라졌다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -896563,6 +897182,9 @@
 		"set": "Audiopocalypse",
 		"cost": 2,
 		"text": "아군 하수인에게 공격력 +2와\n<b>속공</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -908587,7 +909209,8 @@
 		"text": "<b>죽음의 메아리:</b> 내 하수인들에게 공격력을 +1 부여합니다.",
 		"flavor": "그러게 길을 물으면서 가라고 했는데 말을 통 듣지 않는군요.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"battlegroundsPutridicePool1": true,
@@ -908961,7 +909584,8 @@
 		"text": "<b>전투의 함성:</b> 아군 하수인에게 +4/+4와 <b>도발</b>을 부여합니다.",
 		"flavor": "백골마인지 천골마인지는 중요하지 않습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"otherTags": [
@@ -910484,7 +911108,8 @@
 		"text": "<b>전투의 함성:</b> 아군 하수인에게 공격력을 +1 부여합니다.",
 		"flavor": "이건 제 룬검입니다. 세상엔 많은 룬검이 있지만 이것이야말로 제 룬검이죠.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"battlegroundsPutridicePool2": true,
@@ -910590,7 +911215,8 @@
 		"text": "<b>전투의 함성:</b>\n아군 하수인에게\n+1/+1을 부여합니다.",
 		"flavor": "무너진 그녀가 마침내 타락했습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"battlegroundsPutridicePool2": true,
@@ -914425,6 +915051,9 @@
 		"cost": 4,
 		"text": "하수인에게 +3/+3과 무작위 <b>추가 효과</b>를 부여합니다. 그 하수인이 죽으면, 카멜레온을 소환합니다.",
 		"flavor": "탈것이 어디 있어요? 아무것도 안 보이는데요...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -915603,6 +916232,9 @@
 		"cost": 2,
 		"text": "하수인에게\n+2/+3을 부여합니다.\n그 하수인에게 종족이\n있으면, 그 종족을 뽑습니다.",
 		"flavor": "전형적인 나이차 많이 나는 형제자매 사이입니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917727,6 +918359,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 공격력을 +3 부여합니다.",
 		"flavor": "\"이런 내가 힘까지 세지면 어떨 것 같아?\" - 토드 매클, 최근에 상향된 징벌 성기사",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917921,7 +918556,8 @@
 		"text": "<b>잔상</b>, 하수인에게 +1/+2를 부여합니다.",
 		"flavor": "이상하게도 5번보다 많이 울린 적은 없습니다.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -918043,6 +918679,7 @@
 		"text": "하수인에게 공격력 +3과 <b>천상의 보호막</b>을 부여합니다.",
 		"flavor": "용사의 문장은 정말 수려합니다. 문법도 완벽하고요.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -918132,6 +918769,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +4/+4를 부여합니다.",
 		"flavor": "여태까지 암살당한 왕이 몇 명인데, 정말 그들의 축복을 받고 싶으세요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -919373,7 +920013,8 @@
 		"health": 5,
 		"text": "내가 정령을 낸 후에, 내 하수인들에게 공격력을 +2 부여합니다. <i>(다음 턴에 생명력으로 바뀝니다!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsPremiumDbfId": 100721,
@@ -919517,7 +920158,8 @@
 		"health": 10,
 		"text": "내가 정령을 낸 후에, 내 하수인들에게 공격력을 +4 부여합니다. <i>(다음 턴에 생명력으로 바뀝니다!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsNormalDbfId": 100718,
@@ -920189,6 +920831,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +1/+2를 부여합니다.",
 		"flavor": "매년 열리는 서부 몰락지대 역도 대회에서는 천상의 힘 주문을 몰래 사용하다 적발되는 성기사들이 종종 있습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -920919,6 +921564,9 @@
 		"spellSchool": "SHADOW",
 		"text": "내 하수인들에게 +1/+1과 <b>모면</b>을 부여합니다.",
 		"flavor": "마법을 막는 주문이라니. 나중에 마법을 막는 주문을 막는 마법이 나오진 않겠죠?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -921249,7 +921897,8 @@
 		"text": "내 하수인들에게 공격력을 +1 부여합니다. <b>시체</b>를 5개 소모해 대신 공격력을 +3 부여합니다.",
 		"flavor": "서 있을 뿐입니다... 매우 위협적으로.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -926316,7 +926965,8 @@
 		"text": "아군 하수인에게 +2/+2을 부여합니다. 다른 <b>모든</b> 하수인에게 그 하수인의 공격력만큼 피해를 줍니다.",
 		"flavor": "일명 승자독식의 힘이죠.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -926741,6 +927391,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "하수인에게 공격력을 +3 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -926761,6 +927414,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +4/+4를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -930567,7 +931223,8 @@
 		"health": 8,
 		"text": "내가 {0}단계 하수인을 낸 후에, 이 능력을 다음 단계로 진행하고 내 하수인들에게 +1/+2를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -930629,7 +931286,8 @@
 		"health": 16,
 		"text": "내가 {0}단계 하수인을 낸 후에, 이 능력을 다음 단계로 진행하고 내 하수인들에게 +2/+4를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -932604,7 +933262,8 @@
 		"text": "[x]이미 보유 중인 하수인을\n얻을 때마다 내 하수인들에게\n+2/+2를 부여합니다.",
 		"mechanics": [
 			"BG_SOLO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 101564,
 		"audio2": {
@@ -932694,7 +933353,8 @@
 		"health": 10,
 		"text": "[x]이미 보유 중인 하수인을\n얻을 때마다 내 하수인들에게\n+4/+4를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 101562,
 		"premium": true,
@@ -950103,7 +950763,8 @@
 		"text": "<b>교환성</b>, 하수인에게 +2/+3을 부여합니다.\n내가 이 카드를 <b>교환</b>한 후에, 아군 하수인에게\n<b>속공</b>을 부여합니다.",
 		"flavor": "에드윈이 아끼는 소형견의 간식입니다.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -950326,6 +950987,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+1을 부여합니다. 카드를 뽑습니다.",
 		"flavor": "아달의 수호자가 되는 것은 험난하지만 위대한 업적이라 할 수 있습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -955410,6 +956074,9 @@
 		"cost": 1,
 		"text": "[x]하수인에게 +1/+1과\n\"<b>죽음의 메아리:</b> 탐험가의\n모자를 얻음\"\n능력을 부여합니다.",
 		"flavor": "해리슨 존스는 탐험가 연맹 모험에 등장하지 못했습니다. 하지만 그의 모자는 등장하게 되었죠.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -964400,7 +965067,8 @@
 		"text": "[x]하수인에게 공격력을\n+2 부여합니다.\n<b>연계:</b> 대신 공격력을\n+4 부여합니다.",
 		"flavor": "나는야 차가운 도적 남자.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
@@ -966522,7 +967190,8 @@
 		"cost": 4,
 		"text": "<b>뽑을 때 시전</b>\n내 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -967185,6 +967854,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+2를 부여합니다. 비용이 2인 무작위 하수인을 소환합니다.",
 		"flavor": "밀하우스 마나스톰이 왜 실버문에 있을까요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -967981,7 +968653,8 @@
 		"text": "<b>격려:</b> 내 다른 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "고상한 시대에 어울리는 우아한 고릴라입니다.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -976133,7 +976806,8 @@
 		"health": 2,
 		"text": "<b>전투의 함성:</b> 내 전장에\n있는 종족 하나당\n하수인에게 +1/+1을 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103669,
@@ -976174,7 +976848,8 @@
 		"health": 4,
 		"text": "<b>전투의 함성:</b> 내 전장에\n있는 종족 하나당\n하수인에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103668,
@@ -984816,6 +985491,7 @@
 		"faction": "NEUTRAL",
 		"text": "아군 하수인에게 +1/+1과 <b>천상의 보호막</b>을 부여합니다.\n(무대에 올라라로 바뀝니다.)",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -987538,7 +988214,8 @@
 		"cost": 1,
 		"text": "아군 하수인에게 +2/+2를 부여합니다. 무작위 적 하수인에게 피해를 $2 줍니다.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
@@ -999126,7 +999803,8 @@
 		"text": "<b>환생</b>, <b>죽음의 메아리:</b>\n내 하수인들에게 +1/+1을 부여합니다.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 105443,
 		"otherTags": [
@@ -999207,7 +999885,8 @@
 		"text": "<b>환생</b>, <b>죽음의 메아리:</b>\n내 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 105440,
 		"otherTags": [
@@ -1003027,6 +1003706,9 @@
 		"cost": 3,
 		"text": "[x]모든 아군 하수인에게\n+2/+1을 부여합니다.\n<i>(공격력 +2/생명력 +1)</i>",
 		"flavor": "서 있을 뿐입니다... 매우 위협적으로.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Thomas Tenery"
 	},
 	{
@@ -1003579,6 +1004261,9 @@
 		"cost": 4,
 		"text": "<b>천상의 보호막</b>과 <b>도발</b> 능력이 있는 1/2 기계를 소환합니다. 내 하수인들에게 +1/+2를 부여합니다.",
 		"flavor": "할인한 만큼 경제 보복 한 거야. 경제 보복!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1004113,6 +1004798,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "하수인에게 +1/+1과 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1009941,7 +1010629,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "내 하수인들에게 공격력을 +1 부여합니다."
+		"text": "내 하수인들에게 공격력을 +1 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106442,
@@ -1010070,7 +1010761,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "내 하수인들에게 공격력을 +2 부여합니다."
+		"text": "내 하수인들에게 공격력을 +2 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106449,
@@ -1010162,6 +1010856,9 @@
 		"cost": 5,
 		"health": 8,
 		"text": "[x]아군 하수인에게\n공격력 +3와 <b>속공</b>을\n부여합니다. 다시\n하수인으로 바뀝니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1011236,7 +1011933,8 @@
 		"text": "<b>전투의 함성:</b> 하수인에게 +3/+3을 부여하고 <b>빙결</b> 상태로 만듭니다.",
 		"flavor": "예약하기가 진짜 어렵습니다. 항상 고객들에게 쌀쌀맞기 때문이죠.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mike Sass",
 		"otherTags": [
@@ -1011592,6 +1012290,9 @@
 		"set": "Perils_in_paradise",
 		"cost": 1,
 		"text": "하수인에게 +1/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Caroline Gariba",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1014291,7 +1014992,8 @@
 		"health": 7,
 		"text": "아군 해적이 공격할 때마다 모든 아군 하수인에게 +3/+1을 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 106854,
 		"audio2": {
@@ -1014353,7 +1015055,8 @@
 		"health": 14,
 		"text": "아군 해적이 공격할 때마다 모든 아군 하수인에게 +6/+2를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 106852,
 		"premium": true,
@@ -1025686,6 +1026389,7 @@
 		"flavor": "기념품은 대부분 진부하고 영혼 없는 것으로 치부되죠. 하지만 이건 아닙니다!",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Alex Stone",
@@ -1025877,7 +1026581,8 @@
 		"flavor": "그 '사고'가 있기 전까지는 파도 풀 물보라라고 불렸습니다.",
 		"mechanics": [
 			"BATTLECRY",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"audio2": {
@@ -1026699,7 +1027404,8 @@
 		"spellSchool": "TAVERN",
 		"text": "[x] 내 하수인들에게 공격력을\n+2 부여합니다.\n<i>(<b>전달</b>된 후에, 공격력이\n+2 강화됩니다!)</i>",
 		"mechanics": [
-			"BG_DUO_EXCLUSIVE"
+			"BG_DUO_EXCLUSIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1043348,7 +1044054,8 @@
 		"flavor": "디르드라는 녹색 에너지의 중요성을 믿습니다.",
 		"mechanics": [
 			"STARSHIP_PIECE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vlad Botos",
 		"availableAsSignature": true,
@@ -1047563,7 +1048270,8 @@
 		"health": 11,
 		"text": "내가 전투 중에 하수인을 소환한 후에, 내 하수인들에게 공격력을 +4 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 110667,
 		"audio2": {
@@ -1047604,7 +1048312,8 @@
 		"health": 22,
 		"text": "내가 전투 중에 하수인을 소환한 후에, 내 하수인들에게 공격력을 +8 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 110666,
 		"premium": true,
@@ -1053676,7 +1054385,8 @@
 		"flavor": "필터로 정수한 물이 영혼을 제대로 정화해 줍니다.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"audio2": {
@@ -1054101,6 +1054811,9 @@
 		"cost": 4,
 		"text": "[x]바나나 8개를 내 손으로\n가져옵니다. 가져오지 못한\n바나나는 전장에 있는 아군\n하수인들에게 무작위로\n먹입니다.",
 		"flavor": "아침에 3개, 저녁에 4개 주면 될까요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"audio2": {
 			"BASIC_play": {
@@ -1057715,6 +1058428,7 @@
 		"text": "하수인에게 +1/+1과 <b>천상의 보호막</b>을 부여합니다. 내가 이번 턴에 옆의 카드를 냈다면, 비용이 (0)이 됩니다.",
 		"flavor": "신도! - 도서관! - 관광! - 광륜! - ...",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Vika Yarova",
@@ -1061273,7 +1061987,8 @@
 		"text": "<b>잔상</b>, 하수인에게 +1/+2와 <b>속공</b>을 부여합니다.",
 		"flavor": "속도... 내가 곧 속도다.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -1061547,6 +1062262,9 @@
 		"spellSchool": "FEL",
 		"text": "[x]하수인에게 +3/+3을\n부여합니다. 그 하수인이\n악마면 내 다음 악마의\n비용이 (2) 감소합니다.",
 		"flavor": "아키몬드는 그게 \"더 멋지다\"면서 굳이 이것을 전략이 아닌 책략이라고 부릅니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1068593,6 +1069311,9 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+2를 부여합니다. 비용이 2인 무작위 하수인을 소환합니다.",
 		"flavor": "밀하우스 마나스톰이 왜 실버문에 있을까요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -1068701,6 +1069422,9 @@
 		"cost": 5,
 		"text": "하수인에게 +2/+6과 <b>도발</b>을 부여합니다.\n그 하수인이 죽으면, 스테고돈을 소환합니다.",
 		"flavor": "기병보다 강한 게 뭐냐고요? 공룡기병이죠.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -1069607,7 +1070331,8 @@
 		"flavor": "덱에 두 개만 가지고 있을 수 있습니다. 드레나이가 탈출정이 더 필요할 정도로 다급한 상황에 처할 일은 절대 없을 거라고 <i>확신</i>하기 때문이죠!",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Timur Shevtsov",
 		"audio2": {
@@ -1070026,6 +1070751,9 @@
 		"spellSchool": "SHADOW",
 		"text": "아군 하수인에게 +4/+4를 부여합니다. 턴이 끝나면 그 하수인은 죽습니다. 처참하게.",
 		"flavor": "얼마나 처참하게 죽는지 차마 말로 표현할 수 없을 정도입니다. 너무 끔찍합니다! 아니, 끔찍 그 이상입니다. 그냥 상상하지 마십시오.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -1073283,7 +1074011,8 @@
 		"text": "하수인에게 +3/+3을 부여합니다. 이 주문의 비용이 (0)이면 내 턴이 끝날 때\n이 주문을 내 손으로 다시 가져옵니다.",
 		"flavor": "신성한 문헌이여!",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1075495,7 +1076224,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "[x]<b>기선 제압:</b> 내 하수인들에게\n+2/+2를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1075909,6 +1076639,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +4/+4와 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -1076330,6 +1077063,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "아군 하수인에게 +2/+2를 부여합니다. 그 하수인을 둘 복사하여 소환합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -1113186,7 +1113922,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "내가 전장에 하수인을 소환하지 못할 때마다\n내 하수인들에게\n공격력을 +5 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -1114648,6 +1115385,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "하수인에게 +3/+3을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -1115367,7 +1116107,8 @@
 		"flavor": "일리단이 아닌 말퓨리온을 최초의 드루이드로 선택하여, 끝없이 계속되는 형제 사이의 경쟁에 불을 붙인 장본인입니다.",
 		"mechanics": [
 			"CHOOSE_THRICE",
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "James Ryman",
 		"availableAsSignature": true,
@@ -1116450,7 +1117191,8 @@
 		"text": "내 하수인들에게 공격력을 +1 부여합니다. 내 저그들에게 추가로 +1/+1을 부여합니다.",
 		"flavor": "\"군단의 생존은 반복되는 진화에 달려 있음. 그 과정을 믿고, 유전자를 믿으면, 군단은 실패하지 않음.\" - 아바투르",
 		"mechanics": [
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"audio2": {
@@ -1120936,7 +1121678,8 @@
 		"text": "<b>주문제작: 선택 - </b>내 하수인들에게 공격력을 +4 부여합니다. 또는 생명력을 +4 부여합니다.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114100,
 		"audio2": {
@@ -1120985,7 +1121728,8 @@
 		"text": "<b>주문제작: 선택 - </b>내 하수인들에게 공격력을 +8 부여합니다. 또는 생명력을 +8 부여합니다.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Joseph Weston",
 		"battlegroundsNormalDbfId": 114099,
@@ -1121029,7 +1121773,8 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "<b>선택 - </b>내 하수인들에게 공격력을 +4 부여합니다. 또는 생명력을 +4 부여합니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114102
 	},
@@ -1121049,7 +1121794,8 @@
 		"techLevel": 4,
 		"text": "<b>선택 - </b>내 하수인들에게 공격력을 +8 부여합니다. 또는 생명력을 +8 부여합니다.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114101,
 		"premium": true
@@ -1124073,6 +1124819,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "하수인에게 +2/+2를 부여합니다. 그 하수인이 <b>침묵</b> 상태면, 카드를 뽑습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vika Yarova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1130739,7 +1131488,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "내 하수인들에게 공격력을 +4 부여합니다."
+		"text": "내 하수인들에게 공격력을 +4 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 114384,
@@ -1130781,6 +1131533,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "내 하수인들에게 공격력을 +8 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"premium": true
 	},
 	{
@@ -1131330,7 +1132085,8 @@
 		"health": 11,
 		"text": "아군 <b>죽음의 메아리</b> 하수인이 죽은 후에, 내 하수인들에게 영구히 +2/+2를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114472,
 		"referencedTags": [
@@ -1131382,7 +1132138,8 @@
 		"health": 22,
 		"text": "아군 <b>죽음의 메아리</b> 하수인이 죽은 후에, 내 하수인들에게 영구히 +4/+4를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114471,
 		"premium": true,
@@ -1132791,6 +1133548,9 @@
 		"spellSchool": "ARCANE",
 		"text": "<b>도발</b> 능력이 있는 2/3 정령을 셋 소환합니다.\n내 전장이 가득 차 있다면,\n내 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "어느 거냐고요? 어... 전부 다요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1136624,6 +1137384,9 @@
 		"spellSchool": "NATURE",
 		"text": "하수인에게 +2/+2와 \"<b>죽음의 메아리:</b> 아군 하수인에게 +2/+2와 이 <b>죽음의 메아리</b> 능력 부여\" 능력을 부여합니다.",
 		"flavor": "뛰기 전에 잘 살펴보세요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1137910,7 +1138673,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "[x]<b>기선 제압:</b> 내 하수인들에게\n+6/+6을 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"otherTags": [
@@ -1141677,6 +1142441,9 @@
 		"spellSchool": "FIRE",
 		"text": "내 하수인들에게 +1/+1을 부여합니다. 무작위 자연 주문을 버리고\n내 하수인들에게 +1/+1을\n더 부여합니다.",
 		"flavor": "\"물 가져왔어?\" \"물은 네가 가져오는 줄 알았지!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Timur Shevtsov"
 	},
 	{
@@ -1141740,7 +1142507,8 @@
 		"text": "<b>전투의 함성:</b> 이번 턴에 내가 영웅 능력을 사용했다면, 아군 하수인에게 +1/+2와 <b>속공</b>을 부여합니다.",
 		"flavor": "그을린 그을린 그을린 그을린 그을린 카멜레온, 너는 불타고 빛나는구나...",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1142024,6 +1142792,9 @@
 		"spellSchool": "ARCANE",
 		"text": "하수인에게 +3/+3을 부여합니다. <i>(주문을 3개 시전하면 이 주문을 낼 때\n내 손으로 다시 가져옵니다.)</i>",
 		"flavor": "사실 이거 이지러지는 초승달인데요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1142059,6 +1142830,9 @@
 		"cost": 3,
 		"spellSchool": "ARCANE",
 		"text": "하수인에게 +3/+3을 부여합니다. 초승달의 빛을 내 손으로 가져옵니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1161634,7 +1162408,8 @@
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "A. J. Nazzaro",
 		"assembleHalves": {
@@ -1168463,7 +1169238,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "내 하수인들에게 +3/+3을 부여합니다."
+		"text": "내 하수인들에게 +3/+3을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 117455,
@@ -1168531,6 +1169309,9 @@
 		"rarity": "Legendary",
 		"cost": 10,
 		"text": "[x]내 다른 하수인들에게\n+1/+3을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen"
 	},
 	{
@@ -1170044,7 +1170825,8 @@
 		"health": 9,
 		"text": "내 손으로 카드를 3장 가져올 때마다, 내 다른 하수인들에게 +1/+1을 부여합니다.\n<i>(3장 남음!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1170096,7 +1170878,8 @@
 		"health": 18,
 		"text": "내 손으로 카드를 3장 가져올 때마다, 내 다른 하수인들에게 +2/+2를 부여합니다.\n<i>(3장 남음!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1171933,7 +1172716,8 @@
 		"durability": 5,
 		"text": "내 영웅이 공격한 후에 내 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1176371,7 +1177155,8 @@
 		"text": "[x]내 팀이 <b>전달</b>한 후에,\n내 하수인들에게 공격력을\n+2 부여합니다.",
 		"mechanics": [
 			"BG_DUO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"BACON_PASS_TOOLTIP"
@@ -1176540,7 +1177325,8 @@
 		"text": "[x]<b>주문제작:</b> 다음 턴까지\n하수인에게 +30/+30을\n부여합니다.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1176563,6 +1177349,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "[x]다음 턴까지 하수인에게\n+30/+30을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1176750,6 +1177539,7 @@
 		"flavor": "이도, 삼도, 사도, 오도...",
 		"mechanics": [
 			"AURA",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"GENERATES_SPELL",
 			"GENERATES_HOLY_SPELL"
@@ -1176816,6 +1177606,7 @@
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+2와 <b>천상의 보호막</b>을 부여합니다. <i>(이 카드는 이도가 살아 있는 동안 내 손에 남습니다!)</i>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Slawomir Maniak",
@@ -1177883,6 +1178674,9 @@
 		"spellSchool": "HOLY",
 		"text": "아군 하수인에게 +2/+3과 \"상대편의 턴에 <b>모면</b> 상태가 됨\" 능력을 부여합니다.",
 		"flavor": "양심에 따라 숨김과 보탬이 없이 버프 그대로를 주고 만일 제대로 주지 않으면 위증의 벌을 받기로 맹세합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -1180031,6 +1180825,9 @@
 		"health": 3,
 		"text": "하수인에게 +2/+1을 부여하고 카드를 뽑습니다.",
 		"flavor": "오늘도 정의로운 영혼이 되게 해 주세요.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -1181163,6 +1181960,9 @@
 		"health": 3,
 		"text": "아군 하수인에게 공격력을 +2 부여합니다. 대상이 야수면, <b>속공</b>을 부여합니다.",
 		"flavor": "개는 잘못이 없습니다. 누가 어떻게 훈련시키느냐에 따라 달라지죠.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -1181397,6 +1182197,9 @@
 		"health": 2,
 		"text": "아군 하수인에게 +1/+1을 부여합니다. 내 임프의 수만큼 반복합니다.",
 		"flavor": "시험이 있든 없든 끔찍한 곳입니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -1184287,7 +1185090,8 @@
 		"text": "아군 하수인들에게 +2/+2를 부여하거나\n적 하수인들에게 피해를 $2씩 주는 광선 5개를 무작위 하수인들에게 발사합니다.",
 		"flavor": "어떤 종소리인지 듣기만 해서는 구분할 수 없습니다.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -1187994,7 +1188798,8 @@
 		"text": "내 다음 턴이 끝날 때, 내 하수인들에게 +2/+2를 부여합니다.",
 		"flavor": "부화하지도 않은 공룡은 세지 말... 이젠 세도 되겠군요.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1188327,7 +1189132,8 @@
 		"flavor": "아기 긴목공룡을 짧은목공룡이라 하지 않는 게 아쉽네요.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Todd Harris",
 		"assembleHalves": {
@@ -1189270,7 +1190076,8 @@
 		"text": "내 하수인들에게 공격력 +1과 <b>속공</b>을 부여합니다. 그 하수인들은 내 턴이 끝나면 죽습니다.",
 		"flavor": "오믈렛을 만들려면 알을 깨야죠.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"referencedTags": [
@@ -1206620,6 +1207427,9 @@
 		"spellSchool": "HOLY",
 		"text": "[x]아군 하수인에게 +4/+4와\n\"<b>죽음의 메아리:</b> 비용이 4인\n무작위 하수인을 소환함\"\n능력을 부여합니다.",
 		"flavor": "#축복",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1211576,6 +1212386,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Laura Galiano",
@@ -1211630,6 +1212441,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 119921,
@@ -1217947,6 +1218759,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 1,
 		"text": "내 전투순양함에\n\"<b>집결:</b> 내 다른 하수인들에게 공격력을 +2 부여함\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
 		},
@@ -1219032,6 +1219847,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 2,
 		"text": "내 전투순양함에\n\"<b>집결:</b> 내 다른 하수인들에게 공격력을 +3 부여함\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1219054,6 +1219872,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 3,
 		"text": "내 전투순양함에\n\"<b>집결:</b> 내 다른 하수인들에게 공격력을 +4 부여함\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -1219076,6 +1219897,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 4,
 		"text": "내 전투순양함에\n\"<b>집결:</b> 내 다른 하수인들에게 공격력을 +5 부여함\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 5
 		},
@@ -1219098,6 +1219922,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 5,
 		"text": "내 전투순양함에\n\"<b>집결:</b> 내 다른 하수인들에게 공격력을 +6 부여함\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 6
 		},
@@ -1219120,6 +1219947,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 6,
 		"text": "내 전투순양함에\n\"<b>집결:</b> 내 다른 하수인들에게 공격력을 +8 부여함\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 8
 		},
@@ -1219142,6 +1219972,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 7,
 		"text": "내 전투순양함에\n\"<b>집결:</b> 내 다른 하수인들에게 공격력을 +10 부여함\" 능력을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 10
 		},
@@ -1220846,7 +1221679,8 @@
 		"text": "내가 카드를 낼 때마다,\n내 하수인들에게\n+1/+1을 부여합니다.\n<i>(매 턴 변태합니다!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsPremiumDbfId": 120385,
@@ -1220905,7 +1221739,8 @@
 		"text": "내가 카드를 낼 때마다,\n내 하수인들에게\n+2/+2를 부여합니다.\n<i>(매 턴 변태합니다!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsNormalDbfId": 120383,
@@ -1223357,6 +1224192,10 @@
 		"cost": 1,
 		"text": "내 하수인들에게 +1/+1을 부여합니다. 시간의 편린 2개를 내 덱에 섞어 넣습니다.",
 		"flavor": "어... 여기 트로피 연속성 아닌가요?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK",
+			"DAMAGES_YOUR_HERO"
+		],
 		"artist": "Zoltan Boros",
 		"relatedCardDbfIds": [
 			120483
@@ -1223379,7 +1224218,8 @@
 		"text": "[x]모든 적에게 $6의 피해를\n무작위로 나누어 입힙니다.\n시간의 편린 2개를\n내 덱에 섞어 넣습니다.",
 		"flavor": "빠르긴 빠르군요.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Kevin Sidharta",
 		"relatedCardDbfIds": [
@@ -1228786,6 +1229626,9 @@
 		"set": "Across_the_timeways",
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다. <i>(이 카드는 내 손에 남습니다.)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Felideus Bubastis",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229333,6 +1230176,9 @@
 		"health": 3,
 		"text": "하수인에게 +2/+1을 부여합니다. <i>현재로 진행합니다!</i>",
 		"flavor": "트로그 침공 전까지만 해도 놈리건은 최신 기술을 갖춘 거대 도시였습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229358,7 +1230204,8 @@
 		"health": 3,
 		"text": "하수인에게 +2/+1과 \"<b>죽음의 메아리:</b> 적 영웅에게 피해를 2 줌\" 능력을 부여합니다. <i>미래로 진행합니다!</i>",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
@@ -1229388,6 +1230235,7 @@
 		"text": "[x]하수인에게 +2/+1,\n<b>천상의 보호막</b>, \"<b>죽음의 메아리:</b>\n적 영웅에게 피해를 2 줌\"\n능력을 부여합니다.",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Kevin Sidharta",
@@ -1230778,6 +1231626,7 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "하수인에게 +2/+2를 부여합니다.\n그 하수인이 나가면 다음 턴까지 <b>환생</b>도 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsPremiumDbfId": 120897,
@@ -1230804,6 +1231653,7 @@
 		"techLevel": 4,
 		"text": "하수인에게 +4/+4를 부여합니다.\n그 하수인이 나가면 다음 턴까지 <b>환생</b>도 부여합니다.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 120896,
@@ -1233818,7 +1234668,8 @@
 		"text": "<b>전투의 함성: </b>내 덱에 있는\n모든 하수인이 한 종족을 공유하면, 내 다른 하수인들에게 +2/+2를 부여합니다.\n<i>(어디에 있든)</i>",
 		"flavor": "\"에쇼가 직접 이 도시를 소개해 주겠다!\"",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsSignature": true,
@@ -1238016,7 +1238867,8 @@
 		"health": 6,
 		"text": "<b>전투의 함성: </b>내 다른 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsDiamond": true,
 		"referencedTags": [
@@ -1239242,7 +1240094,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>복수 (2):</b> 내 하수인들에게 +1/+1을 부여합니다.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Gabriel Lopes"
 	},
@@ -1239261,7 +1240114,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>복수 (2):</b> 내 하수인들에게 +4/+4를 부여합니다.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1239292,7 +1240146,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "고위 리치 켈투자드를 얻습니다. 내가 비전투 상태에서 하수인을 처치한 후에, 내 하수인들에게 +2/+2를 부여합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1267087,7 +1267942,8 @@
 		"text": "[x]<b>산산조각</b>, 아군 하수인에게\n+2/+3과 <b>모면</b>을 부여합니다.\n그 하수인을 복사하여\n소환합니다.122876[x]아군 하수인에게\n+2/+3과 <b>모면</b>을 부여합니다.\n그 하수인을 복사하여\n소환합니다.",
 		"flavor": "제가 장담하는데, 카드 반쪽들이 서로 들어맞을 거예요. 카드가 갈라지는 걸 제가 봤거든요.",
 		"mechanics": [
-			"SHATTER"
+			"SHATTER",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 122876,
@@ -1267136,7 +1267992,8 @@
 		"text": "<b>조각</b>, 아군 하수인에게 +2/+3과 <b>모면</b>을 부여합니다.",
 		"mechanics": [
 			"EVIL_GLOW",
-			"SHATTERED"
+			"SHATTERED",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 122877,
@@ -1267568,6 +1268425,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "하수인에게 +1/+1을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1267598,6 +1268458,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "하수인에게 +2/+2를 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1268804,7 +1269667,8 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"ELUSIVE",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kati Sarin",
 		"assembleHalves": {
@@ -1269608,6 +1270472,9 @@
 		"spellSchool": "NATURE",
 		"text": "[x]아군 하수인에게 내 전장에\n있는 하수인의 수만큼\n+1/+1을 부여합니다.",
 		"flavor": "드루이드들은 한 끔찍한 도서관에서 이것을 배웠습니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Milica Celikovic",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1273778,6 +1274645,7 @@
 		"flavor": "우선 A 구역에서 C 구역까지 탑승시킨 후 이륙하고, 재미로 공항을 빙빙 돈 다음에 다시 착륙해서 이코노미를 탑승시킬 겁니다.",
 		"mechanics": [
 			"SHATTER",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"tags": {
@@ -1273932,6 +1274800,7 @@
 		"mechanics": [
 			"EVIL_GLOW",
 			"SHATTERED",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "BOSi Studio",
@@ -1291559,7 +1292428,8 @@
 		"text": "<b>준비</b>, 하수인에게 +5/+5와 <b>생명력 흡수</b>를 부여합니다.",
 		"flavor": "종신형을 사는 내내 이 순간을 <b>준비</b>하고 있었다.",
 		"mechanics": [
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1295986,7 +1296856,8 @@
 		"flavor": "바람 소리였나...?",
 		"mechanics": [
 			"BATTLECRY",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"availableAsSignature": true,
@@ -1298324,6 +1299195,9 @@
 		"set": "Battlegrounds",
 		"cost": 2,
 		"text": "아군 하수인에게 +6/+6과 <b>도발</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -1301819,7 +1302693,8 @@
 		"cost": 3,
 		"text": "하수인에게 공격력을 +3 부여합니다. 이 영웅 능력이 마나 대신 <b>시체</b>를 비용으로 사용합니다.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
@@ -1303388,6 +1304263,9 @@
 		"set": "Violet_hold",
 		"cost": 4,
 		"text": "[x]하수인에게 +4/+4와\n<b>속공</b>을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1314178,7 +1315056,8 @@
 		"text": "하수인에게 공격력을 +3 부여합니다. 그 하수인이 <b><b>은신</b></b> 중이라면, 그 하수인의 공격력만큼 무작위 적 하수인에게 피해를 줍니다.",
 		"flavor": "절대로 소리 내지 마. 데피아즈단원을 사냥 중이니까.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -1314864,6 +1315743,7 @@
 		"text": "하수인에게 +2/+3, <b>환생</b>과 <b>도발</b>을 부여합니다.",
 		"flavor": "건초가 알아서 뒤집히진 않죠!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Jakub Kasper",
@@ -1334742,7 +1335622,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Melvin Chan",
 		"assembleHalves": {
@@ -1351159,7 +1352040,8 @@
 		"text": "<b>전투의 함성:</b> 내 손에 있을 때 자연 주문을 시전했으면,\n내 다른 하수인들에게 +1/+1을 부여합니다.",
 		"flavor": "진주의 어머니 안에 식물의 어머니가 있습니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov"
 	},
@@ -1351282,6 +1352164,7 @@
 		"flavor": "피는 잘 멎죠?",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -1353141,7 +1354024,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"assembleHalves": {
@@ -1355897,6 +1356781,9 @@
 		"spellSchool": "SHADOW",
 		"text": "[x]하수인을 처치합니다.\n그 하수인의 생명력만큼\n주인의 생명력을 회복합니다.",
 		"flavor": "\"오해하지 마! 내가 먹히고 있는 거라고!\"",
+		"mechanics": [
+			"RESTORE_HEALTH"
+		],
 		"artist": "Slawomir Maniak",
 		"availableAsSignature": true,
 		"otherTags": [
@@ -1366439,7 +1367326,8 @@
 		"text": "<b>연계:</b> 아군 하수인에게\n공격력을 +4 부여합니다.",
 		"flavor": "굳이 미쳐버릴 필요는 없지만, 그래야 편합니다.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -1368403,6 +1369291,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "하수인에게 +2/+3을 부여합니다.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Sergey Tsvelykh",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1368774,7 +1369665,8 @@
 		"spellSchool": "SHADOW",
 		"text": "[x]2턴 후에, 내 하수인들에게\n+6/+6을 부여합니다.\n<i>(어디에 있든)</i>",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2,
@@ -1386399,7 +1387291,8 @@
 		"flavor": "멀쩡한 이름의 공허 생물이 공허에서 나오면 그게 진짜 무서운 일이죠.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"assembleHalves": {
@@ -1393106,7 +1393999,8 @@
 		"health": 2,
 		"text": "[x]<b>사용:</b> 하수인에게\n +1/+1을 부여합니다. \n(한 턴에 하나에게)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1393350,7 +1394244,8 @@
 		"health": 2,
 		"text": "<b>사용:</b> 하수인에게 +1/+1을 부여합니다. (비용 1골드)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{

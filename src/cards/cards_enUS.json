@@ -1042,7 +1042,8 @@
 		"text": "<b>Choose One -</b> Give your other minions +2/+2; or Summon two 2/2 Treants with <b>Taunt</b>.",
 		"flavor": "Yes, he's a demigod. No, he doesn't need to wear a shirt.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -1842,6 +1843,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3 Attack.",
 		"flavor": "\"As in, you MIGHT want to get out of my way.\" - Toad Mackle, recently buffed.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -2833,7 +2837,8 @@
 		"text": "<b>Choose One -</b> Give a minion +4 Attack; or +4 Health and <b>Taunt</b>.",
 		"flavor": "Druids call it the \"Mark of Nature.\" Everyone else calls it \"needing a bath.\"",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -3980,6 +3985,9 @@
 		"cost": 0,
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +5/+5. At the start of your next turn, destroy it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -4359,7 +4367,8 @@
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"flavor": "ADD ME TO YOUR DECK, MAGGOT!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -4675,7 +4684,8 @@
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"flavor": "\"I'm cold blooded, check it and see!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -6008,6 +6018,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +1/+1. <i>(+1 Attack/+1 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -6459,6 +6472,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +2 Attack and <b>Charge</b>.",
 		"flavor": "\"Guys! Guys! Slow down!\" - some kind of non-warrior minion",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -6562,7 +6578,8 @@
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"flavor": "Guardians of Dark Iron Ore. Perhaps the most annoying ore, given where you have to forge it.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -8774,6 +8791,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Give a minion\n+4 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Clint Langley",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -9638,7 +9658,8 @@
 		"text": "<b>Choose One -</b> Give your minions +1/+1; or Summon a 3/2 Panther.",
 		"flavor": "Never look a panther in the eye. Or is it 'Always look a panther in the eye'? Well, it's one of those.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -11803,7 +11824,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"flavor": "They always have a spare flask of Sunwell Energy Drink™!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -14785,7 +14807,8 @@
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1 and <b>Taunt</b>.",
 		"flavor": "You wouldn’t think that Argus would need this much defending. But it does.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"battlegroundsPremiumDbfId": 57404,
@@ -16819,6 +16842,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -16942,6 +16968,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Give a friendly minion +4/+4 until end of turn. Then, it dies. Horribly.",
 		"flavor": "We cannot even describe how horrible the death is. It's CRAZY bad! Maybe worse than that. Just don't do it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -19100,6 +19129,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
 		"flavor": "Given the number of kings who have been assassinated, are you sure you want their blessing?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -22922,7 +22954,10 @@
 		"set": "Legacy",
 		"cost": 8,
 		"faction": "NEUTRAL",
-		"text": "Give your other minions +2/+2."
+		"text": "Give your other minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1147,
@@ -23195,6 +23230,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give your minions +3 Attack this turn.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -26135,7 +26173,10 @@
 		"set": "Missions",
 		"rarity": "Common",
 		"cost": 3,
-		"text": "Give your minions +2/+2. <i>(+2 Attack/+2 Health)</i>"
+		"text": "Give your minions +2/+2. <i>(+2 Attack/+2 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1673,
@@ -26613,6 +26654,9 @@
 		"set": "Legacy",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -31620,6 +31664,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +4/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -32008,6 +32055,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+4 and <b>Spell Damage +1</b>.",
 		"flavor": "Velen wrote a \"Lovely Card\" for Tyrande with a picture of the Deeprun Tram that said \"I Choo-Choo-Choose you!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -33285,7 +33335,8 @@
 		"text": "<b>Choose One -</b> Summon 5 Wisps; or Give a minion +5/+5 and <b>Taunt</b>.",
 		"flavor": "Don't worry; we fired the person who named this card.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Trent Kaniuga",
 		"otherTags": [
@@ -38667,6 +38718,9 @@
 		"set": "Gvg",
 		"cost": 1,
 		"text": "Give a minion +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nutchapol Thitinunthakorn",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -46725,7 +46779,8 @@
 		"text": "<b>Inspire:</b> Give your other minions +1/+1.",
 		"flavor": "An elegant gorilla, for a more civilized age.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -49587,7 +49642,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +2 Attack.",
 		"flavor": "Lance Carrier is an obscure entry level position in orcish armies. A mystery, since orcs don't generally use lances.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyson Murphy",
 		"otherTags": [
@@ -51578,7 +51634,8 @@
 		"text": "<b>Secret:</b> When your turn starts, give your minions +1/+1.",
 		"flavor": "Competition can be an inspiration to improve oneself. Or kill all the competitors.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson"
 	},
@@ -52088,6 +52145,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -52516,7 +52576,8 @@
 		"health": 12,
 		"text": "At the start of your turn, give your minions +3 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -53152,6 +53213,7 @@
 		"text": "Give a minion\n+3 Attack and <b>Divine Shield</b>.",
 		"flavor": "\"Arf! Arf! Arf!\" - Seal of Champions",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -59702,6 +59764,9 @@
 		"cost": 1,
 		"text": "Give a minion +1/+1 and \"<b>Deathrattle:</b> Get an Explorer's Hat.\"",
 		"flavor": "Harrison Jones was disappointed that he didn't get to be part of the League of Explorers, but his hat did.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -59743,6 +59808,9 @@
 		"cost": 7,
 		"text": "Give your minions +2/+2.\nCosts (1) less for each Murloc you control.",
 		"flavor": "Everyfin is cool when you're part of a murloc team!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Andrius Matijoshius",
 		"audio2": {
 			"BASIC_play": {
@@ -61596,6 +61664,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Give your minions +1/+1 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -61927,6 +61998,9 @@
 		"set": "Loe",
 		"cost": 10,
 		"text": "Give a minion +10/+10.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -64436,6 +64510,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give a minion +1/+1 for each of your Totems.",
 		"flavor": "Golce and Dabbana have a new line of Earth Totems available at vendors everywhere this holiday season.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -65349,6 +65426,9 @@
 		"cost": 2,
 		"text": "Give a minion +2/+2.\nIf it's a Beast, draw\na card.",
 		"flavor": "Y'Shaarj had three sons: Mark, Theodore, and Chris.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Efrem Palacios",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66028,6 +66108,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +2/+6.",
 		"flavor": "Because you're wrapped in a protective layer of… tentacles?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jesper Ejsing",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66700,7 +66783,8 @@
 		"text": "<b>Battlecry:</b> Add 2 Bananas to your hand.",
 		"flavor": "Pro tip: DO NOT BOGART THE BANANAS.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Sam Nielson",
 		"relatedCardDbfIds": [
@@ -68524,6 +68608,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Give your minions +3/+3 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -69246,6 +69333,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "Give your minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan"
 	},
 	{
@@ -69328,7 +69418,8 @@
 		"text": "<b>Choose One -</b> Summon seven 1/1 Wisps; or Give your minions +2/+2.",
 		"flavor": "They're just normal wisps, actually. The \"Of the Old Gods\" bit is just marketing.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
@@ -71135,6 +71226,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +1/+2.",
 		"flavor": "Every year a few paladins get disqualified from the Westfall weight lifting championship for using Divine Strength.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -71697,7 +71791,8 @@
 		"text": "<b>Deathrattle:</b> Give your minions +1/+1.",
 		"flavor": "Who's a cute widdle N'Zoth? You are! Yes you are! Yes you're the cutest widdle N'Zoth in the whole world!!!",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"audio2": {
@@ -74173,6 +74268,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matthew O'Connor",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -76560,7 +76658,8 @@
 		"health": 5,
 		"text": "Whenever an enemy minion dies, summon a 1/1 Skeleton and give your other minions +1/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -80764,7 +80863,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> Give a minion +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & N. Thitinunthakorn",
 		"otherTags": [
@@ -81985,6 +82085,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Summon a random\n2-Cost minion.",
 		"flavor": "What's Millhouse Manastorm doing in Silvermoon?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -87229,6 +87332,9 @@
 		"spellSchool": "SHADOW",
 		"text": "[x]Give a minion +3 Attack.\nIf it's a Demon, also\ngive it +3 Health.",
 		"flavor": "You know what really makes my blood boil? The skyrocketing price of Bloodfury potions!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Raven Mimura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -87264,6 +87370,9 @@
 		"cost": 1,
 		"text": "Give your minions +1/+1.",
 		"flavor": "The mark of the Lotus is a little flower drawn in permanent marker on the ankle.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Wayne Reynolds"
 	},
 	{
@@ -89049,7 +89158,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give all other minions +2/+2, except the <b>Boss</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -92886,7 +92996,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Give a minion +3/+3.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -95714,6 +95825,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +1/+1, then gain Armor equal to its Attack.",
 		"flavor": "You can make your own Earthen Scales at home. Step 1: Roll around in the dirt. Step 2: Magic.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -102718,7 +102832,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give all other minions +2/+2, except the <b>Boss</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -103292,6 +103407,9 @@
 		"cost": 5,
 		"text": "Give a minion +2/+6 and <b>Taunt</b>. When it dies, summon a Stegodon.",
 		"flavor": "What beats cavalry? Dinosaur cavalry.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -110664,6 +110782,9 @@
 		"spellSchool": "FROST",
 		"text": "Give a minion +3/+3 and <b>Freeze</b> it.",
 		"flavor": "We'll thaw you out when we find a cure!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -111837,7 +111958,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack.",
 		"flavor": "This is my Runeblade. There are many like it but this one is mine.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -111980,7 +112102,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"flavor": "It's hard to keep a Shattered Sun Cleric down.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -112448,7 +112571,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"flavor": "Attacks her job with unbridled enthusiasm.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -116020,6 +116144,7 @@
 		"mechanics": [
 			"CHOOSE_TWICE",
 			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR"
 		],
 		"artist": "Matt Dixon",
@@ -116051,6 +116176,9 @@
 		"set": "Lootapalooza",
 		"cost": 4,
 		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -118638,7 +118766,10 @@
 		],
 		"set": "Icecrown",
 		"cost": 5,
-		"text": "<b>Deathrattle:</b> Give all minions +2/+2."
+		"text": "<b>Deathrattle:</b> Give all minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 43439,
@@ -120183,7 +120314,8 @@
 		"text": "<b>Battlecry:</b> Give adjacent minions +2/+2.",
 		"flavor": "Fungalmancy is the easy major for those who can't cut it at Waxmancy.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"audio2": {
@@ -121893,6 +122025,9 @@
 		"cost": 4,
 		"spellSchool": "SHADOW",
 		"text": "Give your minions +2/+2 and <b>Elusive</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -124414,6 +124549,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124449,6 +124587,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2 and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ivan Fomin",
@@ -124499,6 +124638,9 @@
 		"cost": 3,
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +2/+2. Summon a 1/1 copy of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -124520,6 +124662,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +2/+2\nand \"<b>Deathrattle:</b> Return\nthis minion to your hand.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124556,6 +124701,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Gains a bonus effect in your hand.",
 		"flavor": "\"Here, taste this.\" (Slurp) \"What is it?\" \"I don't know, I found it in one of the labs.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Dan Scott",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124753,7 +124901,8 @@
 		"durability": 2,
 		"text": "<b>Battlecry:</b> Give your minions +1 Attack.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec"
 	},
@@ -134711,7 +134860,8 @@
 		"text": "<b>Echo</b>\nGive a minion +1/+2.",
 		"flavor": "Weirdly, the bells stop ringing after 5.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -136468,7 +136618,8 @@
 		"text": "<b>Deathrattle:</b> Give your minions +1 Attack.",
 		"flavor": "She simply refuses to ask for directions.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"audio2": {
@@ -137845,6 +137996,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -139209,6 +139363,9 @@
 		"spellSchool": "NATURE",
 		"text": "[x]Give a minion +2/+2.\nIf it's an Elemental, add\na random Elemental\nto your hand.",
 		"flavor": "Or it might not.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -139310,7 +139467,8 @@
 		"text": "After your hero attacks, give your minions +1/+1.",
 		"flavor": "Silver’s malleability limits its utility as an edged weapon. On the other hand... SHINY!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Nutchapol Thitinunthakorn"
 	},
@@ -140863,7 +141021,10 @@
 		],
 		"set": "Lootapalooza",
 		"cost": 2,
-		"text": "Give your minions +1/+1."
+		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 47320,
@@ -146572,7 +146733,8 @@
 		"text": "[x]<b>Passive</b>\nWhenever you fire your\nCannons, give your minions\n+1 Attack this turn.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"HERO_POWER": 47847
@@ -147498,6 +147660,9 @@
 		"cost": 3,
 		"text": "[x]Give a minion +2/+2.\nAdd 'More Arms!' to your\nhand that gives +2/+2.",
 		"flavor": "All the better to hug you with!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -149780,7 +149945,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Give all minions +1/+1."
+		"text": "Give all minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48314,
@@ -150723,6 +150891,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Give your minions +2/+2 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150744,6 +150915,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Give your minions +1/+1 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150767,6 +150941,7 @@
 		"cost": 2,
 		"text": "Give your minions +4/+4, <b>Taunt</b>, and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jason Kang",
@@ -154125,7 +154300,8 @@
 		"text": "[x]<b>Choose One -</b> Give your\nother minions +1/+1;\nor Summon two\n2/2 Treants.",
 		"flavor": "That racial bonus to Herbalism finally paid off.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -155611,6 +155787,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Give your minions +1/+1 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"referencedTags": [
 			"LIFESTEAL"
@@ -155768,6 +155947,9 @@
 		"cost": 2,
 		"text": "Give a friendly minion +3/+3 and <b>Rush</b>. It dies at end of turn.",
 		"flavor": "\"Ha ha! Glork looks ridiculous! ...Glork? Glork?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -156164,6 +156346,9 @@
 		"set": "Gilneas",
 		"cost": 4,
 		"text": "Give a minion +2/+2 for each minion you control.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156196,6 +156381,9 @@
 		"set": "Gilneas",
 		"cost": 1,
 		"text": "[x]Give a minion +2/+2\nand \"<b>Deathrattle:</b> Give\nyour Top Hat to another\nrandom friendly minion.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156741,7 +156929,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156842,7 +157031,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Give your minions +1 Attack."
+		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48873,
@@ -163426,7 +163618,8 @@
 		"text": "<b>Combo:</b> Give a friendly minion +4 Attack.",
 		"flavor": "You don't have to be crazy to work here, but it helps.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -164815,6 +165008,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Give friendly minions +1/+1 or +2/+2 if it's a <b>Bunny</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"relatedCardDbfIds": [
 			49586
 		]
@@ -164869,6 +165065,9 @@
 		"cost": 6,
 		"faction": "NEUTRAL",
 		"text": "Give your other minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -166327,6 +166526,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "Give a minion +2/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -166563,6 +166765,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Destroy a friendly minion. Give your minions +1/+1.",
 		"flavor": "There’s no “Aiiiieeee” in “Team.”",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -167096,7 +167301,8 @@
 		"text": "<b>Choose One</b> -\nGive a minion +2/+4\nand <b>Taunt</b>; or Summon\ntwo 3/2 Raptors.",
 		"flavor": "Ah, yes. Mark. The mightiest Loa.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -170074,7 +170280,8 @@
 		"text": "<b>Battlecry:</b> Add 2 Bananas to your hand.",
 		"flavor": "You could say he has a certain appeal.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -172826,6 +173033,9 @@
 		"set": "Boomsday",
 		"cost": 3,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -174411,7 +174621,8 @@
 		"health": 2,
 		"text": "[x]<b>Shrine</b>\nYour other minions have <b>Stealth</b>.\n <b>Deathrattle:</b> Give your minions\n+2 Attack.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jason Kang",
 		"referencedTags": [
@@ -175881,7 +176092,8 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +1/+2 \nand \"At the end of\nyour turn, restore\n this to full Health.\"",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -177858,7 +178070,8 @@
 		"cost": 4,
 		"text": "<b>Casts When Drawn</b>\nGive your minions +2/+2.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -178285,7 +178498,8 @@
 		"health": 5,
 		"text": "After your hero attacks, give your minions\n+2 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -179083,7 +179297,10 @@
 		"set": "Tb",
 		"cost": 1,
 		"spellSchool": "FIRE",
-		"text": "Give your minions +2/+2."
+		"text": "Give your minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 51531,
@@ -180491,7 +180708,8 @@
 		"text": "<b>Twinspell</b>\nGive your minions +1/+1.",
 		"flavor": "Arguably the cutest blessing.",
 		"mechanics": [
-			"TWINSPELL"
+			"TWINSPELL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steven Prescott",
 		"audio2": {
@@ -192277,7 +192495,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack and <b>Rush</b>.",
 		"mechanics": [
 			"BATTLECRY",
-			"EVILZUG"
+			"EVILZUG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
@@ -197336,6 +197555,9 @@
 		"set": "Troll",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -199161,6 +199383,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -199191,6 +199416,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Give a minion +2 Attack this turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -200492,6 +200720,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Give a friendly minion +1/+1 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -204267,6 +204498,7 @@
 		"text": "Give a minion +4/+4, <b>Divine Shield</b>, and <b>Taunt</b>.",
 		"flavor": "Life hack: Sneeze near a pharaoh.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Arthur Gimaldinov",
@@ -205276,6 +205508,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "Give your minions +2 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi"
 	},
 	{
@@ -210139,7 +210374,10 @@
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "NATURE",
-		"text": "Give your minions +1/+1."
+		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54129,
@@ -213887,6 +214125,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -216264,7 +216505,10 @@
 		"cost": 7,
 		"attack": 3,
 		"health": 3,
-		"text": "<b>Taunt</b>, <b>Enrage</b>: Give your other minions +2/+2"
+		"text": "<b>Taunt</b>, <b>Enrage</b>: Give your other minions +2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54518,
@@ -219177,6 +219421,9 @@
 		"set": "Dalaran",
 		"cost": 1,
 		"text": "Give a friendly minion +2/+2 for this run.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -220093,6 +220340,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give your minions +2/+2 and <b>Taunt</b>.",
 		"flavor": "The gift that keeps on living.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
 			"TAUNT"
@@ -221808,6 +222058,9 @@
 		"cost": 1,
 		"text": "<b>Sidequest:</b> Summon 5 minions.\n<b>Reward:</b> Give your minions +1/+1.",
 		"flavor": "\"And I hereby dub thee a cadet of the Explorer’s League! NEXT!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -222078,7 +222331,8 @@
 		"text": "Give your minions +1/+1.\n<b>Overload:</b> (1)",
 		"flavor": "How many dragons does it take to destroy a hot air balloon? One, two, three, CRUNCH!",
 		"mechanics": [
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -223553,6 +223807,7 @@
 		"text": "[x]Give a minion +1/+2.\nGive it <b>Divine Shield</b> if\nyou're holding a Dragon.",
 		"flavor": "After Uldum, EVERYONE had sand breath.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Anton Zemskov",
@@ -223733,6 +223988,7 @@
 		"text": "[x]Give a minion +1 Attack.\n<b>Invoke</b> Galakrond.",
 		"flavor": "\"Turn to Galakrond, Chapter 3 Verse 12.\n'SNARL! ROAR! GRAAAAGH!'\nLet us reflect on this wisdom.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Andrew Hou",
@@ -224081,7 +224337,8 @@
 		"health": 5,
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -225146,6 +225403,7 @@
 		"text": "<b>Invoke</b> Galakrond.\nGive your minions +1 Attack.",
 		"flavor": "\"You have the right to sacrifice an ally. If you do not have an ally, then one will be sacrificed for you.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Dave Allsop"
@@ -230388,7 +230646,8 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -239967,6 +240226,9 @@
 		"cost": 3,
 		"text": "Give a minion +2/+2.\nIf it's a Totem, summon a copy of it.",
 		"flavor": "\"Upon reflection, I have decided that your board needs more ME.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Daria Tuzova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -241786,6 +242048,7 @@
 		"text": "[x]Give a minion +1/+1\nand \"<b>Deathrattle:</b> Add\na 'Libram of Wisdom'\nspell to your hand.\"",
 		"flavor": "The best wisdom is passed on.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"artist": "Adam Byrne",
@@ -242123,6 +242386,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Give a minion +1/+2. Summon a copy of it.",
 		"flavor": "This is how the arakkoa make friends.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -242467,6 +242733,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+3 and <b>Lifesteal</b>.",
 		"flavor": "Defined as the absolute pinnacle of existence. Plus Lifesteal.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -243228,6 +243497,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give a minion +1/+3 and <b>Taunt</b>.\nCosts (0) if you have at least 7 Mana Crystals.",
 		"flavor": "\"The important thing, son, is to protect your spores! I have spoken!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -246704,7 +246976,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "[x]Give your minions\n+1/+1."
+		"text": "[x]Give your minions\n+1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 57104,
@@ -258849,6 +259124,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+1.\nDraw a card.",
 		"flavor": "When it meets the Hand of Gul'dan, they're SHAKING.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -261037,6 +261315,9 @@
 		"cost": 1,
 		"text": "Give a minion +2/+2 and <b>Spell Damage +2</b>.",
 		"flavor": "Reno claims his hat is brimming with powers, but mostly it’s just brim.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -262252,6 +262533,9 @@
 		"set": "Dragons",
 		"cost": 0,
 		"text": "Give your other minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"hideStats": true
 	},
@@ -267443,6 +267727,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "[x]Give a friendly minion\n+10 Attack until\nnext turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -269997,6 +270284,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "[x]Remove a friendly minion\nfrom your Adventure Deck.\nGive adjacent minions \n+2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -270138,7 +270428,8 @@
 		"health": 4,
 		"text": "<b>Deathrattle:</b> Give your minions +2/+2.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 96772,
 		"premium": true,
@@ -274955,7 +275246,8 @@
 		"set": "Yod",
 		"text": "Give your minions +1/+1\n<i>(wherever they are)</i>.",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "SARIYA"
 	},
@@ -275146,7 +275438,8 @@
 		"text": "[x]<b>Passive</b>\nAfter a friendly Dragon\ndies, give all minions\n+1/+1.",
 		"mechanics": [
 			"HIDE_STATS",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -290459,6 +290752,9 @@
 		"cost": 2,
 		"text": "Give a minion +2/+2. Restore it to full Health at the end of this turn.",
 		"flavor": "Some people are here for the stellar, world-renowned academic program. Others are here for the buffet.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -290669,6 +290965,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +8/+8. It can't attack heroes this turn.",
 		"flavor": "A paladin fights with honor! We don't go face... until next turn!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -293006,6 +293305,9 @@
 		"cost": 1,
 		"text": "Give a minion +1/+1. Summon a 1/1 Cub. Add a Cub to your hand.",
 		"flavor": "Some cards are strong by sheer power; others draw strength from love.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -301012,6 +301314,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+6.",
 		"flavor": "It infuses, it enthuses, it amuses!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -304591,7 +304896,10 @@
 		],
 		"set": "Black_temple",
 		"cost": 1,
-		"text": "Destroy a Glowcap Mushroom to give your minions +1/+1 and draw a card."
+		"text": "Destroy a Glowcap Mushroom to give your minions +1/+1 and draw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60244,
@@ -308990,6 +309298,9 @@
 		],
 		"set": "Battlegrounds",
 		"text": "[x]Remove a friendly minion.\nGive adjacent minions\n+1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -310550,7 +310861,10 @@
 		],
 		"set": "Yod",
 		"cost": 0,
-		"text": "Give your minions +2/+2."
+		"text": "Give your minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60549,
@@ -310876,7 +311190,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -321373,7 +321688,8 @@
 		"cost": 1,
 		"text": "Give your minions +1/+1\n<i>(wherever they are)</i>.",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -322216,7 +322532,8 @@
 		"mechanics": [
 			"AURA",
 			"HIDE_STATS",
-			"UNTOUCHABLE"
+			"UNTOUCHABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "MAR Studio",
 		"hideStats": true,
@@ -322297,7 +322614,8 @@
 		"set": "Battlegrounds",
 		"text": "[x]<b>Start of Combat:</b> Give\nALL minions +2 Attack\npermanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -325293,7 +325611,8 @@
 		"text": "<b>Battlecry:</b> Add 2 Bananas to each player's hand.",
 		"flavor": "There's always money in the banana stand.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -325336,6 +325655,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -326291,6 +326613,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Discard your lowest Cost card. Give your minions +1/+1.",
 		"flavor": "When the Old Ones whisper, others will scream.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "E. Li & K. Turovec",
 		"audio2": {
 			"BASIC_play": {
@@ -328272,7 +328597,8 @@
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1.",
 		"flavor": "Created to scare. Born to wriggle.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -329915,7 +330241,8 @@
 		"text": "Give a minion +2 Attack.\n<b>Corrupt:</b> And your weapon.",
 		"flavor": "Pouring iced milk into your vehicle's fuel tank does NOT provide a Nitro boost, but it does go great with your victory cookies.",
 		"mechanics": [
-			"CORRUPT"
+			"CORRUPT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
@@ -330255,7 +330582,8 @@
 		"flavor": "\"Get IT off me!!!\"",
 		"mechanics": [
 			"BATTLECRY",
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
@@ -330400,6 +330728,9 @@
 		"spellSchool": "NATURE",
 		"text": "Summon two 2/2 Treants. Give your minions +2/+1.",
 		"flavor": "If you can’t outrun a tree, you really shouldn’t be here anyway.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -337121,7 +337452,8 @@
 		"text": "<b>Frenzy:</b> Give your other minions +2/+2.",
 		"flavor": "\"Maybe someday you’ll make it to Gadgetzan, kid.\"",
 		"mechanics": [
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"battlegroundsPremiumDbfId": 71533,
@@ -337229,7 +337561,8 @@
 		"text": "[x]Can't attack. Whenever your\nopponent casts a spell, give\nyour minions +1/+1.",
 		"flavor": "All of Barrens Chat is recorded and kept on thousands of scrolls stored beneath this tower.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -339461,6 +339794,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3/+5. Costs (1) less for each spell in your hand.",
 		"flavor": "Part of a balanced breakfast.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -341593,6 +341929,9 @@
 		"cost": 4,
 		"text": "Give your minions +1/+3.",
 		"flavor": "Day 4: I think they're starting to suspect.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -342608,6 +342947,9 @@
 		"cost": 3,
 		"text": "[x]Give your minions\n+1/+1. Give your\nMurlocs an extra +1/+1.",
 		"flavor": "\"I'm having a good time! I don't want to stop at all!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -343826,6 +344168,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give a minion +2/+2.\nIf it has <b>Taunt</b>, add a copy of it to your hand.",
 		"flavor": "\"I'm DEFINITELY turtle-y enough for the turtle club.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Peter Stapleton",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -351341,6 +351686,9 @@
 		"rarity": "Rare",
 		"cost": 0,
 		"text": "Give a minion +1/+1 and \"<b>Deathrattle:</b> Add an Explorer's Hat to your hand.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -354250,7 +354598,8 @@
 		"cost": 0,
 		"text": "<b>Battlecry:</b> Give your other minions +1/+1.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Akkapoj T.",
 		"hideStats": true
@@ -355417,6 +355766,7 @@
 		"spellSchool": "HOLY",
 		"text": "[x]Give a minion +1/+1\nand \"<b>Deathrattle:</b> Add\na 'Libram of Wisdom'\nspell to your hand.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"otherTags": [
@@ -360674,7 +361024,8 @@
 		"text": "<b>Choose One</b> - Give your minions +1 Attack; or Summon a 2/2 Treant.",
 		"flavor": "\"I'M NOT A TAILOR!\"",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jun Yan",
 		"otherTags": [
@@ -362083,6 +362434,9 @@
 		"cost": 4,
 		"text": "Give a minion +4/+2 and <b>Rush</b>. When it dies, summon a Kodo.",
 		"flavor": "No matter how big they are or how many times you tell them no, they STILL won't stay off the couch.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -363728,6 +364082,9 @@
 		"cost": 7,
 		"text": "Give a minion +4/+7 and <b>Taunt</b>. When it dies, summon an Elekk.",
 		"flavor": "Pink Elekks are on parade!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "James Ryman",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -366478,6 +366835,9 @@
 		"cost": 2,
 		"text": "G[x]ive a minion +1/+1\nand <b>Divine Shield</b>.\nWhen it dies, summon\na Warhorse.",
 		"flavor": "The Horde rued the day that Cariel was allowed to take her pet to work.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
 			"TARGETS_MINION",
@@ -372937,7 +373297,8 @@
 		"flavor": "1% Guarding, 99% providing directions.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -381587,6 +381948,9 @@
 		"cost": 3,
 		"text": "[x]Give a minion +1/+1.\nWhen it dies, summon\nan endless Dreadsteed.",
 		"flavor": "This is the summoning that never ends, and it goes on and on my friends...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Gimaldinov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -382328,6 +382692,9 @@
 		"cost": 3,
 		"text": "[x]Give a minion +2/+2\nand <b>Immune</b> while\nattacking. When it dies,\nsummon a Ram.",
 		"flavor": "Tavish has some road rage issues to work through.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -383745,6 +384112,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -384091,7 +384461,8 @@
 		"cost": 0,
 		"text": "[x]Give a minion +2 Attack,\nthen double its Attack.",
 		"mechanics": [
-			"IS_DARKMOON_PRIZE"
+			"IS_DARKMOON_PRIZE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -386424,6 +386795,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Give your minions\n+1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Junru Zhuo & Zhefei Hou"
 	},
 	{
@@ -386642,6 +387016,9 @@
 		"set": "Darkmoon_faire",
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -386660,6 +387037,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Destroy a friendly minion. Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -388356,7 +388736,8 @@
 		"text": "[x]<b>Tradeable</b>\nGive a minion +2/+3.\nAfter you <b>Trade</b> this, give\na friendly minion <b>Rush</b>.",
 		"flavor": "Reserved for Edwin’s favorite lapdogs.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -390260,7 +390641,8 @@
 		"text": "<b>Passive</b>\nWhenever a friendly minion dies, give adjacent minions +1 Attack.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -391536,6 +391918,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -394614,6 +394999,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Give your minions +1/+1 and <b>Lifesteal</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"LIFESTEAL"
 		]
@@ -394932,7 +395320,8 @@
 		"text": "[x]At end of turn, give a\nfriendly minion +1/+1.\n Repeat 0 times.\n<i> (Improves each turn!)</i>",
 		"mechanics": [
 			"END_OF_TURN_TRIGGER",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 1
@@ -395003,6 +395392,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Give your minions +1/+1 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -395024,6 +395416,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Give your minions +2/+2 and <b>Taunt</b>. Upgrade this and shuffle it into your deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -395045,6 +395440,7 @@
 		"cost": 3,
 		"text": "Give your minions +4/+4, <b>Taunt</b>, and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -396509,6 +396905,9 @@
 		"set": "Stormwind",
 		"cost": 1,
 		"text": "Give a minion +2 Attack and <b>Stealth</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -398980,6 +399379,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 2,
 		"text": "Give a minion +2/+2.\nDraw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -425586,6 +425988,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "<i>You can now fight the Monkey King!</i>\nGive a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -427572,7 +427977,8 @@
 		"cost": 0,
 		"text": "<b>Battlecry:</b> Give your other minions +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -427590,7 +427996,8 @@
 		"cost": 0,
 		"text": "<b>Battlecry:</b> Give your other minions +4/+4.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -429507,6 +429914,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give your minions +3 Attack this turn.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -430317,6 +430727,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3 Attack.",
 		"flavor": "\"As in, you MIGHT want to get out of my way.\" - Toad Mackle, recently buffed.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -430461,6 +430874,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
 		"flavor": "Given the number of kings who have been assassinated, are you sure you want their blessing?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -430657,6 +431073,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +2 Attack and <b>Charge</b>.",
 		"flavor": "\"Guys! Guys! Slow down!\" - some kind of non-warrior minion",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -433362,7 +433781,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"flavor": "They always have a spare flask of Sunwell Energy Drink™!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -437462,6 +437882,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
 		"flavor": "Given the number of kings who have been assassinated, are you sure you want their blessing?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -438777,6 +439200,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+6.",
 		"flavor": "It infuses, it enthuses, it amuses!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -439440,7 +439866,8 @@
 		"text": "<b>Choose One -</b> Give your minions +1/+1; or Summon a 3/2 Panther.",
 		"flavor": "Never look a panther in the eye. Or is it 'Always look a panther in the eye'? Well, it's one of those.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -439683,7 +440110,8 @@
 		"text": "<b>Choose One -</b> Give your other minions +2/+2; or Summon two 2/2 Treants with <b>Taunt</b>.",
 		"flavor": "Yes, he's a demigod. No, he doesn't need to wear a shirt.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -440762,7 +441190,8 @@
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"flavor": "\"I'm cold blooded, check it and see!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -442502,7 +442931,8 @@
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"flavor": "ADD ME TO YOUR DECK, MAGGOT!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -443068,7 +443498,8 @@
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"flavor": "Guardians of Dark Iron Ore. Perhaps the most annoying ore, given where you have to forge it.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -443295,7 +443726,8 @@
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1 and <b>Taunt</b>.",
 		"flavor": "You wouldn’t think that Argus would need this much defending. But it does.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -447786,7 +448218,8 @@
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"flavor": "\"I'm cold blooded, check it and see!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -448241,7 +448674,8 @@
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"flavor": "ADD ME TO YOUR DECK, MAGGOT!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -449840,7 +450274,8 @@
 		"text": "<b>Battlecry:</b> Give a minion +2 Attack this turn.",
 		"flavor": "Guardians of Dark Iron Ore. Perhaps the most annoying ore, given where you have to forge it.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -450738,7 +451173,8 @@
 		"text": "<b>Battlecry:</b> Give adjacent minions +1/+1 and <b>Taunt</b>.",
 		"flavor": "You wouldn’t think that Argus would need this much defending. But it does.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -451802,7 +452238,8 @@
 		"text": "<b>Choose One -</b> Give a minion +4 Attack; or +4 Health and <b>Taunt</b>.",
 		"flavor": "Druids call it the \"Mark of Nature.\" Everyone else calls it \"needing a bath.\"",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -451875,7 +452312,8 @@
 		"text": "<b>Choose One -</b> Give your minions +1/+1; or Summon a 3/2 Panther.",
 		"flavor": "Never look a panther in the eye. Or is it 'Always look a panther in the eye'? Well, it's one of those.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -453648,6 +454086,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +4/+4 until end of turn. Then, it dies. Horribly.",
 		"flavor": "We cannot even describe how horrible the death is. It's CRAZY bad! Maybe worse than that. Just don't do it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -457773,7 +458214,8 @@
 		"text": "<b>Choose One -</b> Give your other minions +2/+2; or Summon two 2/2 Treants with <b>Taunt</b>.",
 		"flavor": "Yes, he's a demigod. No, he doesn't need to wear a shirt.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -461329,7 +461771,8 @@
 		"cost": 0,
 		"text": "<b>Secret:</b> When your turn starts, give your minions +1/+1.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"SECRET"
@@ -463211,7 +463654,8 @@
 		"health": 8,
 		"text": "After a <b>Blood Gem</b> is played on this, give your other minions +2 Attack until next turn.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 70189,
 		"referencedTags": [
@@ -463262,7 +463706,8 @@
 		"health": 16,
 		"text": "After a <b>Blood Gem</b> is played on this, give your other minions +4 Attack until next turn.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 70188,
 		"premium": true,
@@ -464132,7 +464577,8 @@
 		"text": "Whenever this minion takes damage, give your minions +1 Attack.",
 		"flavor": "Has never donated blood and doesn’t plan on ever doing so.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"audio2": {
@@ -464983,6 +465429,9 @@
 		"cost": 3,
 		"text": "Give a minion +2/+2, then give your Beasts +1/+1.",
 		"flavor": "In each of us beats a wild heart. Except the Forsaken.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -465221,6 +465670,7 @@
 		"text": "[x]Give a minion +2/+1\nand <b>Divine Shield</b>.\nIt gains <b>Lifesteal</b> until\nend of turn.",
 		"flavor": "You! Shall not! Pass!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ursula Dorada",
@@ -467644,6 +468094,9 @@
 		"set": "Vanilla",
 		"cost": 0,
 		"text": "Give a minion +5/+5. At the start of your next turn, destroy it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -475781,7 +476234,8 @@
 		"cost": 2,
 		"text": "Give your Demons +1 Attack.\n<b>Combo:</b> Give all your minions +1 Attack.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -486187,6 +486641,9 @@
 		"cost": 2,
 		"text": "[x]Give a minion +1/+2\nand <b>Spell Damage +1</b>.\nWhen it dies, summon\na Spirit Raptor.",
 		"flavor": "Bru'kan said his spirit would always be with us. He failed to mention that his raptor’s would be too.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -486686,7 +487143,8 @@
 		"text": "<b>Tradeable</b>\nGive a minion +2/+1 and <b>Rush</b>.",
 		"flavor": "One... two... yeah, all present and correct.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"otherTags": [
@@ -486779,7 +487237,8 @@
 		"text": "<b>Tradeable</b>\nGive a minion +1/+1. Repeat for each enemy minion.",
 		"flavor": "Now to find the Ring of Wisdom and Ring of Power.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
@@ -491227,6 +491686,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Give your minions +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -491352,7 +491814,10 @@
 		"set": "Vanilla",
 		"cost": 9,
 		"faction": "NEUTRAL",
-		"text": "Give your other minions +2/+2."
+		"text": "Give your other minions +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 71507,
@@ -491882,7 +492347,8 @@
 		"text": "At the start of your turn,\ngive your minions +2 Attack.\n <b>Deathrattle:</b> Advance fight.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -492338,6 +492804,9 @@
 		"spellSchool": "NATURE",
 		"text": "[x]Give a minion +2/+2.\nIf it's an Elemental, add\na random Elemental\nto your hand.",
 		"flavor": "Or it might not.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -506650,6 +507119,9 @@
 		"cost": 1,
 		"text": "[x]Give a minion +1/+2.\nIf you played a Naga while\nholding this, add a Serpent\nWig to your hand.",
 		"flavor": "Legends say that all those who look into her eyes are turned to plush.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -507765,7 +508237,8 @@
 		"text": "<b>Frenzy:</b> Give your other minions +2/+2.\n<b>Deathrattle:</b> Go <b>Dormant</b> for 2 turns.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"DORMANT"
@@ -520401,6 +520874,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Give a minion +2/+2 until end of turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -520542,6 +521018,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Give a minion +4/+4 until end of turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -521101,6 +521580,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Give a friendly minion +1/+1 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -522596,6 +523078,7 @@
 		"text": "[x]Give a minion +4/+4 and\n<b>Divine Shield</b>. Costs (1) less\nfor each Mana you've spent\non Holy spells this game.",
 		"flavor": "The perfect place to hold Conchella.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Grace Liu",
@@ -539579,7 +540062,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -539837,7 +540321,8 @@
 		"health": 9,
 		"text": "<b>Battlecry:</b> Give your minions +2/+2 and <b>Lifesteal</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"LIFESTEAL"
@@ -543557,7 +544042,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Give your minions +1 Attack."
+		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74808,
@@ -543622,7 +544110,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Give your minions +1 Attack."
+		"text": "Give your minions +1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74812,
@@ -550125,7 +550616,8 @@
 		"text": "<b>Battlecry:</b> If you've cast a Nature spell while holding this, give your other minions +1/+1.",
 		"flavor": "A mother of plants in mother of pearl.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -555829,7 +556321,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -557104,6 +557597,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +4/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -557740,6 +558236,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -582402,6 +582901,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+3 and <b>Lifesteal</b>.",
 		"flavor": "Defined as the absolute pinnacle of existence. Plus Lifesteal.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -592200,7 +592702,8 @@
 		"text": "[x]Whenever a friendly <b>Taunt</b>\nminion is attacked, give\nyour minions +1/+1\npermanently.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77545,
 		"referencedTags": [
@@ -593087,7 +593590,8 @@
 		"text": "[x]Whenever a friendly <b>Taunt</b>\nminion is attacked, give\nyour minions +2/+2\npermanently.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77502,
 		"premium": true,
@@ -593351,6 +593855,9 @@
 		"faction": "NEUTRAL",
 		"text": "Give your minions +3 Attack this turn.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -601335,7 +601842,8 @@
 		"text": "After you summon a minion of your Tier, give your minions +1/+1.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77858,
 		"audio2": {
@@ -601374,7 +601882,8 @@
 		"text": "After you summon a minion of your Tier, give your minions +2/+2.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77857,
 		"premium": true,
@@ -606882,7 +607391,8 @@
 		"text": "[x]Shoot 5 rays at random\nminions. They give friendly\nminions +2/+2, and deal $2\ndamage to enemy minions.",
 		"flavor": "Never send to know for whom the bell tolls.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -612526,6 +613036,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Give your minions +1/+1 and <b>Elusive</b>.",
 		"flavor": "Using a spell to counter magic - a bit hypocritical don't you think?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -614618,6 +615131,9 @@
 		"health": 3,
 		"text": "[x]Give a friendly minion \n+2 Attack. If it's a \nBeast, give it <b>Rush</b>.",
 		"flavor": "Play dead! Oh…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -621336,6 +621852,9 @@
 		"health": 2,
 		"text": "Give a friendly minion +1/+1. Repeat for each Imp you control.",
 		"flavor": "What type of vial library has 0 vials in it!?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -630214,6 +630733,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a friendly minion +2/+3 and \"<b>Elusive</b> on your opponent's turn.\"",
 		"flavor": "Do you swear to give the buff, the whole buff, and nothing but the buff, so help you Kyrestia?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -640088,6 +640610,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "Whenever a friendly Pirate attacks, give all friendly minions +2/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -650382,7 +650907,8 @@
 		"text": "[x]Give your minions +1\nAttack. Spend 5 <b>Corpses</b>\nto give them +3 instead.",
 		"flavor": "They're just standing there… MENACINGLY!",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -651655,7 +652181,8 @@
 		"text": "<b>Spellcraft:</b> Give a minion +2 Attack until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 80757,
 		"audio2": {
@@ -652780,7 +653307,8 @@
 		"text": "<b>Spellcraft:</b> Give a minion +4 Attack until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 80738,
 		"premium": true,
@@ -664254,6 +664782,7 @@
 		"cost": 2,
 		"text": "[x]Give a minion +1/+1 and\n<b>Rush</b>, <b>Poisonous</b>, <b>Taunt</b>,\n<b>Windfury</b>, <b>Divine Shield</b>,\nor <b>Stealth</b> <i>(at random)</i>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -665455,6 +665984,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -668731,6 +669263,9 @@
 		"health": 3,
 		"text": "Give a minion +2/+1 and draw a card.",
 		"flavor": "You'll actually find more than one tonement here.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -687250,6 +687785,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "[x]Give a minion +2 Attack\nuntil next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsPremiumDbfId": 83919,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -687270,6 +687808,9 @@
 		"spellSchool": "SPELLCRAFT",
 		"techLevel": 1,
 		"text": "[x]Give a minion +4 Attack\nuntil next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsNormalDbfId": 83914,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -697350,6 +697891,9 @@
 		"spellSchool": "FIRE",
 		"text": "[x]Give a minion +1/+1.\nRepeat for each damaged\nfriendly character.",
 		"flavor": "Apply heat directly to the damaged area.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -699985,6 +700529,7 @@
 		"text": "[x]Give a friendly minion\n+3 Attack. Give your hero\n+2 Attack this turn.",
 		"flavor": "For kwell-kell.. for kell… for kwee- for the city!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_HERO_ATTACK"
 		],
 		"artist": "Caroline Gariba",
@@ -700139,7 +700684,8 @@
 		"text": "[x]After your hero attacks,\ngive your minions +1/+1\n<i>(wherever they are).</i>",
 		"flavor": "Hey, give me a minute. I just need to load my.... uh, hope.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -701294,6 +701840,7 @@
 		"flavor": "Don't hate! Coagulate!",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -709111,6 +709658,9 @@
 		"cost": 2,
 		"text": "Give a minion +2/+2 and <b>Spell Damage +2</b>.",
 		"flavor": "Reno claims his hat is brimming with powers, but mostly it’s just brim.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -712272,7 +712822,10 @@
 		],
 		"set": "Tb",
 		"cost": 2,
-		"text": "Fire your Cannons! Give your minions\n+1 Attack."
+		"text": "Fire your Cannons! Give your minions\n+1 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 85348,
@@ -720751,7 +721304,8 @@
 		"text": "[x]<b>Battlecry:</b> Give your other\nminions \"<b>Deathrattle:</b> Give\n your minions +1/+1.\"",
 		"flavor": "In the summer: Hotgill.\nMechanized: Botgill.\nEveryone else: Notgill.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"referencedTags": [
@@ -722362,6 +722916,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +1/+1, then gain Armor equal to its Attack.",
 		"flavor": "You can make your own Earthen Scales at home. Step 1: Roll around in the dirt. Step 2: Magic.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -783602,6 +784159,7 @@
 		"health": 4,
 		"text": "<b>Choose One - </b>Give your minions +1/+2; or Gain 12 Armor; or <b>Discover</b> a Shadow spell.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR",
 			"GENERATES_SPELL",
 			"GENERATES_SHADOW_SPELL"
@@ -785582,6 +786140,9 @@
 		"attack": 1,
 		"health": 1,
 		"text": "Play as a minion or\nGive a minion +1/+1.\n<i>\"Is that food?\nNo that's my pet.\"</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -805668,7 +806229,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Start of Combat:</b> Give\nyour minions +12/+12.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -809084,7 +809646,8 @@
 		"cost": 2,
 		"text": "Give a friendly minion +3/+3. It dies at the end of your turn.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -809110,6 +809673,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "Whenever a friendly <b>Legendary</b> minion attacks, give all friendly minions +2/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -818154,6 +818720,9 @@
 		"cost": 1,
 		"text": "[x]Give a minion +1/+2.\nIf you played a Naga while\nholding this, add a Serpent\nWig to your hand.",
 		"flavor": "Legends say that all those who look into her eyes are turned to plush.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -826286,7 +826855,8 @@
 		"text": "<b>Choose One -</b> Summon five 2/2 Treants;\nor Give your minions +2/+4 and <b>Taunt</b>.",
 		"flavor": "It's more of a drum pentagon, really.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "BOSi Studio",
 		"otherTags": [
@@ -841507,7 +842077,8 @@
 		"health": 9,
 		"text": "After a friendly minion is <b>Reborn</b>, give your minions +1/+3 permanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 95277,
 		"referencedTags": [
@@ -841559,7 +842130,8 @@
 		"health": 18,
 		"text": "After a friendly minion is <b>Reborn</b>, give your minions +2/+6 permanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 95276,
 		"premium": true,
@@ -844223,7 +844795,8 @@
 		"text": "[x]At the end of your turn,\ngive your minions +1/+1\n for each different\nfriendly minion type.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -844320,7 +844893,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack.",
 		"flavor": "This is my Runeblade. There are many like it but this one is mine.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -845249,7 +845823,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"flavor": "Attacks her job with unbridled enthusiasm.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -845773,6 +846348,9 @@
 		"spellSchool": "FROST",
 		"text": "Give a minion +3/+3 and <b>Freeze</b> it.",
 		"flavor": "We'll thaw you out when we find a cure!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -846830,7 +847408,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"flavor": "It's hard to keep a Shattered Sun Cleric down.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -858883,7 +859462,8 @@
 		"flavor": "Their skills will make you jelly.",
 		"mechanics": [
 			"OVERLOAD",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -866261,7 +866841,8 @@
 		"text": "<b>Deathrattle:</b> Give your minions +1/+1.",
 		"flavor": "Who's a cute widdle N'Zoth? You are! Yes you are! Yes you're the cutest widdle N'Zoth in the whole world!!!",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"battlegroundsPremiumDbfId": 58168,
@@ -870096,6 +870677,9 @@
 		"cost": 1,
 		"text": "Give a minion +1/+1.\n<i>(3 Bananas left!)</i>",
 		"flavor": "This card has bananas (spelled: B-A-N-A-N-A-S).",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -870179,7 +870763,8 @@
 		"flavor": "You know someone's cool when their name sounds like a font.",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Rafael Zanchetin",
 		"availableAsDiamond": true,
@@ -870429,7 +871014,8 @@
 		"text": "[x]After you summon a\nminion with more Attack\nthan this, give all friendly\nminions +1 Attack.",
 		"flavor": "\"Oh hey, look! A myth!\"",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Arthur Bozonnet",
 		"audio2": {
@@ -870485,6 +871071,9 @@
 		"cost": 2,
 		"text": "Give a minion +2 Attack and \"Excess damage dealt by attacks hits the enemy hero.\"",
 		"flavor": "I saw it! It's big, scary, and blue!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -876107,6 +876696,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "Give your minions +2/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"referencedTags": [
 			"TAUNT"
@@ -877040,6 +877632,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Give a minion +1/+1.\n<i>(2 Bananas left!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -877063,6 +877658,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Give a minion +1/+1.\n<i>(Last Banana!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -879425,7 +880023,8 @@
 		"health": 7,
 		"text": "[x]After you summon a\n minion in combat, give\n your minions +3 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 97556,
 		"audio2": {
@@ -879474,7 +880073,8 @@
 		"health": 14,
 		"text": "[x]After you summon a\n minion in combat, give\n your minions +6 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 97555,
 		"premium": true,
@@ -882008,6 +882608,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -882041,6 +882644,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Windfury</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -882062,6 +882668,7 @@
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Divine Shield</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -882085,6 +882692,7 @@
 		"cost": 0,
 		"text": "Give a minion +5/+5 and <b>Reborn</b>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"otherTags": [
@@ -882640,6 +883248,9 @@
 		"set": "Titans",
 		"cost": 1,
 		"text": "Give a friendly minion +3 Attack.\nIt gains <b>Stealth</b> until\nyour next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -891365,7 +891976,8 @@
 		"cost": 0,
 		"text": "Give your other\nminions +2/+2.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vika Yarova",
 		"hideStats": true
@@ -892928,6 +893540,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give your minions +2/+2. Costs (1) less\nfor each Treant you've summoned this game.",
 		"flavor": "Calling this an 8 mana card is missing the forest for the trees.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"audio2": {
 			"BASIC_play": {
@@ -893078,6 +893693,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Give a friendly\nminion +3/+3 until your next turn.",
 		"flavor": "Then, it lives. Horribly.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Grafit Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -896726,7 +897344,8 @@
 		"text": "[x]<b>Choose One -</b> Give a friendly\nminion +2 Attack and <b>Rush</b>;\nor +2 Health and <b>Lifesteal</b>.",
 		"flavor": "His name? Stan.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -896778,6 +897397,9 @@
 		"set": "Audiopocalypse",
 		"cost": 2,
 		"text": "Give a friendly minion +2 Attack and <b>Rush</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -908803,7 +909425,8 @@
 		"text": "<b>Deathrattle:</b> Give your minions +1 Attack.",
 		"flavor": "She simply refuses to ask for directions.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"battlegroundsPutridicePool1": true,
@@ -909177,7 +909800,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +4/+4 and <b>Taunt</b>.",
 		"flavor": "Attacks her job with unbridled enthusiasm.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"otherTags": [
@@ -910700,7 +911324,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1 Attack.",
 		"flavor": "This is my Runeblade. There are many like it but this one is mine.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"battlegroundsPutridicePool2": true,
@@ -910806,7 +911431,8 @@
 		"text": "<b>Battlecry:</b> Give a friendly minion +1/+1.",
 		"flavor": "It's hard to keep a Shattered Sun Cleric down.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"battlegroundsPutridicePool2": true,
@@ -914641,6 +915267,9 @@
 		"cost": 4,
 		"text": "Give a minion +3/+3 and a random <b>Bonus Effect</b>. When it dies, summon a Chameleon.",
 		"flavor": "What mount? I don't see anything…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -915819,6 +916448,9 @@
 		"cost": 2,
 		"text": "[x]Give a minion +2/+3.\nIf it has a minion type,\ndraw one of that type.",
 		"flavor": "Textbook big-sibling and little-sibling relationship.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917943,6 +918575,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3 Attack.",
 		"flavor": "\"As in, you MIGHT want to get out of my way.\" - Toad Mackle, recently buffed.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -918137,7 +918772,8 @@
 		"text": "<b>Echo</b>\nGive a minion +1/+2.",
 		"flavor": "Weirdly, the bells stop ringing after 5.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -918259,6 +918895,7 @@
 		"text": "Give a minion\n+3 Attack and <b>Divine Shield</b>.",
 		"flavor": "\"Arf! Arf! Arf!\" - Seal of Champions",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -918348,6 +918985,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
 		"flavor": "Given the number of kings who have been assassinated, are you sure you want their blessing?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -919589,7 +920229,8 @@
 		"health": 5,
 		"text": "[x]After you play an Elemental,\ngive your minions +2 Attack.\n<i> (Swaps to Health next turn!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsPremiumDbfId": 100721,
@@ -919733,7 +920374,8 @@
 		"health": 10,
 		"text": "[x]After you play an Elemental,\ngive your minions +4 Attack.\n<i> (Swaps to Health next turn!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsNormalDbfId": 100718,
@@ -920405,6 +921047,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +1/+2.",
 		"flavor": "Every year a few paladins get disqualified from the Westfall weight lifting championship for using Divine Strength.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -921135,6 +921780,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Give your minions +1/+1 and <b>Elusive</b>.",
 		"flavor": "Using a spell to counter magic - a bit hypocritical don't you think?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -921465,7 +922113,8 @@
 		"text": "[x]Give your minions +1\nAttack. Spend 5 <b>Corpses</b>\nto give them +3 instead.",
 		"flavor": "They're just standing there… MENACINGLY!",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -926534,7 +927183,8 @@
 		"text": "Give a friendly minion +2/+2. Deal\nits Attack damage to\nall other minions.",
 		"flavor": "Finders keepers, losers DIE.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -926959,6 +927609,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +3 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -926979,6 +927632,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Give a minion +4/+4. <i>(+4 Attack/+4 Health)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -930786,7 +931442,8 @@
 		"health": 8,
 		"text": "After you play a Tier {0} minion, progress to the\nnext Tier and give your minions +1/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -930848,7 +931505,8 @@
 		"health": 16,
 		"text": "After you play a Tier {0} minion, progress to the\nnext Tier and give your minions +2/+4.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -932823,7 +933481,8 @@
 		"text": "Whenever you get a minion you already have, give your minions +2/+2.",
 		"mechanics": [
 			"BG_SOLO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 101564,
 		"audio2": {
@@ -932913,7 +933572,8 @@
 		"health": 10,
 		"text": "Whenever you get a minion you already have, give your minions +4/+4.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 101562,
 		"premium": true,
@@ -950322,7 +950982,8 @@
 		"text": "[x]<b>Tradeable</b>\nGive a minion +2/+3.\nAfter you <b>Trade</b> this, give\na friendly minion <b>Rush</b>.",
 		"flavor": "Reserved for Edwin’s favorite lapdogs.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -950545,6 +951206,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+1.\nDraw a card.",
 		"flavor": "When it meets the Hand of Gul'dan, they're SHAKING.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -955630,6 +956294,9 @@
 		"cost": 1,
 		"text": "Give a minion +1/+1 and \"<b>Deathrattle:</b> Get an Explorer's Hat.\"",
 		"flavor": "Harrison Jones was disappointed that he didn't get to be part of the League of Explorers, but his hat did.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -964620,7 +965287,8 @@
 		"text": "Give a minion +2 Attack. <b>Combo:</b> +4 Attack instead.",
 		"flavor": "\"I'm cold blooded, check it and see!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
@@ -966742,7 +967410,8 @@
 		"cost": 4,
 		"text": "<b>Casts When Drawn</b>\nGive your minions +2/+2.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -967405,6 +968074,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Summon a random\n2-Cost minion.",
 		"flavor": "What's Millhouse Manastorm doing in Silvermoon?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -968201,7 +968873,8 @@
 		"text": "<b>Inspire:</b> Give your other minions +1/+1.",
 		"flavor": "An elegant gorilla, for a more civilized age.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -976353,7 +977026,8 @@
 		"health": 2,
 		"text": "<b>Battlecry:</b> Give a minion +1/+1 for each type\nyou control.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103669,
@@ -976394,7 +977068,8 @@
 		"health": 4,
 		"text": "<b>Battlecry:</b> Give a minion +2/+2 for each type\nyou control.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103668,
@@ -985036,6 +985711,7 @@
 		"faction": "NEUTRAL",
 		"text": "Give a friendly minion +1/+1\nand <b>Divine Shield</b>.\n(Swaps to Get on the Floor)",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -987758,7 +988434,8 @@
 		"cost": 1,
 		"text": "Give a friendly minion +2/+2. Deal $2 damage to a random enemy minion.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
@@ -999346,7 +1000023,8 @@
 		"text": "<b><b>Reborn</b>. Deathrattle:</b> Give your minions +1/+1.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 105443,
 		"otherTags": [
@@ -999427,7 +1000105,8 @@
 		"text": "<b><b>Reborn</b>. Deathrattle:</b> Give your minions +2/+2.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 105440,
 		"otherTags": [
@@ -1003247,6 +1003926,9 @@
 		"cost": 3,
 		"text": "Give all friendly minions +2/+1.\n<i>(+2 Attack/+1 Health)</i>",
 		"flavor": "They're just standing there… MENACINGLY!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Thomas Tenery"
 	},
 	{
@@ -1003800,6 +1004482,9 @@
 		"cost": 4,
 		"text": "Summon a 1/2 Mech with <b>Divine Shield</b> and <b>Taunt</b>. Give your minions +1/+2.",
 		"flavor": "HOW LOW! HOW LOW! HOW LOW!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1004334,6 +1005019,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give a minion +1/+1 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1010163,7 +1010851,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Gives your minions +1 Attack. [DNT]"
+		"text": "Gives your minions +1 Attack. [DNT]",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106442,
@@ -1010292,7 +1010983,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Gives your minions +2 Attack. [DNT]"
+		"text": "Gives your minions +2 Attack. [DNT]",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106449,
@@ -1010384,6 +1011078,9 @@
 		"cost": 5,
 		"health": 8,
 		"text": "[x]Give a friendly minion\n+3 Attack and <b>Rush</b>.\nTurn back into a minion.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1011459,7 +1012156,8 @@
 		"text": "<b>Battlecry:</b> Give a minion +3/+3 and <b>Freeze</b> it.",
 		"flavor": "It's really hard to book an appointment, she always gives her clients the cold shoulder.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mike Sass",
 		"otherTags": [
@@ -1011815,6 +1012513,9 @@
 		"set": "Perils_in_paradise",
 		"cost": 1,
 		"text": "Give a minion +1/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Caroline Gariba",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1014514,7 +1015215,8 @@
 		"health": 7,
 		"text": "Whenever a friendly Pirate attacks, give all friendly minions +3/+1.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 106854,
 		"audio2": {
@@ -1014576,7 +1015278,8 @@
 		"health": 14,
 		"text": "Whenever a friendly Pirate attacks, give all friendly minions +6/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 106852,
 		"premium": true,
@@ -1025909,6 +1026612,7 @@
 		"flavor": "Most souvenirs are considered tacky and soulless. This one is certainly not one of those things!",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Alex Stone",
@@ -1026100,7 +1026804,8 @@
 		"flavor": "Used to be called Wave Pool Splasher until 'The Incident'.",
 		"mechanics": [
 			"BATTLECRY",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"audio2": {
@@ -1026922,7 +1027627,8 @@
 		"spellSchool": "TAVERN",
 		"text": "[x]Give your minions +2\nAttack. <i>(Improves by +2\nAttack after this is\n <b>Passed</b>!)</i>",
 		"mechanics": [
-			"BG_DUO_EXCLUSIVE"
+			"BG_DUO_EXCLUSIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1043571,7 +1044277,8 @@
 		"flavor": "Dirdra is a big believer in green energy.",
 		"mechanics": [
 			"STARSHIP_PIECE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vlad Botos",
 		"availableAsSignature": true,
@@ -1047787,7 +1048494,8 @@
 		"health": 11,
 		"text": "After you summon a minion in combat, give your minions +4 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 110667,
 		"audio2": {
@@ -1047828,7 +1048536,8 @@
 		"health": 22,
 		"text": "After you summon a minion in combat, give your minions +8 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 110666,
 		"premium": true,
@@ -1053900,7 +1054609,8 @@
 		"flavor": "This filtered water really cleanses the spirit.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"audio2": {
@@ -1054325,6 +1055035,9 @@
 		"cost": 4,
 		"text": "Add 8 Bananas to your hand. Any that can't fit are randomly fed to friendly minions in play.",
 		"flavor": "Why aren't the bananas randomly split???",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"audio2": {
 			"BASIC_play": {
@@ -1057939,6 +1058652,7 @@
 		"text": "Give a minion +1/+1 and <b>Divine Shield</b>. Costs (0) if you played an adjacent card this turn.",
 		"flavor": "I can see your halo. HALO. Haaaalo.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Vika Yarova",
@@ -1061497,7 +1062211,8 @@
 		"text": "<b>Echo</b>\nGive a minion +1/+2 and <b>Rush</b>.",
 		"flavor": "Speed. I am speed.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -1061771,6 +1062486,9 @@
 		"spellSchool": "FEL",
 		"text": "[x]Give a minion +3/+3.\nIf it's a Demon, your\nnext one costs (2) less.",
 		"flavor": "Archimonde INSISTS on calling it a stratagem instead of a strategy because it \"sounds cooler.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1068823,6 +1069541,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2. Summon a random\n2-Cost minion.",
 		"flavor": "What's Millhouse Manastorm doing in Silvermoon?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -1068931,6 +1069652,9 @@
 		"cost": 5,
 		"text": "Give a minion +2/+6 and <b>Taunt</b>. When it dies, summon a Stegodon.",
 		"flavor": "What beats cavalry? Dinosaur cavalry.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -1069837,7 +1070561,8 @@
 		"flavor": "You can only have two in your deck because we are <i>confident</i> that the Draenei will never run into any dire situations that would warrant any more!",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Timur Shevtsov",
 		"audio2": {
@@ -1070256,6 +1070981,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Give a friendly minion +4/+4 until end of turn. Then, it dies. Horribly.",
 		"flavor": "We cannot even describe how horrible the death is. It's CRAZY bad! Maybe worse than that. Just don't do it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -1073513,7 +1074241,8 @@
 		"text": "Give a minion +3/+3. If this costs (0), return this to your hand\nat the end of your turn.",
 		"flavor": "The sacred texts!!",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1075725,7 +1076454,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Start of Combat:</b> Give your minions +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1076139,6 +1076869,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Give a minion +4/+4 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -1076560,6 +1077293,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +2/+2. Summon two copies of it.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -1113417,7 +1114153,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "[x]Whenever you would\nsummon a minion that\ndoesn't fit in your warband,\ngive your minions +5 Attack.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -1114879,6 +1115616,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Give a minion +3/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -1115598,7 +1116338,8 @@
 		"flavor": "He handpicked Malfurion, and not Illidan, to become the first druid, therefore ensuring an endless cycle of sibling rivalry.",
 		"mechanics": [
 			"CHOOSE_THRICE",
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "James Ryman",
 		"availableAsSignature": true,
@@ -1116681,7 +1117422,8 @@
 		"text": "Give your minions +1 Attack. Give your Zerg an extra +1/+1.",
 		"flavor": "\"Survival of Swarm dependent on evolution, iteration. Trust process, trust sequences. Swarm will not fail.\" - Abathur",
 		"mechanics": [
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"audio2": {
@@ -1121168,7 +1121910,8 @@
 		"text": "[x]<b><b>Spellcraft:</b> Choose One -\n</b>Give your minions\n+4 Attack; or +4 Health.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114100,
 		"audio2": {
@@ -1121217,7 +1121960,8 @@
 		"text": "[x]<b><b>Spellcraft:</b> Choose One -\n</b>Give your minions\n+8 Attack; or +8 Health.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Joseph Weston",
 		"battlegroundsNormalDbfId": 114099,
@@ -1121261,7 +1122005,8 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "<b>Choose One -</b> Give your minions +4 Attack; or +4 Health.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114102
 	},
@@ -1121281,7 +1122026,8 @@
 		"techLevel": 4,
 		"text": "<b>Choose One -</b> Give your minions +8 Attack; or +8 Health.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114101,
 		"premium": true
@@ -1124305,6 +1125051,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Give a minion +2/+2. If it is <b><b>Silence</b>d</b>,\ndraw a card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vika Yarova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1130971,7 +1131720,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Give your minions\n+4 Attack."
+		"text": "Give your minions\n+4 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 114384,
@@ -1131013,6 +1131765,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Give your minions\n+8 Attack.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"premium": true
 	},
 	{
@@ -1131562,7 +1132317,8 @@
 		"health": 11,
 		"text": "[x]After a friendly\n<b>Deathrattle</b> minion dies,\ngive your minions +2/+2\npermanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114472,
 		"referencedTags": [
@@ -1131614,7 +1132370,8 @@
 		"health": 22,
 		"text": "[x]After a friendly\n<b>Deathrattle</b> minion dies,\ngive your minions +4/+4\npermanently.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114471,
 		"premium": true,
@@ -1133023,6 +1133780,9 @@
 		"spellSchool": "ARCANE",
 		"text": "[x]Summon three 2/3\nElementals with <b>Taunt</b>.\nIf your board is full, give\nyour minions +1/+1.",
 		"flavor": "Which one you ask? Uhh, all of them.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1136856,6 +1137616,9 @@
 		"spellSchool": "NATURE",
 		"text": "[x]Give a minion +2/+2\nand \"<b>Deathrattle:</b> Give a\nfriendly minion +2/+2\nand this <b>Deathrattle</b>.\"",
 		"flavor": "Look before you leap.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1138142,7 +1138905,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Start of Combat:</b> Give your minions +6/+6.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"otherTags": [
@@ -1141910,6 +1142674,9 @@
 		"spellSchool": "FIRE",
 		"text": "Give your minions +1/+1. Discard a random Nature spell to give them +1/+1 more.",
 		"flavor": "\"Did you bring water?\"\n\"I THOUGHT YOU WERE BRINGING THE WATER!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Timur Shevtsov"
 	},
 	{
@@ -1141973,7 +1142740,8 @@
 		"text": "<b>Battlecry:</b> If you've used\nyour Hero Power this turn,\ngive a friendly minion\n+1/+2 and <b>Rush</b>.",
 		"flavor": "Charma, charma, charma, charma, charma chameleon\nYou combust and glow, you combust and glow...",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1142257,6 +1143025,9 @@
 		"spellSchool": "ARCANE",
 		"text": "[x]Give a minion +3/+3.\n<i>(Cast 3 spells to return this\nto your hand when played.)</i>",
 		"flavor": "UM ACTUALLY THAT’S A WANING CRESCENT",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1142292,6 +1143063,9 @@
 		"cost": 3,
 		"spellSchool": "ARCANE",
 		"text": "Give a minion +3/+3. Add a Light of the New Moon to your hand.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1161868,7 +1162642,8 @@
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "A. J. Nazzaro",
 		"assembleHalves": {
@@ -1168697,7 +1169472,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Gives your minions +3/+3. [DNT]"
+		"text": "Gives your minions +3/+3. [DNT]",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 117455,
@@ -1168765,6 +1169543,9 @@
 		"rarity": "Legendary",
 		"cost": 10,
 		"text": "Give your other minions +1/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen"
 	},
 	{
@@ -1170278,7 +1171059,8 @@
 		"health": 9,
 		"text": "[x]Whenever you add 3 cards\nto your hand, give your other\n minions +1/+1. <i>(3 left!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1170330,7 +1171112,8 @@
 		"health": 18,
 		"text": "[x]Whenever you add 3 cards\nto your hand, give your other\n minions +2/+2. <i>(3 left!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1172167,7 +1172950,8 @@
 		"durability": 5,
 		"text": "[x]After your hero attacks,\ngive your minions +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1176605,7 +1177389,8 @@
 		"text": "After your team <b>Passes</b>, give your minions\n+2 Attack.",
 		"mechanics": [
 			"BG_DUO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"BACON_PASS_TOOLTIP"
@@ -1176774,7 +1177559,8 @@
 		"text": "<b>Spellcraft:</b> Give a minion +30/+30 until next turn.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1176797,6 +1177583,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "[x]Give a minion +30/+30\nuntil next turn.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1176984,6 +1177773,7 @@
 		"flavor": "Ido, therefore I am.",
 		"mechanics": [
 			"AURA",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"GENERATES_SPELL",
 			"GENERATES_HOLY_SPELL"
@@ -1177050,6 +1177840,7 @@
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+2 and <b>Divine Shield</b>. <i>(This stays in your hand while Ido is alive!)</i>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Slawomir Maniak",
@@ -1178117,6 +1178908,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a friendly minion +2/+3 and \"<b>Elusive</b> on your opponent's turn.\"",
 		"flavor": "Do you swear to give the buff, the whole buff, and nothing but the buff, so help you Kyrestia?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -1180265,6 +1181059,9 @@
 		"health": 3,
 		"text": "Give a minion +2/+1 and draw a card.",
 		"flavor": "You'll actually find more than one tonement here.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -1181397,6 +1182194,9 @@
 		"health": 3,
 		"text": "[x]Give a friendly minion \n+2 Attack. If it's a \nBeast, give it <b>Rush</b>.",
 		"flavor": "Play dead! Oh…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -1181631,6 +1182431,9 @@
 		"health": 2,
 		"text": "Give a friendly minion +1/+1. Repeat for each Imp you control.",
 		"flavor": "What type of vial library has 0 vials in it!?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -1184521,7 +1185324,8 @@
 		"text": "[x]Shoot 5 rays at random\nminions. They give friendly\nminions +2/+2, and deal $2\ndamage to enemy minions.",
 		"flavor": "Never send to know for whom the bell tolls.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -1188228,7 +1189032,8 @@
 		"text": "At the end of your next turn, give your minions +2/+2.",
 		"flavor": "Don't count your dinos before they ha- Ok...now you can count them.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1188561,7 +1189366,8 @@
 		"flavor": "Baby longnecks are unfortunately not called shortnecks.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Todd Harris",
 		"assembleHalves": {
@@ -1189504,7 +1190310,8 @@
 		"text": "[x]Give your minions\n+1 Attack and <b>Rush</b>. They\ndie at the end of your turn.",
 		"flavor": "When you're looking for lethal, you might have to break a few eggs.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"referencedTags": [
@@ -1206855,6 +1207662,9 @@
 		"spellSchool": "HOLY",
 		"text": "Give a friendly minion +4/+4 and \"<b>Deathrattle:</b> Summon a random 4-Cost minion.\"",
 		"flavor": "#Blessed",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1211811,6 +1212621,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Laura Galiano",
@@ -1211865,6 +1212676,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 119921,
@@ -1218182,6 +1218994,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 1,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +2 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
 		},
@@ -1219267,6 +1220082,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 2,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +3 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1219289,6 +1220107,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 3,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +4 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -1219311,6 +1220132,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 4,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +5 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 5
 		},
@@ -1219333,6 +1220157,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 5,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +6 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 6
 		},
@@ -1219355,6 +1220182,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 6,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +8 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 8
 		},
@@ -1219377,6 +1220207,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 7,
 		"text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +10 Attack.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 10
 		},
@@ -1221081,7 +1221914,8 @@
 		"text": "Whenever you play a card,\ngive your minions +1/+1. <i>(Morphs each turn!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsPremiumDbfId": 120385,
@@ -1221140,7 +1221974,8 @@
 		"text": "Whenever you play a card,\ngive your minions +2/+2. <i>(Morphs each turn!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsNormalDbfId": 120383,
@@ -1223592,6 +1224427,10 @@
 		"cost": 1,
 		"text": "[x]Give your minions +1/+1.\nShuffle 2 Shreds of Time\ninto your deck.",
 		"flavor": "I thought I signed up to go to the Tropic Continuity...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK",
+			"DAMAGES_YOUR_HERO"
+		],
 		"artist": "Zoltan Boros",
 		"relatedCardDbfIds": [
 			120483
@@ -1223614,7 +1224453,8 @@
 		"text": "Deal $6 damage split among all enemies. Shuffle 2 Shreds of Time into your deck.",
 		"flavor": "Kinda tachy if you ask me.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Kevin Sidharta",
 		"relatedCardDbfIds": [
@@ -1229021,6 +1229861,9 @@
 		"set": "Across_the_timeways",
 		"cost": 1,
 		"text": "[x]Give a minion +1/+1.\n<i>(This stays in your hand.)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Felideus Bubastis",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229568,6 +1230411,9 @@
 		"health": 3,
 		"text": "[x]Give a minion +2/+1.\n<i>Advance to the present!</i>",
 		"flavor": "Before the trogg invasion, Gnomeregan was a thriving, high-tech metropolis.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229593,7 +1230439,8 @@
 		"health": 3,
 		"text": "[x]Give a minion +2/+1\nand \"<b>Deathrattle:</b> Deal 2\ndamage to the enemy hero.\"\n<i>Advance to the future!</i>",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
@@ -1229623,6 +1230470,7 @@
 		"text": "[x]Give a minion\n+2/+1, <b>Divine Shield</b>,\nand \"<b>Deathrattle:</b> Deal 2\ndamage to the enemy hero.\"",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Kevin Sidharta",
@@ -1231013,6 +1231861,7 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "Give a minion +2/+2.\nIf it's a Naga, also give it <b>Reborn</b> until next turn.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsPremiumDbfId": 120897,
@@ -1231039,6 +1231888,7 @@
 		"techLevel": 4,
 		"text": "Give a minion +4/+4.\nIf it's a Naga, also give it <b>Reborn</b> until next turn.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 120896,
@@ -1234053,7 +1234903,8 @@
 		"text": "[x]<b>Battlecry:</b> If every minion in\nyour deck shares a minion type,\ngive your other minions +2/+2\n<i>(wherever they are)</i>.",
 		"flavor": "\"Let me esho you around!\"",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsSignature": true,
@@ -1238251,7 +1239102,8 @@
 		"health": 6,
 		"text": "<b>Battlecry:</b> Give your other\nminions +2/+2.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsDiamond": true,
 		"referencedTags": [
@@ -1239477,7 +1240329,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Avenge (2):</b> Give your minions +1/+1.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Gabriel Lopes"
 	},
@@ -1239496,7 +1240349,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Avenge (2):</b> Give your minions +4/+4.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1239527,7 +1240381,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "[x]Get an Archlich Kel'Thuzad.\nAfter you destroy a minion\noutside combat, give\nyour minions +2/+2.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1267324,7 +1268179,8 @@
 		"text": "[x]<b>Shatter</b>\nGive a friendly minion\n+2/+3 and <b>Elusive</b>.\nSummon a copy of it.122876Give a friendly minion\n+2/+3 and <b>Elusive</b>.\nSummon a copy of it.",
 		"flavor": "I know the card halves fit\n'cause I watched them break apart",
 		"mechanics": [
-			"SHATTER"
+			"SHATTER",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 122876,
@@ -1267373,7 +1268229,8 @@
 		"text": "<b>Shattered</b>\nGive a friendly minion\n+2/+3 and <b>Elusive</b>.",
 		"mechanics": [
 			"EVIL_GLOW",
-			"SHATTERED"
+			"SHATTERED",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 122877,
@@ -1267805,6 +1268662,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Give a minion +1/+1.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1267835,6 +1268695,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Give a minion +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1269041,7 +1269904,8 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"ELUSIVE",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kati Sarin",
 		"assembleHalves": {
@@ -1269845,6 +1270709,9 @@
 		"spellSchool": "NATURE",
 		"text": "Give a friendly minion +1/+1 for each minion you control.",
 		"flavor": "The druids learned how to do this from a vile library.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Milica Celikovic",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1274015,6 +1274882,7 @@
 		"flavor": "First, we're going to board zones A through C, then take off, loop around the airport just for fun, come back down, then Economy can board.",
 		"mechanics": [
 			"SHATTER",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"tags": {
@@ -1274169,6 +1275037,7 @@
 		"mechanics": [
 			"EVIL_GLOW",
 			"SHATTERED",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "BOSi Studio",
@@ -1291798,7 +1292667,8 @@
 		"text": "<b>Prepare</b>\nGive a minion +5/+5 and <b>Lifesteal</b>.",
 		"flavor": "I've <b>Prepared</b> for this moment my whole life sentence.",
 		"mechanics": [
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1296225,7 +1297095,8 @@
 		"flavor": "Must have been the wind.",
 		"mechanics": [
 			"BATTLECRY",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"availableAsSignature": true,
@@ -1298565,6 +1299436,9 @@
 		"set": "Battlegrounds",
 		"cost": 2,
 		"text": "Give a friendly minion +6/+6 and <b>Taunt</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -1302060,7 +1302934,8 @@
 		"cost": 3,
 		"text": "Give a minion +3 Attack.\nThis costs <b>Corpses</b> instead of Mana.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
@@ -1303629,6 +1304504,9 @@
 		"set": "Violet_hold",
 		"cost": 4,
 		"text": "Give a minion\n+4/+4 and <b>Rush</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1314419,7 +1315297,8 @@
 		"text": "Give a minion +3 Attack. If it's <b><b>Stealth</b>ed</b>, deal its Attack damage to a random enemy minion.",
 		"flavor": "Be very very quiet... I'm hunting Defias.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -1315108,6 +1315987,7 @@
 		"text": "Give a minion +2/+3,\n<b>Reborn</b>, and <b>Taunt</b>.",
 		"flavor": "That hay ain't gonna toss itself!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Jakub Kasper",
@@ -1334986,7 +1335866,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Melvin Chan",
 		"assembleHalves": {
@@ -1351403,7 +1352284,8 @@
 		"text": "<b>Battlecry:</b> If you've cast a Nature spell while holding this, give your other minions +1/+1.",
 		"flavor": "A mother of plants in mother of pearl.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov"
 	},
@@ -1351526,6 +1352408,7 @@
 		"flavor": "Don't hate! Coagulate!",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -1353386,7 +1354269,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"assembleHalves": {
@@ -1356143,6 +1357027,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Destroy a minion. Restore the minion's Health to its owner.",
 		"flavor": "\"I swear, it's not what it looks like, they're eating me!\"",
+		"mechanics": [
+			"RESTORE_HEALTH"
+		],
 		"artist": "Slawomir Maniak",
 		"availableAsSignature": true,
 		"otherTags": [
@@ -1366689,7 +1367576,8 @@
 		"text": "<b>Combo:</b> Give a friendly minion +4 Attack.",
 		"flavor": "You don't have to be crazy to work here, but it helps.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -1368654,6 +1369542,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "Give a minion +2/+3.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Sergey Tsvelykh",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1369025,7 +1369916,8 @@
 		"spellSchool": "SHADOW",
 		"text": "In 2 turns, give\nyour minions +6/+6 <i>(wherever they are)</i>.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2,
@@ -1386651,7 +1387543,8 @@
 		"flavor": "It would be truly terrifying if a void creature came forth from the void with an un-apostrophized name.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"assembleHalves": {
@@ -1393359,7 +1394252,8 @@
 		"health": 2,
 		"text": "<b>Activate:</b> Give a minion +1/+1 (one per turn)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1393603,7 +1394497,8 @@
 		"health": 2,
 		"text": "<b>Activate:</b> Give a minion +1/+1 (cost 1 gold)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{

@@ -1042,7 +1042,8 @@
 		"text": "<b>二選一：</b>賦予你其他手下+2/+2，或召喚兩個有<b>嘲諷</b>的2/2樹人",
 		"flavor": "是的，他是個半神。不，他不需要穿上衣。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -1842,6 +1843,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下\n+3攻擊力",
 		"flavor": "「我現在有讓你閃一邊的<b>力量</b>了。」-剛被祝福加持的蛤蟆邁克如是說。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -2833,7 +2837,8 @@
 		"text": "<b>二選一：</b>賦予一個手下+4攻擊力，\n或+4生命值及<b>嘲諷</b>",
 		"flavor": "德魯伊們說這叫「自然印記」。其他人則說他們「該洗澡了」。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -3980,6 +3985,9 @@
 		"cost": 0,
 		"spellSchool": "SHADOW",
 		"text": "賦予一個手下+5/+5。在你下回合開始時，摧毀它",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -4359,7 +4367,8 @@
 		"text": "<b>戰吼：</b>本回合賦予一個手下+2攻擊力",
 		"flavor": "把我加進你的套牌裡，蠢蛋！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -4675,7 +4684,8 @@
 		"text": "賦予一個手下+2攻擊力。<b>連擊：</b>改為+4攻擊力",
 		"flavor": "「我是冷血動物，你摸摸看！」",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -6008,6 +6018,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "賦予一個友方手下+1/+1。<i>(+1攻擊力/+1生命值)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -6459,6 +6472,9 @@
 		"faction": "NEUTRAL",
 		"text": "賦予一個\n友方手下+2攻擊力\n及<b>衝鋒</b>",
 		"flavor": "「喂！喂！慢一點啊！」-某個不是戰士的手下",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -6562,7 +6578,8 @@
 		"text": "<b>戰吼：</b>本回合賦予一個手下+2攻擊力",
 		"flavor": "黑鐵礦的守護者。考慮到熔煉地點的話，黑鐵礦應該是最煩人的礦石了。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -8774,6 +8791,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "賦予一個手下+4攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Clint Langley",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -9638,7 +9658,8 @@
 		"text": "<b>二選一：</b>賦予你的手下+1/+1，或召喚一隻3/2獵豹",
 		"flavor": "永遠別跟獵豹對視。還是「要與獵豹正面對視」？反正是這兩種的其中一種就對了。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -11803,7 +11824,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1/+1",
 		"flavor": "他們最愛萃取自太陽之井的魔力礦泉水！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -14785,7 +14807,8 @@
 		"text": "<b>戰吼：</b>賦予兩側的手下+1/+1及<b>嘲諷</b>",
 		"flavor": "你可能會覺得阿古斯並不需要這麼多的保護。其實它需要。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"battlegroundsPremiumDbfId": 57404,
@@ -16819,6 +16842,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "賦予你的手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -16942,6 +16968,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予一個友方手下+4/+4直到回合結束。然後它會悲慘地死去",
 		"flavor": "我們根本無法描述這種死亡有多悲慘。像瘋狂一般的慘啊！也許比那樣還糟。反正別這麼做就對了。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -19100,6 +19129,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+4/+4。<i>(+4攻擊力/+4生命值)</i>",
 		"flavor": "歷史上被暗殺的國王這麼多，你確定你還要他們的祝福？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -22922,7 +22954,10 @@
 		"set": "Legacy",
 		"cost": 8,
 		"faction": "NEUTRAL",
-		"text": "賦予你其他手下+2/+2"
+		"text": "賦予你其他手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1147,
@@ -23195,6 +23230,9 @@
 		"faction": "NEUTRAL",
 		"text": "本回合\n賦予你的手下\n+3攻擊力",
 		"flavor": "呃嗚喔哇啊啊啊啊啊！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -26135,7 +26173,10 @@
 		"set": "Missions",
 		"rarity": "Common",
 		"cost": 3,
-		"text": "賦予你的手下+2/+2\n<i>(+2攻擊力/+2生命值)</i>"
+		"text": "賦予你的手下+2/+2\n<i>(+2攻擊力/+2生命值)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1673,
@@ -26613,6 +26654,9 @@
 		"set": "Legacy",
 		"cost": 1,
 		"text": "賦予一個手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -31620,6 +31664,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "賦予一個手下+4/+4及<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -32008,6 +32055,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+2/+4及\n<b>法術傷害+1</b>",
 		"flavor": "據說費倫每天要收到幾百封希望他的祝福能做成護身符的請求。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -33285,7 +33335,8 @@
 		"text": "<b>二選一：</b>召喚\n5個幽光，或賦予一個手下+5/+5及<b>嘲諷</b>",
 		"flavor": "不用擔心，我們把替這張卡牌命名的人開除了。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Trent Kaniuga",
 		"otherTags": [
@@ -38667,6 +38718,9 @@
 		"set": "Gvg",
 		"cost": 1,
 		"text": "賦予一個手下+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nutchapol Thitinunthakorn",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -46725,7 +46779,8 @@
 		"text": "<b>激勵：</b>賦予你的其他手下+1/+1",
 		"flavor": "牠想把自己取名叫「凱撒」。",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -49587,7 +49642,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+2攻擊力",
 		"flavor": "槍僮是獸人軍隊裡最基礎的階級，但奇怪的是，獸人似乎不太用長槍。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyson Murphy",
 		"otherTags": [
@@ -51578,7 +51634,8 @@
 		"text": "<b>秘密：</b>當你的回合開始時，賦予你的手下+1/+1",
 		"flavor": "想要在競賽中取勝有兩種方式：發揮不屈不撓的運動精神，或是把競爭對手全都幹掉。",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson"
 	},
@@ -52088,6 +52145,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "賦予一個手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -52516,7 +52576,8 @@
 		"health": 12,
 		"text": "[x]在你的回合開始\n時，賦予你的手下\n+3攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -53152,6 +53213,7 @@
 		"text": "賦予一個手下\n+3攻擊力和<b>聖盾術</b>",
 		"flavor": "這個徽印實用多了。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -59702,6 +59764,9 @@
 		"cost": 1,
 		"text": "賦予一個手下+1/+1和<i><b>死亡之聲：</b>獲得一張探險者之帽</i>",
 		"flavor": "哈里遜‧瓊斯對於無法參加這次《探險者協會》的演出感到相當失望。不過，至少有他的帽子當代表。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -59743,6 +59808,9 @@
 		"cost": 7,
 		"text": "賦予你的手下+2/+2。你場上每個魚人使消耗減少(1)",
 		"flavor": "魚人越多，黏液也越多！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Andrius Matijoshius",
 		"audio2": {
 			"BASIC_play": {
@@ -61596,6 +61664,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "賦予你的手下+1/+1及<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -61927,6 +61998,9 @@
 		"set": "Loe",
 		"cost": 10,
 		"text": "賦予一個手下+10/+10",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -64436,6 +64510,9 @@
 		"spellSchool": "NATURE",
 		"text": "你的每個圖騰可以賦予一個手下+1/+1",
 		"flavor": "經典時尚品牌在周年慶期間推出全新系列的大地圖騰，全國各地專櫃皆有銷售。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -65349,6 +65426,9 @@
 		"cost": 2,
 		"text": "賦予一個手下+2/+2。如果該手下是野獸，抽一張牌",
 		"flavor": "亞煞拉懼到此一遊。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Efrem Palacios",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66028,6 +66108,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予一個\n手下+2/+6",
 		"flavor": "沒想到被觸手緊緊包纏的效果這麼好！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jesper Ejsing",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66700,7 +66783,8 @@
 		"text": "<b>戰吼：</b>放兩根香蕉到你的手中",
 		"flavor": "只要你手上有蕉，誰都動不了你！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Sam Nielson",
 		"relatedCardDbfIds": [
@@ -68524,6 +68608,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "賦予你的手下+3/+3及<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -69246,6 +69333,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "賦予你的手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan"
 	},
 	{
@@ -69328,7 +69418,8 @@
 		"text": "<b>二選一：</b> 召喚七個1/1幽光，或賦予你的手下+2/+2",
 		"flavor": "和普通的幽光沒什麼不一樣，冠上「古神」只是一種行銷手法，和鄉土劇一樣。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
@@ -71135,6 +71226,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+1/+2",
 		"flavor": "每年總是會有聖騎士在西部荒野舉重大賽偷用這招，導致淘汰出局。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -71697,7 +71791,8 @@
 		"text": "<b>死亡之聲：</b>賦予你的手下+1/+1",
 		"flavor": "誰是可愛又臭兮兮的恩若司啊？就是你啊！你是全世界最可愛的臭兮兮恩若司！",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"audio2": {
@@ -74173,6 +74268,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "賦予一個手下\n+3攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matthew O'Connor",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -76560,7 +76658,8 @@
 		"health": 5,
 		"text": "每當有敵方手下死亡，召喚一個1/1骷髏並賦予你其他的手下+1/+1",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -80764,7 +80863,8 @@
 		"health": 3,
 		"text": "<b>戰吼：</b>賦予一個手下+2/+2",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & N. Thitinunthakorn",
 		"otherTags": [
@@ -81985,6 +82085,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+2/+2。召喚一個消耗為2的隨機手下",
 		"flavor": "米歐浩斯‧曼納斯頓在銀月城幹嘛？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -87229,6 +87332,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予一個手下+3攻擊力。若目標是惡魔，同時+3生命值",
 		"flavor": "真正讓我血壓飆升、怒氣滿點的原因，是有藥蟲在哄抬價格！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Raven Mimura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -87264,6 +87370,9 @@
 		"cost": 1,
 		"text": "賦予你的\n手下+1/+1",
 		"flavor": "左腳是個「玉」字的話，那右腳想必是個「蓮」字囉。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Wayne Reynolds"
 	},
 	{
@@ -89049,7 +89158,8 @@
 		"health": 4,
 		"text": "<b>戰吼：</b>賦予非<b>首領</b>的全部其他手下+2/+2",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -92886,7 +92996,8 @@
 		"health": 5,
 		"text": "<b>戰吼：</b>賦予一個手下+3/+3",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -95714,6 +95825,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予一個友方手下+1/+1，並獲得等同其攻擊力的護甲值",
 		"flavor": "在家也可以擁有地化鱗片！第1步：在泥沙上打滾。第2步：其實只需要第1步。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -102718,7 +102832,8 @@
 		"health": 4,
 		"text": "<b>戰吼：</b>賦予非<b>首領</b>的全部其他手下+2/+2",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -103292,6 +103407,9 @@
 		"cost": 5,
 		"text": "賦予一個手下\n+2/+6及<b>嘲諷</b>，並在其死亡時召喚一隻劍龍",
 		"flavor": "什麼比騎兵還強？當然是恐龍騎兵啊！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -110664,6 +110782,9 @@
 		"spellSchool": "FROST",
 		"text": "賦予一個手下+3/+3並<b>凍結</b>它",
 		"flavor": "等未來發明了解藥以後，再幫你解凍！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -111837,7 +111958,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1攻擊力",
 		"flavor": "我有一把劍，拿在我手上，領主把它交給我，重責大任不能忘。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -111980,7 +112102,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1/+1",
 		"flavor": "要讓破碎之日教士屈服實在很困難…",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -112448,7 +112571,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+4/+4及<b>嘲諷</b>",
 		"flavor": "不建議騎它參加無鞍決鬥。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -116020,6 +116144,7 @@
 		"mechanics": [
 			"CHOOSE_TWICE",
 			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR"
 		],
 		"artist": "Matt Dixon",
@@ -116051,6 +116176,9 @@
 		"set": "Lootapalooza",
 		"cost": 4,
 		"text": "賦予你的手下+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -118638,7 +118766,10 @@
 		],
 		"set": "Icecrown",
 		"cost": 5,
-		"text": "<b>死亡之聲：</b>賦予全部手下+2/+2"
+		"text": "<b>死亡之聲：</b>賦予全部手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 43439,
@@ -120183,7 +120314,8 @@
 		"text": "<b>戰吼：</b>賦予兩側的\n手下+2/+2",
 		"flavor": "沒辦法駕馭塑蠟術的狗頭人，全都去主修簡單的真菌術了。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"audio2": {
@@ -121893,6 +122025,9 @@
 		"cost": 4,
 		"spellSchool": "SHADOW",
 		"text": "賦予你的手下+2/+2和<b>飄渺</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -124414,6 +124549,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+2/+2及\n<b>生命竊取</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124449,6 +124587,7 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下\n+2/+2及<b>聖盾術</b>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ivan Fomin",
@@ -124499,6 +124638,9 @@
 		"cost": 3,
 		"spellSchool": "SHADOW",
 		"text": "賦予一個手下+2/+2，並召喚一個1/1的分身",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -124520,6 +124662,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+2/+2及<i><b>死亡\n之聲：</b>使這個手下返回你的手中</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124556,6 +124701,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+2/+2。在你手中時鑑定其加成效果",
 		"flavor": "「嘿，來喝喝看！ 」\n(咕嚕)「這是什麼？」\n「不知道，實驗室裡找到的。」\n - 實驗室安全守則錯誤範例",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Dan Scott",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124753,7 +124901,8 @@
 		"durability": 2,
 		"text": "<b>戰吼：</b>賦予你的手下+1攻擊力",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec"
 	},
@@ -134711,7 +134860,8 @@
 		"text": "<b>回音</b>\n賦予一個手下\n+1/+2",
 		"flavor": "奇怪，這口鐘為什麼最多只能敲響五聲？",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -136468,7 +136618,8 @@
 		"text": "<b>死亡之聲：</b>賦予你的手下+1攻擊力",
 		"flavor": "就是不想問路。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"audio2": {
@@ -137845,6 +137996,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "賦予一個\n手下+3/+3",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -139209,6 +139363,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予一個\n手下+2/+2。若目標是元素，放一張隨機元素到你的手中",
 		"flavor": "那種洶湧澎湃的撞擊力，讓我現在充滿力量啦！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -139310,7 +139467,8 @@
 		"text": "在你的英雄攻擊後，賦予你的手下+1/+1",
 		"flavor": "銀的延展性限制了它作為鋒利武器的用途，但好處是超級閃亮！",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Nutchapol Thitinunthakorn"
 	},
@@ -140863,7 +141021,10 @@
 		],
 		"set": "Lootapalooza",
 		"cost": 2,
-		"text": "賦予你的手下+1/+1"
+		"text": "賦予你的手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 47320,
@@ -146572,7 +146733,8 @@
 		"text": "<b>被動：</b>每當你發射大砲，賦予你的手下本回合+1攻擊力",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"HERO_POWER": 47847
@@ -147498,6 +147660,9 @@
 		"cost": 3,
 		"text": "賦予一個手下\n+2/+2，並放可賦予\n+2/+2的<i><b>更多手臂！</b></i>\n到你的手中",
 		"flavor": "這樣才好抱你啊！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -149780,7 +149945,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "賦予全部手下+1/+1"
+		"text": "賦予全部手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48314,
@@ -150723,6 +150891,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "賦予你的\n手下+2/+2和<b>嘲諷</b>。\n升級此卡牌，並將它洗入你的牌堆",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150744,6 +150915,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "賦予你的\n手下+1/+1和<b>嘲諷</b>。\n升級此卡牌，並將它洗入你的牌堆",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150767,6 +150941,7 @@
 		"cost": 2,
 		"text": "賦予你的\n手下+4/+4，以及<b>嘲諷</b>和<b>聖盾術</b>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jason Kang",
@@ -154125,7 +154300,8 @@
 		"text": "[x]<b>二選一：</b>使你的\n其他手下+1/+1，或\n召喚兩個2/2樹人",
 		"flavor": "草藥學種族特長終於派上用場了。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -155611,6 +155787,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "賦予你的手下\n+1/+1和<b>生命竊取</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"referencedTags": [
 			"LIFESTEAL"
@@ -155768,6 +155947,9 @@
 		"cost": 2,
 		"text": "賦予一個友方手下+3/+3和<b>衝刺</b>，並在回合結束時死亡",
 		"flavor": "「哈哈哈！戈洛克你好好笑！…戈洛克？戈洛克！快！快打119！」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -156164,6 +156346,9 @@
 		"set": "Gilneas",
 		"cost": 4,
 		"text": "你場上每個\n友方手下可賦予\n一個手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156196,6 +156381,9 @@
 		"set": "Gilneas",
 		"cost": 1,
 		"text": "賦予一個手下+2/+2及<i><b>死亡之聲：</b>把你的禮帽交給另一個隨機友方手下</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156741,7 +156929,8 @@
 		"health": 1,
 		"text": "<b>戰吼：</b>本回合賦予一個手下+2攻擊力",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156842,7 +157031,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "賦予你的手下+1攻擊力"
+		"text": "賦予你的手下+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48873,
@@ -163426,7 +163618,8 @@
 		"text": "<b>連擊：</b>賦予一個友方手下+4攻擊力",
 		"flavor": "在這裡工作不一定要瘋狂，但瘋狂對工作絕對有幫助。",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -164815,6 +165008,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "賦予友方\n手下+1/+1，若是<b>兔子</b>則+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"relatedCardDbfIds": [
 			49586
 		]
@@ -164869,6 +165065,9 @@
 		"cost": 6,
 		"faction": "NEUTRAL",
 		"text": "賦予你的其他手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -166327,6 +166526,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "賦予一個\n手下+2/+4和<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -166563,6 +166765,9 @@
 		"spellSchool": "SHADOW",
 		"text": "摧毀一個友方手下。賦予你的\n手下+1/+1",
 		"flavor": "「讓我們感謝這位同志無私的奉獻，我們懷念他。」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -167096,7 +167301,8 @@
 		"text": "<b>二選一：</b>賦予一個手下+2/+4和<b>嘲諷</b>，或召喚兩個3/2迅猛龍",
 		"flavor": "有這個印記，才是經過認證的羅亞。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -170073,7 +170279,8 @@
 		"text": "<b>戰吼：</b>放兩根香蕉到你的手中",
 		"flavor": "從來不擔心滯銷的問題。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -172825,6 +173032,9 @@
 		"set": "Boomsday",
 		"cost": 3,
 		"text": "賦予一個手下\n+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -174409,7 +174619,8 @@
 		"health": 2,
 		"text": "<b>聖壇</b>\n你的其他手下擁有<b>潛行</b><b>死亡之聲：</b>賦予你的手下+2攻擊力",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jason Kang",
 		"referencedTags": [
@@ -175879,7 +176090,8 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+1/+2和「在你的回合結束時，將此手下的生命值恢復全滿」",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -177856,7 +178068,8 @@
 		"cost": 4,
 		"text": "[x]<b>抽中時施放</b>\n賦予你的手下\n+2/+2",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -178283,7 +178496,8 @@
 		"health": 5,
 		"text": "[x]在你的英雄攻擊\n後，賦予你的手下\n+2攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -179081,7 +179295,10 @@
 		"set": "Tb",
 		"cost": 1,
 		"spellSchool": "FIRE",
-		"text": "賦予你的\n手下+2/+2"
+		"text": "賦予你的\n手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 51531,
@@ -180489,7 +180706,8 @@
 		"text": "<b>雙生法術</b>\n賦予你的手下\n+1/+1",
 		"flavor": "住在古樹附近的小動物們，長得都特別強壯。",
 		"mechanics": [
-			"TWINSPELL"
+			"TWINSPELL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steven Prescott",
 		"audio2": {
@@ -192275,7 +192493,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1攻擊力和<b>衝刺</b>",
 		"mechanics": [
 			"BATTLECRY",
-			"EVILZUG"
+			"EVILZUG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
@@ -197325,6 +197544,9 @@
 		"set": "Troll",
 		"cost": 1,
 		"text": "賦予一個手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -199150,6 +199372,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "賦予一個手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -199180,6 +199405,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "本回合賦予一個手下+2攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -200481,6 +200709,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "賦予一個友方手下+1/+1和\n<b>生命竊取</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -204256,6 +204487,7 @@
 		"text": "賦予一個\n手下+4/+4、<b>嘲諷</b>和<b>聖盾術</b>",
 		"flavor": "奧丹姆的王者，就是比一般的王者還厲害。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Arthur Gimaldinov",
@@ -205265,6 +205497,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "賦予你的手下+2攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi"
 	},
 	{
@@ -210128,7 +210363,10 @@
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "NATURE",
-		"text": "賦予你的手下\n+1/+1"
+		"text": "賦予你的手下\n+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54129,
@@ -213876,6 +214114,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "賦予一個友方手下+2/+2，並召喚兩個它的分身",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -216253,7 +216494,10 @@
 		"cost": 7,
 		"attack": 3,
 		"health": 3,
-		"text": "<b>嘲諷</b>\n<b>狂怒：</b>賦予你的其他手下+2/+2"
+		"text": "<b>嘲諷</b>\n<b>狂怒：</b>賦予你的其他手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54518,
@@ -219166,6 +219410,9 @@
 		"set": "Dalaran",
 		"cost": 1,
 		"text": "賦予一個友方手下在本挑戰+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -220082,6 +220329,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予你的手下\n+2/+2及<b>嘲諷</b>",
 		"flavor": "當心玩得太狂野，可能會獲得意外的賜福。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
 			"TAUNT"
@@ -221797,6 +222047,9 @@
 		"cost": 1,
 		"text": "<b>支線任務：</b>召喚\n5個手下\n<b>獎勵：</b>賦予你的\n手下+1/+1",
 		"flavor": "「我在此宣布，從今天起你就是探險者協會的新學員！下一位！」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -222067,7 +222320,8 @@
 		"text": "賦予你的手下+1/+1\n<b>超載：</b>(1)",
 		"flavor": "風暴飛龍生起氣來，任何氣球都不成對手！",
 		"mechanics": [
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -223542,6 +223796,7 @@
 		"text": "賦予一個手下+1/+2。若你手中有龍類，賦予它<b>聖盾術</b>",
 		"flavor": "奧丹姆事件之後，所有人的吐息都變成砂之吐息。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Anton Zemskov",
@@ -223722,6 +223977,7 @@
 		"text": "賦予一個\n手下+1攻擊力\n<b>祈求</b>葛拉克朗",
 		"flavor": "翻開葛拉克朗之書、第3章、第12節：『嘶呀！吼啊啊！呃嘎啊！』讓我們一起好好省思這段話語的智慧。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Andrew Hou",
@@ -224070,7 +224326,8 @@
 		"health": 5,
 		"text": "<b>戰吼：</b>賦予一個友方手下+4/+4及<b>嘲諷</b>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -225135,6 +225392,7 @@
 		"text": "<b>祈求</b>葛拉克朗\n賦予你的\n手下+1攻擊力",
 		"flavor": "「你有權選擇一名盟友在儀式中代你遭到獻祭。如果沒有盟友，本儀式將逕行決定獻祭的對象。」",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Dave Allsop"
@@ -230377,7 +230635,8 @@
 		"faction": "NEUTRAL",
 		"text": "賦予一個手下+2攻擊力。<b>連擊：</b>改為+4攻擊力",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -239954,6 +240213,9 @@
 		"cost": 3,
 		"text": "賦予一個手下+2/+2。如果該手下是圖騰，召喚一個它的分身",
 		"flavor": "一根圖騰不夠，你不會插兩根嗎？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Daria Tuzova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -241773,6 +242035,7 @@
 		"text": "賦予一個手下+1/+1和<b>死亡之聲：</b>放一張<b>智慧聖契</b>法術到你手中",
 		"flavor": "智慧的真諦會不斷從先人身上傳遞下去。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"artist": "Adam Byrne",
@@ -242110,6 +242373,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予一個手下+1/+2，然後召喚一個它的分身",
 		"flavor": "阿拉卡人…總是有一些平常看不見的朋友。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -242454,6 +242720,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+2/+3及\n<b>生命竊取</b>",
 		"flavor": "現在購買生存潛力激發課程，加送生命竊取。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -243215,6 +243484,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予一個手下+1/+3和<b>嘲諷</b>。若你有至少7個法力水晶，消耗為(0)",
 		"flavor": "『我們孢子人最重要的就是保護孢子，除了鐵樹皮之外，記得保持通風，不要穿太緊的褲子。』",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -246690,7 +246962,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "賦予你的手下+1/+1"
+		"text": "賦予你的手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 57104,
@@ -258833,6 +259108,9 @@
 		"spellSchool": "HOLY",
 		"text": "[x]賦予一個手下+2/+1\n抽一張牌",
 		"flavor": "只有阿達歐能抵抗古爾丹之手強勁的握手力道。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -261021,6 +261299,9 @@
 		"cost": 1,
 		"text": "賦予一個\n手下+2/+2和\n<b>法術傷害+2</b>",
 		"flavor": "里諾宣稱他的帽子有不可思議的力量，但應該只是他剛好走運而已。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -262236,6 +262517,9 @@
 		"set": "Dragons",
 		"cost": 0,
 		"text": "賦予你其他手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"hideStats": true
 	},
@@ -267427,6 +267711,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "賦予一個友方手下+10攻擊力，直到下一回合",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -269981,6 +270268,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "將一個友方手下移出你的冒險套牌。賦予兩側的手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -270122,7 +270412,8 @@
 		"health": 4,
 		"text": "<b>死亡之聲：</b>賦予你的手下+2/+2",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 96772,
 		"premium": true,
@@ -274939,7 +275230,8 @@
 		"set": "Yod",
 		"text": "賦予你的手下+1/+1，<i>無論其位於何處</i>",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "SARIYA"
 	},
@@ -275130,7 +275422,8 @@
 		"text": "<b>被動</b>\n在友方龍類死亡後，賦予全部手下+1/+1",
 		"mechanics": [
 			"HIDE_STATS",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -290443,6 +290736,9 @@
 		"cost": 2,
 		"text": "賦予一個手下+2/+2。並在本回合結束時，使其生命值恢復全滿",
 		"flavor": "有許多人為了世界知名的精英學術課程來到通靈學院，但也有人是來這裡吃到飽的。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -290653,6 +290949,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+8/+8。但是本回合無法攻擊英雄",
 		"flavor": "我們聖騎士有榮譽感！我們「現在」不會打你的臉！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -292990,6 +293289,9 @@
 		"cost": 1,
 		"text": "賦予一個手下+1/+1。召喚一個\n1/1幼獸。放一個幼獸到你的手中",
 		"flavor": "不要小看可愛的力量！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -300996,6 +301298,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+2/+6",
 		"flavor": "某些咖啡廳裡也有提供注入能量的服務，食物好像真的變好吃了！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -304575,7 +304880,10 @@
 		],
 		"set": "Black_temple",
 		"cost": 1,
-		"text": "摧毀一個白閃菇以賦予你的手下+1/+1並抽一張牌"
+		"text": "摧毀一個白閃菇以賦予你的手下+1/+1並抽一張牌",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60244,
@@ -308974,6 +309282,9 @@
 		],
 		"set": "Battlegrounds",
 		"text": "移除一個友方手下。賦予兩側的手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -310533,7 +310844,10 @@
 		],
 		"set": "Yod",
 		"cost": 0,
-		"text": "賦予你的\n手下+2/+2"
+		"text": "賦予你的\n手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60549,
@@ -310859,7 +311173,8 @@
 		"health": 2,
 		"text": "<b>戰吼：</b>賦予一個友方手下+1/+2",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -321355,7 +321670,8 @@
 		"cost": 1,
 		"text": "賦予你的手下+1/+1，<i>無論其位於何處</i>",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -322197,7 +322513,8 @@
 		"mechanics": [
 			"AURA",
 			"HIDE_STATS",
-			"UNTOUCHABLE"
+			"UNTOUCHABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "MAR Studio",
 		"hideStats": true,
@@ -322278,7 +322595,8 @@
 		"set": "Battlegrounds",
 		"text": "<b>戰鬥開始：</b>永久賦予\n全部手下+2攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -325274,7 +325592,8 @@
 		"text": "<b>戰吼：</b>放2根香蕉到雙方的手中",
 		"flavor": "他想和雙方玩家蕉流蕉流。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -325317,6 +325636,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "賦予一個手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -326272,6 +326594,9 @@
 		"spellSchool": "SHADOW",
 		"text": "捨棄你消耗最低的手牌。賦予你的手下+1/+1",
 		"flavor": "當古神對你低語，必有他人尖叫狂喜。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "E. Li & K. Turovec",
 		"audio2": {
 			"BASIC_play": {
@@ -328253,7 +328578,8 @@
 		"text": "<b>戰吼：</b>賦予兩側的\n手下+1/+1",
 		"flavor": "恐懼是你最好的盟友。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -329896,7 +330222,8 @@
 		"text": "賦予一個手下\n+2攻擊力\n<b>腐化：</b>也賦予武器\n+2攻擊力",
 		"flavor": "不只是良好的引擎添加劑，更是優良的毒藥。",
 		"mechanics": [
-			"CORRUPT"
+			"CORRUPT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
@@ -330236,7 +330563,8 @@
 		"flavor": "「不要讓它靠近我！」",
 		"mechanics": [
 			"BATTLECRY",
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
@@ -330381,6 +330709,9 @@
 		"spellSchool": "NATURE",
 		"text": "召喚兩個2/2樹人，賦予你的\n手下+2/+1",
 		"flavor": "如果你連樹都跑不過，那你實在不應該來參加比賽。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -337101,7 +337432,8 @@
 		"text": "<b>盛怒：</b>賦予你的其他手下+2/+2",
 		"flavor": "「孩子，或許有一天你會去加基森工作。」",
 		"mechanics": [
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"battlegroundsPremiumDbfId": 71533,
@@ -337209,7 +337541,8 @@
 		"text": "無法攻擊\n每當你的對手施放\n法術，賦予你的手下+1/+1",
 		"flavor": "你在這裡的對話紀錄都寫成了卷軸，存放在這座塔下。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -339441,6 +339774,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+3/+5。你手中的每張法術使其消耗減少(1)",
 		"flavor": "居家旅行，殺人滅口，必備法術。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -341573,6 +341909,9 @@
 		"cost": 4,
 		"text": "賦予你的\n手下+1/+3",
 		"flavor": "第4天：我覺得牠們開始懷疑了。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -342588,6 +342927,9 @@
 		"cost": 3,
 		"text": "賦予你的手下+1/+1，賦予你的魚人額外+1/+1",
 		"flavor": "「把握珍貴時刻，我可不會呆站著！」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -343806,6 +344148,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予一個手下+2/+2。若目標有<b>嘲諷</b>，放一張它的分身到你的手中",
 		"flavor": "有了這個印記，我絕對能拿到烏龜俱樂部的邀請碼。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Peter Stapleton",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -351320,6 +351665,9 @@
 		"rarity": "Rare",
 		"cost": 0,
 		"text": "賦予一個手下+1/+1和「<b>死亡之聲：</b>放一張探險者之帽到你的手中」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -354225,7 +354573,8 @@
 		"cost": 0,
 		"text": "<b>戰吼：</b>賦予你的其他手下+1/+1",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Akkapoj T.",
 		"hideStats": true
@@ -355392,6 +355741,7 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+1/+1和<b>死亡之聲：</b>放一張<b>智慧聖契</b>法術到你手中",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"otherTags": [
@@ -360649,7 +360999,8 @@
 		"text": "<b>二選一：</b>賦予你的手下+1攻擊力，或召喚一個2/2樹人",
 		"flavor": "前人種樹，後人乘樹人的涼。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jun Yan",
 		"otherTags": [
@@ -362058,6 +362409,9 @@
 		"cost": 4,
 		"text": "賦予一個\n手下+4/+2和<b>衝刺</b>，並在其死亡時召喚一隻科多獸",
 		"flavor": "不管你多麼努力地訓練，牠們還是會亂咬沙發。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -363703,6 +364057,9 @@
 		"cost": 7,
 		"text": "賦予一個\n手下+4/+7和<b>嘲諷</b>，並在其死亡時召喚一隻伊萊克",
 		"flavor": "粉紅象大進擊！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "James Ryman",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -366453,6 +366810,9 @@
 		"cost": 2,
 		"text": "賦予一個手下+1/+1和<b>聖盾術</b>，並在其死亡時召喚一匹戰馬",
 		"flavor": "騎士團可以帶寵物上班?!部落和惡魔都驚呆了！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
 			"TARGETS_MINION",
@@ -372911,7 +373271,8 @@
 		"flavor": "兼職衛兵、全職報路。",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -381560,6 +381921,9 @@
 		"cost": 3,
 		"text": "賦予一個\n手下+1/+1，並在其死亡時召喚一匹無盡的恐懼戰馬",
 		"flavor": "朋友，感受這永無止盡的召喚…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Gimaldinov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -382301,6 +382665,9 @@
 		"cost": 3,
 		"text": "[x]賦予一個手下+2/+2\n和攻擊時<b>免疫</b>，\n並在其死亡時召喚\n一隻山羊",
 		"flavor": "塔維西真的該正視自己的路怒症。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -383718,6 +384085,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "賦予一個手下\n+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -384064,7 +384434,8 @@
 		"cost": 0,
 		"text": "賦予一個手下+2攻擊力，然後使其攻擊力加倍",
 		"mechanics": [
-			"IS_DARKMOON_PRIZE"
+			"IS_DARKMOON_PRIZE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -386396,6 +386767,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "賦予你的手下+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Junru Zhuo & Zhefei Hou"
 	},
 	{
@@ -386614,6 +386988,9 @@
 		"set": "Darkmoon_faire",
 		"faction": "NEUTRAL",
 		"text": "賦予一個友方手下+3攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -386632,6 +387009,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "摧毀一個友方手下。賦予你的其他手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -388328,7 +388708,8 @@
 		"text": "<b>可更換</b>\n賦予一個手下+2/+3。在你<b>更換</b>此牌後，賦予一個友方手下<b>衝刺</b>",
 		"flavor": "專門用來賞賜艾德溫的忠心走狗。",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -390232,7 +390613,8 @@
 		"text": "<b>被動</b>\n每當友方手下死亡，賦予它兩側手下\n+1攻擊力",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -391508,6 +391890,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "賦予一個友方手下+2/+2，並召喚兩個它的分身",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -394586,6 +394971,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "賦予你的手下\n+1/+1和<b>生命竊取</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"LIFESTEAL"
 		]
@@ -394904,7 +395292,8 @@
 		"text": "回合結束時，賦予一個友方手下+1/+1，\n重複0次\n<i>（每回合強化！）</i>",
 		"mechanics": [
 			"END_OF_TURN_TRIGGER",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 1
@@ -394975,6 +395364,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "賦予你的\n手下+1/+1和<b>嘲諷</b>。\n升級此卡牌，並將它洗入你的牌堆",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -394996,6 +395388,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "賦予你的\n手下+2/+2和<b>嘲諷</b>。\n升級此卡牌，並將它洗入你的牌堆",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -395017,6 +395412,7 @@
 		"cost": 3,
 		"text": "賦予你的\n手下+4/+4，以及<b>嘲諷</b>和<b>聖盾術</b>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -396481,6 +396877,9 @@
 		"set": "Stormwind",
 		"cost": 1,
 		"text": "賦予一個手下+2攻擊力和<b>潛行</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -398952,6 +399351,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 2,
 		"text": "[x]賦予一個手下+2+2\n抽一張牌",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -425551,6 +425953,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "<i>你能和美猴王對決了！</i>\n賦予一個手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -427536,7 +427941,8 @@
 		"cost": 0,
 		"text": "<b>戰吼：</b>賦予你的其他手下+2/+2",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -427554,7 +427960,8 @@
 		"cost": 0,
 		"text": "<b>戰吼：</b>賦予你的其他手下+4/+4",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -429471,6 +429878,9 @@
 		"faction": "NEUTRAL",
 		"text": "本回合\n賦予你的手下\n+3攻擊力",
 		"flavor": "呃嗚喔哇啊啊啊啊啊！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -430281,6 +430691,9 @@
 		"faction": "NEUTRAL",
 		"text": "賦予一個手下\n+3攻擊力",
 		"flavor": "「我現在有讓你閃一邊的<b>力量</b>了。」-剛被祝福加持的蛤蟆邁克如是說。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -430425,6 +430838,9 @@
 		"faction": "NEUTRAL",
 		"text": "賦予一個手下+4/+4。<i>(+4攻擊力/+4生命值)</i>",
 		"flavor": "歷史上被暗殺的國王這麼多，你確定你還要他們的祝福？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -430621,6 +431037,9 @@
 		"faction": "NEUTRAL",
 		"text": "賦予一個\n友方手下+2攻擊力\n及<b>衝鋒</b>",
 		"flavor": "「喂！喂！慢一點啊！」-某個不是戰士的手下",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -433326,7 +433745,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1/+1",
 		"flavor": "他們最愛萃取自太陽之井的魔力礦泉水！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -437416,6 +437836,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+4/+4。<i>(+4攻擊力/+4生命值)</i>",
 		"flavor": "歷史上被暗殺的國王這麼多，你確定你還要他們的祝福？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -438731,6 +439154,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+2/+6",
 		"flavor": "某些咖啡廳裡也有提供注入能量的服務，食物好像真的變好吃了！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -439394,7 +439820,8 @@
 		"text": "<b>二選一：</b>賦予你的手下+1/+1，或召喚一隻3/2獵豹",
 		"flavor": "永遠別跟獵豹對視。還是「要與獵豹正面對視」？反正是這兩種的其中一種就對了。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -439637,7 +440064,8 @@
 		"text": "<b>二選一：</b>賦予你其他手下+2/+2，或召喚兩個有<b>嘲諷</b>的2/2樹人",
 		"flavor": "是的，他是個半神。不，他不需要穿上衣。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -440716,7 +441144,8 @@
 		"text": "賦予一個手下+2攻擊力。<b>連擊：</b>改為+4攻擊力",
 		"flavor": "「我是冷血動物，你摸摸看！」",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -442456,7 +442885,8 @@
 		"text": "<b>戰吼：</b>本回合賦予一個手下+2攻擊力",
 		"flavor": "把我加進你的套牌裡，蠢蛋！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -443022,7 +443452,8 @@
 		"text": "<b>戰吼：</b>本回合賦予一個手下+2攻擊力",
 		"flavor": "黑鐵礦的守護者。考慮到熔煉地點的話，黑鐵礦應該是最煩人的礦石了。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -443249,7 +443680,8 @@
 		"text": "<b>戰吼：</b>賦予兩側的手下+1/+1及<b>嘲諷</b>",
 		"flavor": "你可能會覺得阿古斯並不需要這麼多的保護。其實它需要。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -447740,7 +448172,8 @@
 		"text": "賦予一個手下+2攻擊力。<b>連擊：</b>改為+4攻擊力",
 		"flavor": "「我是冷血動物，你摸摸看！」",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -448195,7 +448628,8 @@
 		"text": "<b>戰吼：</b>本回合賦予一個手下+2攻擊力",
 		"flavor": "把我加進你的套牌裡，蠢蛋！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -449794,7 +450228,8 @@
 		"text": "<b>戰吼：</b>本回合賦予一個手下+2攻擊力",
 		"flavor": "黑鐵礦的守護者。考慮到熔煉地點的話，黑鐵礦應該是最煩人的礦石了。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -450692,7 +451127,8 @@
 		"text": "<b>戰吼：</b>賦予兩側的手下+1/+1及<b>嘲諷</b>",
 		"flavor": "你可能會覺得阿古斯並不需要這麼多的保護。其實它需要。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -451756,7 +452192,8 @@
 		"text": "<b>二選一：</b>賦予一個手下+4攻擊力，\n或+4生命值及<b>嘲諷</b>",
 		"flavor": "德魯伊們說這叫「自然印記」。其他人則說他們「該洗澡了」。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -451829,7 +452266,8 @@
 		"text": "<b>二選一：</b>賦予你的手下+1/+1，或召喚一隻3/2獵豹",
 		"flavor": "永遠別跟獵豹對視。還是「要與獵豹正面對視」？反正是這兩種的其中一種就對了。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -453602,6 +454040,9 @@
 		"faction": "NEUTRAL",
 		"text": "賦予一個友方手下+4/+4直到回合結束。然後它會悲慘地死去",
 		"flavor": "我們根本無法描述這種死亡有多悲慘。像瘋狂一般的慘啊！也許比那樣還糟。反正別這麼做就對了。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -457727,7 +458168,8 @@
 		"text": "<b>二選一：</b>賦予你其他手下+2/+2，或召喚兩個有<b>嘲諷</b>的2/2樹人",
 		"flavor": "是的，他是個半神。不，他不需要穿上衣。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -461283,7 +461725,8 @@
 		"cost": 0,
 		"text": "<b>秘密：</b>當你的回合開始時，賦予你的手下+1/+1",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"SECRET"
@@ -463164,7 +463607,8 @@
 		"health": 8,
 		"text": "對這個手下打出<b>鮮血寶石</b>後，賦予你的其他手下+2攻擊力，直到下一回合",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 70189,
 		"referencedTags": [
@@ -463215,7 +463659,8 @@
 		"health": 16,
 		"text": "對這個手下打出<b>鮮血寶石</b>後，賦予你的其他手下+4攻擊力，直到下一回合",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 70188,
 		"premium": true,
@@ -464085,7 +464530,8 @@
 		"text": "每當此手下受到傷害，賦予你的手下+1攻擊力",
 		"flavor": "從來沒捐過血，以後也不打算要捐。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"audio2": {
@@ -464936,6 +465382,9 @@
 		"cost": 3,
 		"text": "賦予一個手下+2/+2，然後賦予你的野獸+1/+1",
 		"flavor": "我們每一個人的野性之心都跳動著，但被遺忘者例外。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -465174,6 +465623,7 @@
 		"text": "賦予一個手下+2/+1和<b>聖盾術</b>。它獲得<b>生命竊取</b>直到回合結束",
 		"flavor": "不准！通過！",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ursula Dorada",
@@ -467596,6 +468046,9 @@
 		"set": "Vanilla",
 		"cost": 0,
 		"text": "賦予一個手下+5/+5。在你下回合開始的時候，摧毀它",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -475730,7 +476183,8 @@
 		"cost": 2,
 		"text": "賦予你的惡魔+1攻擊力。<b>連擊：</b>賦予你全部手下+1攻擊力",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -486132,6 +486586,9 @@
 		"cost": 2,
 		"text": "賦予一個手下+1/+2和<b>法術傷害+1</b>，並在其死亡時召喚一個魂靈迅猛龍",
 		"flavor": "布魯坎說他的魂靈會與我們同在，但他沒說他的迅猛龍也會。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -486631,7 +487088,8 @@
 		"text": "<b>可更換</b>\n賦予一個手下+2/+1和<b>衝刺</b>",
 		"flavor": "左邊…右邊…都還在，幸好沒撞掉。",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"otherTags": [
@@ -486724,7 +487182,8 @@
 		"text": "<b>可更換</b>\n賦予一個手下+1/+1，然後再依敵方手下數量重複施放",
 		"flavor": "現在還差智慧和力量之戒。",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
@@ -491172,6 +491631,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "賦予你的手下\n+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -491297,7 +491759,10 @@
 		"set": "Vanilla",
 		"cost": 9,
 		"faction": "NEUTRAL",
-		"text": "賦予你其他手下+2/+2"
+		"text": "賦予你其他手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 71507,
@@ -491827,7 +492292,8 @@
 		"text": "在你的回合開始時，賦予你的手下+2攻擊力\n<b>死亡之聲：</b>進入下個階段",
 		"mechanics": [
 			"DEATHRATTLE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -492283,6 +492749,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予一個\n手下+2/+2。若目標是元素，放一張隨機元素到你的手中",
 		"flavor": "那種洶湧澎湃的撞擊力，讓我現在充滿力量啦！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -506594,6 +507063,9 @@
 		"cost": 1,
 		"text": "賦予一個手下+1/+2。若你於此牌在手中時打出了納迦，放一張海蛇假髮到你手中",
 		"flavor": "據說凝視這些蛇眼的人，都會變成玩偶。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -507709,7 +508181,8 @@
 		"text": "<b>盛怒：</b>賦予你的其他手下+2/+2\n<b>死亡之聲：</b><b>休眠</b>2回合",
 		"mechanics": [
 			"DEATHRATTLE",
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"DORMANT"
@@ -520339,6 +520812,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "賦予一個手下+2/+2直到回合結束",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -520480,6 +520956,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "賦予一個手下+4/+4直到回合結束",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -521039,6 +521518,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "賦予一個友方手下+1/+1和<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -522534,6 +523016,7 @@
 		"text": "賦予一個手下+4/+4和<b>聖盾術</b>。在本賽局中，你花費於神聖法術的每點法力使消耗減少(1)",
 		"flavor": "這裡非常適合養蚵吉拉。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Grace Liu",
@@ -539512,7 +539995,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -539770,7 +540254,8 @@
 		"health": 9,
 		"text": "<b>戰吼：</b>賦予你的手下+2/+2和<b>生命竊取</b>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"LIFESTEAL"
@@ -543490,7 +543975,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "賦予你的\n手下+1攻擊力"
+		"text": "賦予你的\n手下+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74808,
@@ -543555,7 +544043,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "賦予你的\n手下+1攻擊力"
+		"text": "賦予你的\n手下+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74812,
@@ -550054,7 +550545,8 @@
 		"text": "<b>戰吼：</b>若你於此牌在手中時施放了自然法術，賦予你的其他手下+1/+1",
 		"flavor": "綠手指的能力在海裡一樣有效。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -555757,7 +556249,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -557032,6 +557525,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "賦予一個手下+4/+4及<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -557667,6 +558163,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "賦予一個友方手下+2/+2，並召喚兩個它的分身",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -582320,6 +582819,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+2/+3及\n<b>生命竊取</b>",
 		"flavor": "現在購買生存潛力激發課程，加送生命竊取。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -592117,7 +592619,8 @@
 		"text": "每當友方<b>嘲諷</b>手下受到攻擊，永久賦予你的手下+1/+1",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77545,
 		"referencedTags": [
@@ -593004,7 +593507,8 @@
 		"text": "每當友方<b>嘲諷</b>手下受到攻擊，永久賦予你的手下+2/+2",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77502,
 		"premium": true,
@@ -593268,6 +593772,9 @@
 		"faction": "NEUTRAL",
 		"text": "本回合\n賦予你的手下\n+3攻擊力",
 		"flavor": "呃嗚喔哇啊啊啊啊啊！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -601251,7 +601758,8 @@
 		"text": "每當你召喚一個你旅店等級的手下，賦予你的手下+1/+1",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77858,
 		"audio2": {
@@ -601290,7 +601798,8 @@
 		"text": "每當你召喚一個你旅店等級的手下，賦予你的手下+2/+2",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77857,
 		"premium": true,
@@ -606791,7 +607300,8 @@
 		"text": "對隨機手下射出5道光線。每道光線會賦予友方手下+2/+2，對敵方手下造成$2點傷害",
 		"flavor": "不要問那鐘是為誰敲響。",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -612434,6 +612944,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予你的手下+1/+1和<b>飄渺</b>",
 		"flavor": "用法術來反制魔法…不覺得有點卑鄙嗎？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -614526,6 +615039,9 @@
 		"health": 3,
 		"text": "賦予一個友方手下+2攻擊力，若目標是野獸，賦予其<b>衝刺</b>",
 		"flavor": "可以在這裡訓練牠們裝死…但好像沒必要了。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -621230,6 +621746,9 @@
 		"health": 2,
 		"text": "賦予一個友方手下+1/+1。然後再依你場上的小鬼數量重複施放",
 		"flavor": "你的力量，取決於小鬼的數量。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -630103,6 +630622,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個友方手下+2/+3和<i>在對手回合<b>飄渺</b></i>",
 		"flavor": "你是否願意發誓奉獻身心、奉獻全部的身心，只奉獻身心，來幫助你的基瑞絲緹雅？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -639976,6 +640498,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "每當友方海盜攻擊，賦予全部友方手下+2/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -650263,7 +650788,8 @@
 		"text": "賦予你的手下+1點攻擊力。消耗5個\n<b>屍體</b>改為賦予+3點攻擊力",
 		"flavor": "他們光是站在那裡就很恐怖！",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -651536,7 +652062,8 @@
 		"text": "<b>造法：</b>賦予一個手下+2攻擊力，直到下一回合",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 80757,
 		"audio2": {
@@ -652661,7 +653188,8 @@
 		"text": "<b>造法：</b>賦予一個手下+4攻擊力，直到下一回合",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 80738,
 		"premium": true,
@@ -664131,6 +664659,7 @@
 		"cost": 2,
 		"text": "隨機賦予一個手下+1/+1\n和<b>衝刺</b>、<b>致命劇毒</b>、<b>嘲諷</b>、 <b>風怒</b>、<b>聖盾術</b>或<b>潛行</b>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -665332,6 +665861,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "賦予一個\n手下+3/+3",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -668608,6 +669140,9 @@
 		"health": 3,
 		"text": "賦予一個手下\n+2/+1及抽一張牌",
 		"flavor": "你在這裡要贖的罪可不只一條。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -687125,6 +687660,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "賦予一個手下+2攻擊力，直到下一回合",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsPremiumDbfId": 83919,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -687145,6 +687683,9 @@
 		"spellSchool": "SPELLCRAFT",
 		"techLevel": 1,
 		"text": "賦予一個手下+4攻擊力，直到下一回合",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsNormalDbfId": 83914,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -697219,6 +697760,9 @@
 		"spellSchool": "FIRE",
 		"text": "賦予一個手下+1/+1。\n每個受傷的友方角色使此效果重複",
 		"flavor": "請把熱力對準傷口。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -699854,6 +700398,7 @@
 		"text": "賦予一個友方手下\n+3攻擊力\n本回合賦予你的英雄+2攻擊力",
 		"flavor": "為了奎痾…為了虧…隨便啦，為了這座城市！",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_HERO_ATTACK"
 		],
 		"artist": "Caroline Gariba",
@@ -700008,7 +700553,8 @@
 		"text": "在你的英雄攻擊後，賦予你的手下+1/+1 <i>(無論它們在哪)</i>",
 		"flavor": "嘿，先等我一下。我需要重新裝填我的…希望。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -701162,6 +701708,7 @@
 		"flavor": "別當酸民！祝福就行！",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -708972,6 +709519,9 @@
 		"cost": 2,
 		"text": "賦予一個\n手下+2/+2和\n<b>法術傷害+2</b>",
 		"flavor": "里諾宣稱他的帽子有不可思議的力量，但應該只是他剛好走運而已。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -712130,7 +712680,10 @@
 		],
 		"set": "Tb",
 		"cost": 2,
-		"text": "發射你的大砲！賦予你的手下\n+1攻擊力"
+		"text": "發射你的大砲！賦予你的手下\n+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 85348,
@@ -720597,7 +721150,8 @@
 		"text": "<b>戰吼：</b>賦予你的其他手下<i><b>死亡之聲：</b>賦予你的手下+1/+1</i>",
 		"flavor": "有錢的時候就叫富鰓，過年的時候就叫福鰓，有感冒症狀的時候就得快鰓。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"referencedTags": [
@@ -722208,6 +722762,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予一個友方手下+1/+1，並獲得等同其攻擊力的護甲值",
 		"flavor": "在家也可以擁有地化鱗片！第1步：在泥沙上打滾。第2步：其實只需要第1步。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -783425,6 +783982,7 @@
 		"health": 4,
 		"text": "<b>三選一：</b>賦予你的手下+1/+2、獲得12點護甲值，或是<b>發現</b>一個暗影法術",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR",
 			"GENERATES_SPELL",
 			"GENERATES_SHADOW_SPELL"
@@ -785405,6 +785963,9 @@
 		"attack": 1,
 		"health": 1,
 		"text": "可當作手下打出，或賦予一個手下+1/+1\n<i>那是食物嗎？那是我的寵物啦！</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -805488,7 +806049,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>戰鬥開始：</b>賦予你的手下+12/+12",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -808899,7 +809461,8 @@
 		"cost": 2,
 		"text": "賦予一個友方手下+3/+3。在你的回合結束時，該手下會死亡",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -808925,6 +809488,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "每當友方<b>傳說</b>手下攻擊，賦予全部友方手下+2/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -817964,6 +818530,9 @@
 		"cost": 1,
 		"text": "賦予一個手下+1/+2。若你於此牌在手中時打出了納迦，放一張海蛇假髮到你手中",
 		"flavor": "據說凝視這些蛇眼的人，都會變成玩偶。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -826095,7 +826664,8 @@
 		"text": "<b>二選一：</b>召喚五個2/2樹人，或賦予你的手下+2/+4和<b>嘲諷</b>",
 		"flavor": "團名可以叫做告鼓人。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "BOSi Studio",
 		"otherTags": [
@@ -841305,7 +841875,8 @@
 		"health": 9,
 		"text": "在友方手下<b>重生</b>後，永久賦予你的手下+1/+3",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 95277,
 		"referencedTags": [
@@ -841357,7 +841928,8 @@
 		"health": 18,
 		"text": "在友方手下<b>重生</b>後，永久賦予你的手下+2/+6",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 95276,
 		"premium": true,
@@ -844018,7 +844590,8 @@
 		"text": "在你的回合結束時，每種不同的友方手下類型會賦予你的手下+1/+1",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -844115,7 +844688,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1攻擊力",
 		"flavor": "我有一把劍，拿在我手上，領主把它交給我，重責大任不能忘。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -845044,7 +845618,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+4/+4及<b>嘲諷</b>",
 		"flavor": "不建議騎它參加無鞍決鬥。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -845568,6 +846143,9 @@
 		"spellSchool": "FROST",
 		"text": "賦予一個手下+3/+3並<b>凍結</b>它",
 		"flavor": "等未來發明了解藥以後，再幫你解凍！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -846625,7 +847203,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1/+1",
 		"flavor": "要讓破碎之日教士屈服實在很困難…",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -858672,7 +859251,8 @@
 		"flavor": "他們的技巧會讓你嫉妒不已。",
 		"mechanics": [
 			"OVERLOAD",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -866050,7 +866630,8 @@
 		"text": "<b>死亡之聲：</b>賦予你的手下+1/+1",
 		"flavor": "誰是可愛又臭兮兮的恩若司啊？就是你啊！你是全世界最可愛的臭兮兮恩若司！",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"battlegroundsPremiumDbfId": 58168,
@@ -869883,6 +870464,9 @@
 		"cost": 1,
 		"text": "賦予一個手下\n+1/+1\n<i>(還有3根香蕉！)</i>",
 		"flavor": "香蕉小販想和你蕉流蕉流。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -869966,7 +870550,8 @@
 		"flavor": "光看他的名字就知道他是玩團咖。",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Rafael Zanchetin",
 		"availableAsDiamond": true,
@@ -870216,7 +870801,8 @@
 		"text": "在你召喚攻擊力比其更高的手下後，賦予全部友方手下+1\n攻擊力",
 		"flavor": "「噢，嘿，你看！是神獸！」",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Arthur Bozonnet",
 		"audio2": {
@@ -870272,6 +870858,9 @@
 		"cost": 2,
 		"text": "賦予一個手下+2攻擊力以及「攻擊造成的溢傷會擊中敵方英雄」",
 		"flavor": "我看到了！它又大又可怕，還藍藍的！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -875893,6 +876482,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "賦予你的手下+2/+4及<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"referencedTags": [
 			"TAUNT"
@@ -876826,6 +877418,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "賦予一個手下\n+1/+1\n<i>(還有2根香蕉！)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -876849,6 +877444,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "賦予一個手下\n+1/+1\n<i>(最後一根香蕉！)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -879210,7 +879808,8 @@
 		"health": 7,
 		"text": "在戰鬥中召喚手下後，賦予你的手下+3攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 97556,
 		"audio2": {
@@ -879259,7 +879858,8 @@
 		"health": 14,
 		"text": "在戰鬥中召喚手下後，賦予你的手下+6攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 97555,
 		"premium": true,
@@ -881793,6 +882393,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "賦予一個手下\n+5/+5和<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881826,6 +882429,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "賦予一個手下\n+5/+5和<b>風怒</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881847,6 +882453,7 @@
 		"cost": 0,
 		"text": "賦予一個手下\n+5/+5和<b>聖盾術</b>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -881870,6 +882477,7 @@
 		"cost": 0,
 		"text": "賦予一個手下\n+5/+5和<b>重生</b>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"otherTags": [
@@ -882425,6 +883033,9 @@
 		"set": "Titans",
 		"cost": 1,
 		"text": "賦予一個友方手下+3攻擊力。它獲得<b>潛行</b>，直到你的下一回合",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -891150,7 +891761,8 @@
 		"cost": 0,
 		"text": "賦予你其他手下+2/+2",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vika Yarova",
 		"hideStats": true
@@ -892713,6 +893325,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予你的手下+2/+2\n你在本賽局中召喚的每個樹人使其消耗減少(1)",
 		"flavor": "假如你認為這是8費卡牌，那簡直就是見樹不見林。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"audio2": {
 			"BASIC_play": {
@@ -892863,6 +893478,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予一個友方手下+3/+3，直到你的下一回合",
 		"flavor": "之後，它就這樣悽慘地活了下去。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Grafit Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -896511,7 +897129,8 @@
 		"text": "<b>二選一：</b>賦予一個友方手下+2攻擊力和<b>衝刺</b>，或+2生命值和\n<b>生命竊取</b>",
 		"flavor": "他叫什麼名字？他叫史丹。",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -896563,6 +897182,9 @@
 		"set": "Audiopocalypse",
 		"cost": 2,
 		"text": "賦予一個友方手下+2攻擊力及<b>衝刺</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -908587,7 +909209,8 @@
 		"text": "<b>死亡之聲：</b>賦予你的手下+1攻擊力",
 		"flavor": "就是不想問路。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"battlegroundsPutridicePool1": true,
@@ -908961,7 +909584,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+4/+4及<b>嘲諷</b>",
 		"flavor": "不建議騎它參加無鞍決鬥。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"otherTags": [
@@ -910484,7 +911108,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1攻擊力",
 		"flavor": "我有一把劍，拿在我手上，領主把它交給我，重責大任不能忘。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"battlegroundsPutridicePool2": true,
@@ -910590,7 +911215,8 @@
 		"text": "<b>戰吼：</b>賦予一個友方手下+1/+1",
 		"flavor": "要讓破碎之日教士屈服實在很困難…",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"battlegroundsPutridicePool2": true,
@@ -914425,6 +915051,9 @@
 		"cost": 4,
 		"text": "賦予一個手下+3/+3和隨機<b>加成效果</b>，當其死亡時，召喚一隻變色龍",
 		"flavor": "哪有坐騎？我什麼都沒看到…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -915603,6 +916232,9 @@
 		"cost": 2,
 		"text": "賦予一個手下+2/+3。如果該手下擁有類型，抽出一個該類型的手下",
 		"flavor": "就像教科書上寫的兄弟姐妹關係。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917727,6 +918359,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下\n+3攻擊力",
 		"flavor": "「我現在有讓你閃一邊的<b>力量</b>了。」-剛被祝福加持的蛤蟆邁克如是說。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917921,7 +918556,8 @@
 		"text": "<b>回音</b>\n賦予一個手下\n+1/+2",
 		"flavor": "奇怪，這口鐘為什麼最多只能敲響五聲？",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -918043,6 +918679,7 @@
 		"text": "賦予一個手下\n+3攻擊力和<b>聖盾術</b>",
 		"flavor": "這個徽印實用多了。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -918132,6 +918769,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+4/+4。<i>(+4攻擊力/+4生命值)</i>",
 		"flavor": "歷史上被暗殺的國王這麼多，你確定你還要他們的祝福？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -919373,7 +920013,8 @@
 		"health": 5,
 		"text": "在你打出元素後，賦予你的手下+2攻擊力<i>(下回合改為生命值)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsPremiumDbfId": 100721,
@@ -919517,7 +920158,8 @@
 		"health": 10,
 		"text": "在你打出元素後，賦予你的手下+4攻擊力<i>(下回合改為生命值)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsNormalDbfId": 100718,
@@ -920189,6 +920831,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個\n手下+1/+2",
 		"flavor": "每年總是會有聖騎士在西部荒野舉重大賽偷用這招，導致淘汰出局。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -920919,6 +921564,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予你的手下+1/+1和<b>飄渺</b>",
 		"flavor": "用法術來反制魔法…不覺得有點卑鄙嗎？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -921249,7 +921897,8 @@
 		"text": "賦予你的手下+1點攻擊力。消耗5個\n<b>屍體</b>改為賦予+3點攻擊力",
 		"flavor": "他們光是站在那裡就很恐怖！",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -926316,7 +926965,8 @@
 		"text": "賦予一個友方手下+2/+2\n對全部其他手下造成其攻擊力的傷害",
 		"flavor": "不要小看我抗古神保泰坦的決心！",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -926741,6 +927391,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下\n+3攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -926761,6 +927414,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+4/+4。<i>(+4攻擊力/+4生命值)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -930567,7 +931223,8 @@
 		"health": 8,
 		"text": "在你打出旅店等級{0}的手下後，進到下一等級並賦予你的手下+1/+2",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -930629,7 +931286,8 @@
 		"health": 16,
 		"text": "在你打出旅店等級{0}的手下後，進到下一等級並賦予你的手下+2/+4",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -932604,7 +933262,8 @@
 		"text": "每當你獲得一個你已擁有的手下時，賦予你的手下+2/+2",
 		"mechanics": [
 			"BG_SOLO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 101564,
 		"audio2": {
@@ -932694,7 +933353,8 @@
 		"health": 10,
 		"text": "每當你獲得一個你已擁有的手下時，賦予你的手下+4/+4",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 101562,
 		"premium": true,
@@ -950103,7 +950763,8 @@
 		"text": "<b>可更換</b>\n賦予一個手下+2/+3。在你<b>更換</b>此牌後，賦予一個友方手下<b>衝刺</b>",
 		"flavor": "專門用來賞賜艾德溫的忠心走狗。",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -950326,6 +950987,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+2/+1\n抽一張牌",
 		"flavor": "只有阿達歐能抵抗古爾丹之手強勁的握手力道。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -955410,6 +956074,9 @@
 		"cost": 1,
 		"text": "賦予一個手下+1/+1和<i><b>死亡之聲：</b>獲得一張探險者之帽</i>",
 		"flavor": "哈里遜‧瓊斯對於無法參加這次《探險者協會》的演出感到相當失望。不過，至少有他的帽子當代表。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -964400,7 +965067,8 @@
 		"text": "賦予一個手下+2攻擊力。<b>連擊：</b>改為+4攻擊力",
 		"flavor": "「我是冷血動物，你摸摸看！」",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
@@ -966522,7 +967190,8 @@
 		"cost": 4,
 		"text": "<b>抽中時施放</b>\n賦予你的手下\n+2/+2",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -967185,6 +967854,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+2/+2。召喚一個消耗為2的隨機手下",
 		"flavor": "米歐浩斯‧曼納斯頓在銀月城幹嘛？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -967981,7 +968653,8 @@
 		"text": "<b>激勵：</b>賦予你的其他手下+1/+1",
 		"flavor": "牠想把自己取名叫「凱撒」。",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -976133,7 +976806,8 @@
 		"health": 2,
 		"text": "<b>戰吼：</b>賦予一個手下+1/+1，次數等同你場上手下類型的數量",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103669,
@@ -976174,7 +976848,8 @@
 		"health": 4,
 		"text": "<b>戰吼：</b>賦予一個手下+2/+2，次數等同你場上手下類型的數量",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103668,
@@ -984816,6 +985491,7 @@
 		"faction": "NEUTRAL",
 		"text": "賦予一個友方手下+1/+1和<b>聖盾術</b>(切換為跳起來)",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -987538,7 +988214,8 @@
 		"cost": 1,
 		"text": "賦予一個友方手下+2/+2。對一個隨機敵方手下造成$2點傷害",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
@@ -999126,7 +999803,8 @@
 		"text": "<b>重生</b>\n<b>死亡之聲：</b>賦予你的手下+1/+1",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 105443,
 		"otherTags": [
@@ -999207,7 +999885,8 @@
 		"text": "<b>重生</b>\n<b>死亡之聲：</b>賦予你的手下+2/+2",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 105440,
 		"otherTags": [
@@ -1003027,6 +1003706,9 @@
 		"cost": 3,
 		"text": "賦予全部友方手下+2/+1<i>(+2攻擊力/+1生命值)</i>",
 		"flavor": "他們光是站在那裡就很恐怖！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Thomas Tenery"
 	},
 	{
@@ -1003579,6 +1004261,9 @@
 		"cost": 4,
 		"text": "召喚一個有<b>聖盾術</b>和<b>嘲諷</b>的1/2機械。賦予你的手下+1/+2",
 		"flavor": "出售！出售！出售！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1004113,6 +1004798,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "賦予一個手下+1/+1和<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1009941,7 +1010629,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "賦予你的手下\n+1攻擊力"
+		"text": "賦予你的手下\n+1攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106442,
@@ -1010070,7 +1010761,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "賦予你的手下\n+2攻擊力"
+		"text": "賦予你的手下\n+2攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106449,
@@ -1010162,6 +1010856,9 @@
 		"cost": 5,
 		"health": 8,
 		"text": "賦予一個友方手下+3攻擊力和<b>衝刺</b>。變回手下",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1011236,7 +1011933,8 @@
 		"text": "<b>戰吼：</b>賦予一個手下+3/+3並<b>凍結</b>它",
 		"flavor": "很難預約，她總是讓客人感到冷冰冰的。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mike Sass",
 		"otherTags": [
@@ -1011592,6 +1012290,9 @@
 		"set": "Perils_in_paradise",
 		"cost": 1,
 		"text": "賦予一個手下+1/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Caroline Gariba",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1014291,7 +1014992,8 @@
 		"health": 7,
 		"text": "每當一個友方海盜攻擊，賦予全部友方手下+3/+1",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 106854,
 		"audio2": {
@@ -1014353,7 +1015055,8 @@
 		"health": 14,
 		"text": "每當一個友方海盜攻擊，賦予全部友方手下+6/+2",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 106852,
 		"premium": true,
@@ -1025686,6 +1026389,7 @@
 		"flavor": "大部分的紀念品又俗氣又沒靈魂。但這個絕對不一樣！",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Alex Stone",
@@ -1025877,7 +1026581,8 @@
 		"flavor": "直到「那次事件」以前，都被稱為波浪池噴濺手。",
 		"mechanics": [
 			"BATTLECRY",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"audio2": {
@@ -1026699,7 +1027404,8 @@
 		"spellSchool": "TAVERN",
 		"text": "賦予你的手下\n+2攻擊力<i>\n（此手下<b>傳遞</b>後\n強化+2攻擊力！）</i>",
 		"mechanics": [
-			"BG_DUO_EXCLUSIVE"
+			"BG_DUO_EXCLUSIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1043348,7 +1044054,8 @@
 		"flavor": "德卓拉是綠色能源的忠實擁護者。",
 		"mechanics": [
 			"STARSHIP_PIECE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vlad Botos",
 		"availableAsSignature": true,
@@ -1047563,7 +1048270,8 @@
 		"health": 11,
 		"text": "你在戰鬥中召喚手下後，賦予你的\n手下+4攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 110667,
 		"audio2": {
@@ -1047604,7 +1048312,8 @@
 		"health": 22,
 		"text": "你在戰鬥中召喚手下後，賦予你的\n手下+8攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 110666,
 		"premium": true,
@@ -1053676,7 +1054385,8 @@
 		"flavor": "這個過濾水能洗滌你的靈魂。",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"audio2": {
@@ -1054101,6 +1054811,9 @@
 		"cost": 4,
 		"text": "放8根香蕉到你的手中。放不下的香蕉會隨機賦予場上的友方手下",
 		"flavor": "為什麼香蕉會隨機亂分裂？？？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"audio2": {
 			"BASIC_play": {
@@ -1057715,6 +1058428,7 @@
 		"text": "賦予一個手下\n+1/+1和<b>聖盾術</b>。若你本回合打出一張其兩側的牌，則消耗為(0)",
 		"flavor": "我看到環了。是環，就是那道環。",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Vika Yarova",
@@ -1061273,7 +1061987,8 @@
 		"text": "<b>回音</b>\n賦予一個手下+1/+2和<b>衝刺</b>",
 		"flavor": "我就是速度本身",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -1061547,6 +1062262,9 @@
 		"spellSchool": "FEL",
 		"text": "賦予一個手下+3/+3。若其為惡魔，你的下一個惡魔消耗減少(2)",
 		"flavor": "阿克蒙德堅持稱之為「計謀」而不是「戰略」，只因為「聽起來比較酷」。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1068593,6 +1069311,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+2/+2。召喚一個消耗為2的隨機手下",
 		"flavor": "米歐浩斯‧曼納斯頓在銀月城幹嘛？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -1068701,6 +1069422,9 @@
 		"cost": 5,
 		"text": "賦予一個手下\n+2/+6及<b>嘲諷</b>，並在其死亡時召喚一隻劍龍",
 		"flavor": "什麼比騎兵還強？當然是恐龍騎兵啊！",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -1069607,7 +1070331,8 @@
 		"flavor": "你只能在你的套牌裡放兩張，因為我們<i>很有自信</i>，德萊尼遇到的緊急情況永遠不會比這數量還要多！",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Timur Shevtsov",
 		"audio2": {
@@ -1070026,6 +1070751,9 @@
 		"spellSchool": "SHADOW",
 		"text": "賦予一個友方手下+4/+4直到回合結束。然後它會悲慘地死去",
 		"flavor": "我們根本無法描述這種死亡有多悲慘。像瘋狂一般的慘啊！也許比那樣還糟。反正別這麼做就對了。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -1073283,7 +1074011,8 @@
 		"text": "賦予一個手下+3/+3。若這張牌消耗為(0)，在你的回合結束時，使這張牌返回你手中",
 		"flavor": "神聖的文字！！",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1075495,7 +1076224,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>戰鬥開始：</b>賦予你的手下+2/+2",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1075909,6 +1076639,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "賦予一個手下+4/+4和<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -1076330,6 +1077063,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "賦予一個友方手下+2/+2，並召喚兩個它的分身",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -1113186,7 +1113922,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "每當你要召喚塞不進你陣容的手下時，賦予你的手下+5攻擊力",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -1114648,6 +1115385,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "賦予一個手下+3/+3",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -1115367,7 +1116107,8 @@
 		"flavor": "他親自挑選了瑪法里恩成為第一位德魯伊，而非伊利丹。此舉也奠定了這對兄弟間無休止的競爭。",
 		"mechanics": [
 			"CHOOSE_THRICE",
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "James Ryman",
 		"availableAsSignature": true,
@@ -1116450,7 +1117191,8 @@
 		"text": "賦予你的手下+1攻擊力，並且賦予你的蟲族額外+1/+1",
 		"flavor": "「蟲群必須不斷進化、演變，才有機會存活。相信流程。相信序列。蟲群必勝。」-阿巴瑟",
 		"mechanics": [
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"audio2": {
@@ -1120936,7 +1121678,8 @@
 		"text": "<b><b>造法：</b>二選一：</b>賦予你的手下+4攻擊力或+4生命值",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114100,
 		"audio2": {
@@ -1120985,7 +1121728,8 @@
 		"text": "<b><b>造法：</b>二選一：</b>賦予你的手下+8攻擊力或+8生命值",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Joseph Weston",
 		"battlegroundsNormalDbfId": 114099,
@@ -1121029,7 +1121773,8 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "<b>二選一：</b>賦予你的手下+4攻擊力或\n+4生命值",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114102
 	},
@@ -1121049,7 +1121794,8 @@
 		"techLevel": 4,
 		"text": "<b>二選一：</b>賦予你的手下+8攻擊力或\n+8生命值",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114101,
 		"premium": true
@@ -1124073,6 +1124819,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "賦予一個手下+2/+2。若其<b><b>沉默</b></b>，抽一張牌",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vika Yarova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1130739,7 +1131488,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "賦予你的手下+4攻擊力"
+		"text": "賦予你的手下+4攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 114384,
@@ -1130781,6 +1131533,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "賦予你的手下+8攻擊力",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"premium": true
 	},
 	{
@@ -1131330,7 +1132085,8 @@
 		"health": 11,
 		"text": "在友方<b>死亡之聲</b>手下死亡後，永久賦予你的手下+2/+2",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114472,
 		"referencedTags": [
@@ -1131382,7 +1132138,8 @@
 		"health": 22,
 		"text": "在友方<b>死亡之聲</b>手下死亡後，永久賦予你的手下+4/+4",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114471,
 		"premium": true,
@@ -1132791,6 +1133548,9 @@
 		"spellSchool": "ARCANE",
 		"text": "召喚三個有<b>嘲諷</b>的2/3元素。若你的牌桌已滿，則賦予你的手下+1/+1",
 		"flavor": "你問的是哪一個？呃，全部吧。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1136624,6 +1137384,9 @@
 		"spellSchool": "NATURE",
 		"text": "賦予一個手下+2/+2和「<b>死亡之聲：</b>賦予一個友方手下+2/+2和此<b>死亡之聲</b>效果」",
 		"flavor": "你先跳我就跳。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1137910,7 +1138673,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>戰鬥開始：</b>賦予你的手下+6/+6",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"otherTags": [
@@ -1141677,6 +1142441,9 @@
 		"spellSchool": "FIRE",
 		"text": "賦予你的手下\n+1/+1。捨棄一張隨機自然法術來額外賦予+1/+1",
 		"flavor": "「你有帶水嗎？」「負責帶水的人不是你嗎！」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Timur Shevtsov"
 	},
 	{
@@ -1141740,7 +1142507,8 @@
 		"text": "<b>戰吼：</b>若你本回合已用過英雄能力，賦予一個友方手下+1/+2\n以及<b>衝刺</b>",
 		"flavor": "我又變紅了，我又變藍了，打我啊笨蛋！",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1142024,6 +1142792,9 @@
 		"spellSchool": "ARCANE",
 		"text": "賦予一個手下\n+3/+3<i>(打出後，施放\n3個法術來使這張牌返回你手中)</i>",
 		"flavor": "呃，那明明就是虧月。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1142059,6 +1142830,9 @@
 		"cost": 3,
 		"spellSchool": "ARCANE",
 		"text": "賦予一個手下\n+3/+3。放一張新月之光到你手中",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1161634,7 +1162408,8 @@
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "A. J. Nazzaro",
 		"assembleHalves": {
@@ -1168463,7 +1169238,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "賦予你的手下+3/+3"
+		"text": "賦予你的手下+3/+3",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 117455,
@@ -1168531,6 +1169309,9 @@
 		"rarity": "Legendary",
 		"cost": 10,
 		"text": "賦予你其他手下+1/+3",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen"
 	},
 	{
@@ -1170044,7 +1170825,8 @@
 		"health": 9,
 		"text": "[x]每當你放3張牌\n到你的手中，賦予你\n其他手下+1/+1\n<i>(還差3張！)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1170096,7 +1170878,8 @@
 		"health": 18,
 		"text": "[x]每當你放3張牌\n到你的手中，賦予你\n其他手下+2/+2\n<i>(還差3張！)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1171933,7 +1172716,8 @@
 		"durability": 5,
 		"text": "在你的英雄攻擊後，賦予你的手下+2/+2",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1176371,7 +1177155,8 @@
 		"text": "在你的隊伍<b>傳遞</b>後，賦予你的手下+2攻擊力",
 		"mechanics": [
 			"BG_DUO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"BACON_PASS_TOOLTIP"
@@ -1176540,7 +1177325,8 @@
 		"text": "<b>造法：</b>賦予一個手下+30/+30，直到下一回合",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1176563,6 +1177349,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "賦予一個手下+30/+30，直到下一回合",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1176750,6 +1177539,7 @@
 		"flavor": "好伊多美麗的血辦花。",
 		"mechanics": [
 			"AURA",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"GENERATES_SPELL",
 			"GENERATES_HOLY_SPELL"
@@ -1176816,6 +1177606,7 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下+2/+2和<b>聖盾術</b>\n<i>(伊多存活時，這張牌會待在你手中！)</i>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Slawomir Maniak",
@@ -1177883,6 +1178674,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個友方手下+2/+3和<i>在對手回合<b>飄渺</b></i>",
 		"flavor": "你是否願意發誓奉獻身心、奉獻全部的身心，只奉獻身心，來幫助你的基瑞絲緹雅？",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -1180031,6 +1180825,9 @@
 		"health": 3,
 		"text": "賦予一個手下\n+2/+1及抽一張牌",
 		"flavor": "你在這裡要贖的罪可不只一條。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -1181163,6 +1181960,9 @@
 		"health": 3,
 		"text": "賦予一個友方手下+2攻擊力，若目標是野獸，賦予其<b>衝刺</b>",
 		"flavor": "可以在這裡訓練牠們裝死…但好像沒必要了。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -1181397,6 +1182197,9 @@
 		"health": 2,
 		"text": "賦予一個友方手下+1/+1。然後再依你場上的小鬼數量重複施放",
 		"flavor": "你的力量，取決於小鬼的數量。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -1184287,7 +1185090,8 @@
 		"text": "對隨機手下射出5道光線。每道光線會賦予友方手下+2/+2，對敵方手下造成$2點傷害",
 		"flavor": "不要問那鐘是為誰敲響。",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -1187994,7 +1188798,8 @@
 		"text": "在你下回合結束時，賦予你的手下+2/+2",
 		"flavor": "在你的恐龍孵化之前，不要急著數…好吧，現在你可以數了。",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1188327,7 +1189132,8 @@
 		"flavor": "很遺憾，長頸龍寶寶並不叫短頸龍。",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Todd Harris",
 		"assembleHalves": {
@@ -1189270,7 +1190076,8 @@
 		"text": "賦予你的手下\n+1攻擊力和<b>衝刺</b>\n但它們會在你的回合結束時死亡",
 		"flavor": "不先打破幾顆蛋，就很難找到打敗對手的機會。",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"referencedTags": [
@@ -1206620,6 +1207427,9 @@
 		"spellSchool": "HOLY",
 		"text": "賦予一個友方\n手下+4/+4和\n「<b>死亡之聲</b>：召喚一個消耗為4的隨機手下」",
 		"flavor": "#被祝福了",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1211576,6 +1212386,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Laura Galiano",
@@ -1211630,6 +1212441,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 119921,
@@ -1217947,6 +1218759,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 1,
 		"text": "賦予你的戰巡艦「<b>奮戰：</b>賦予你其他手下+2攻擊力」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
 		},
@@ -1219032,6 +1219847,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 2,
 		"text": "賦予你的戰巡艦「<b>奮戰：</b>賦予你其他手下+3攻擊力」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1219054,6 +1219872,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 3,
 		"text": "賦予你的戰巡艦「<b>奮戰：</b>賦予你其他手下+4攻擊力」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -1219076,6 +1219897,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 4,
 		"text": "賦予你的戰巡艦「<b>奮戰：</b>賦予你其他手下+5攻擊力」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 5
 		},
@@ -1219098,6 +1219922,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 5,
 		"text": "賦予你的戰巡艦「<b>奮戰：</b>賦予你其他手下+6攻擊力」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 6
 		},
@@ -1219120,6 +1219947,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 6,
 		"text": "賦予你的戰巡艦「<b>奮戰：</b>賦予你其他手下+8攻擊力」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 8
 		},
@@ -1219142,6 +1219972,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 7,
 		"text": "賦予你的戰巡艦「<b>奮戰：</b>賦予你其他手下+10攻擊力」",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 10
 		},
@@ -1220846,7 +1221679,8 @@
 		"text": "每當你打出卡牌，賦予你的手下+1/+1\n<i>(每回合變形！)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsPremiumDbfId": 120385,
@@ -1220905,7 +1221739,8 @@
 		"text": "每當你打出卡牌，賦予你的手下+2/+2\n<i>(每回合變形！)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsNormalDbfId": 120383,
@@ -1223357,6 +1224192,10 @@
 		"cost": 1,
 		"text": "賦予你的手下+1/+1。將2張時間殘片洗入你的牌堆",
 		"flavor": "還可以細分成混亂加盟連鎖跟混亂直營連鎖。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK",
+			"DAMAGES_YOUR_HERO"
+		],
 		"artist": "Zoltan Boros",
 		"relatedCardDbfIds": [
 			120483
@@ -1223379,7 +1224218,8 @@
 		"text": "造成$6點傷害，隨機分給全部敵人。將2張時間殘片洗入你的牌堆",
 		"flavor": "這彈幕沒有很遜嘛。",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Kevin Sidharta",
 		"relatedCardDbfIds": [
@@ -1228786,6 +1229626,9 @@
 		"set": "Across_the_timeways",
 		"cost": 1,
 		"text": "賦予一個手下+1/+1<i>(這張卡牌會待在你手中)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Felideus Bubastis",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229333,6 +1230176,9 @@
 		"health": 3,
 		"text": "賦予一個手下+2/+1。<i>前進到現今！</i>",
 		"flavor": "在穴居怪入侵前，諾姆瑞根曾是一個繁榮的高科技城市。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229358,7 +1230204,8 @@
 		"health": 3,
 		"text": "賦予一個手下+2/+1和「<b>死亡之聲：</b>對敵方英雄造成2點傷害」<i>前進到未來！</i>",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
@@ -1229388,6 +1230235,7 @@
 		"text": "賦予一個手下+2/+1\n<b>聖盾術</b>和\n「<b>死亡之聲：</b>對敵方英雄造成2點傷害」",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Kevin Sidharta",
@@ -1230778,6 +1231626,7 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "賦予一個手下\n+2/+2。若目標是納迦，同時賦予<b>重生</b>，直到下一回合",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsPremiumDbfId": 120897,
@@ -1230804,6 +1231653,7 @@
 		"techLevel": 4,
 		"text": "賦予一個手下\n+4/+4。若目標是納迦，同時賦予<b>重生</b>，直到下一回合",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 120896,
@@ -1233818,7 +1234668,8 @@
 		"text": "<b>戰吼：</b>若你牌堆中的每個手下皆為相同類型，賦予你其他手下+2/+2\n<i>(無論其位於何處)</i>",
 		"flavor": "他的生平事蹟後來被寫成了一本寓言故事集。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsSignature": true,
@@ -1238016,7 +1238867,8 @@
 		"health": 6,
 		"text": "<b>戰吼：</b>賦予你的其他手下+2/+2",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsDiamond": true,
 		"referencedTags": [
@@ -1239242,7 +1240094,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>報復(2)：</b>賦予你的手下+1/+1",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Gabriel Lopes"
 	},
@@ -1239261,7 +1240114,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>報復(2)：</b>賦予你的手下+4/+4",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1239292,7 +1240146,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "獲得一個大巫妖科爾蘇加德。你在非戰鬥時摧毀一名手下後，賦予你的手下+2/+2",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1267087,7 +1267942,8 @@
 		"text": "<b>碎裂</b>\n賦予一個友方手下+2/+3和<b>飄渺</b>。召喚一個它的分身122876賦予一個友方手下+2/+3和<b>飄渺</b>。召喚一個它的分身",
 		"flavor": "我知道這兩張牌能拼在一起，因為我親眼看著它們分開。",
 		"mechanics": [
-			"SHATTER"
+			"SHATTER",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 122876,
@@ -1267136,7 +1267992,8 @@
 		"text": "<b>已碎裂</b>\n賦予一個友方手下+2/+3和<b>飄渺</b>",
 		"mechanics": [
 			"EVIL_GLOW",
-			"SHATTERED"
+			"SHATTERED",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 122877,
@@ -1267568,6 +1268425,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "賦予一個手下+1/+1",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1267598,6 +1268458,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "賦予一個手下+2/+2",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1268804,7 +1269667,8 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"ELUSIVE",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kati Sarin",
 		"assembleHalves": {
@@ -1269608,6 +1270472,9 @@
 		"spellSchool": "NATURE",
 		"text": "你場上每個手下可賦予一個友方手下+1/+1",
 		"flavor": "德魯伊們從一間邪惡的圖書館裡學來了這招。",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Milica Celikovic",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1273778,6 +1274645,7 @@
 		"flavor": "首先我們會讓A到C區的乘客登機，然後起飛，在機場繞個幾圈(單純為了好玩)，然後降落，最後才讓經濟艙的乘客登機。",
 		"mechanics": [
 			"SHATTER",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"tags": {
@@ -1273932,6 +1274800,7 @@
 		"mechanics": [
 			"EVIL_GLOW",
 			"SHATTERED",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "BOSi Studio",
@@ -1291559,7 +1292428,8 @@
 		"text": "<b>預備</b>\n賦予一個手下\n+5/+5和<b>生命竊取</b>",
 		"flavor": "我這輩子都在為這一刻<b>預備</b>。",
 		"mechanics": [
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1295986,7 +1296856,8 @@
 		"flavor": "應該只是風聲而已。",
 		"mechanics": [
 			"BATTLECRY",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"availableAsSignature": true,
@@ -1298324,6 +1299195,9 @@
 		"set": "Battlegrounds",
 		"cost": 2,
 		"text": "賦予一個友方手下+6/+6和<b>嘲諷</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -1301819,7 +1302693,8 @@
 		"cost": 3,
 		"text": "賦予一個手下+3攻擊力。此英雄能力消耗<b>屍體</b>而非法力",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
@@ -1303388,6 +1304263,9 @@
 		"set": "Violet_hold",
 		"cost": 4,
 		"text": "賦予一個手下+4/+4和<b>衝刺</b>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1314178,7 +1315056,8 @@
 		"text": "賦予一個手下\n+3攻擊力。若它有<b><b>潛行</b></b>，對一個隨機敵方手下造成等同其攻擊力的傷害",
 		"flavor": "要非常、非常安靜。我在獵殺迪菲亞。",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -1314864,6 +1315743,7 @@
 		"text": "賦予一個手下+2/+3、<b>重生</b>和<b>嘲諷</b>",
 		"flavor": "那捆乾草可不會自己翻面！",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Jakub Kasper",
@@ -1334742,7 +1335622,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Melvin Chan",
 		"assembleHalves": {
@@ -1351159,7 +1352040,8 @@
 		"text": "<b>戰吼：</b>若你於此牌在手中時施放了自然法術，賦予你的其他手下+1/+1",
 		"flavor": "綠手指的能力在海裡一樣有效。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov"
 	},
@@ -1351282,6 +1352164,7 @@
 		"flavor": "別當酸民！祝福就行！",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -1353141,7 +1354024,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"assembleHalves": {
@@ -1355897,6 +1356781,9 @@
 		"spellSchool": "SHADOW",
 		"text": "摧毀一個手下。使其擁有者恢復相當於該手下的生命值",
 		"flavor": "我發誓，事情不是你想得那樣，是他在吃我！",
+		"mechanics": [
+			"RESTORE_HEALTH"
+		],
 		"artist": "Slawomir Maniak",
 		"availableAsSignature": true,
 		"otherTags": [
@@ -1366439,7 +1367326,8 @@
 		"text": "<b>連擊：</b>賦予一個友方手下+4攻擊力",
 		"flavor": "在這裡工作不一定要瘋狂，但瘋狂對工作絕對有幫助。",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -1368403,6 +1369291,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "賦予一個手下\n+2/+3",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Sergey Tsvelykh",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1368774,7 +1369665,8 @@
 		"spellSchool": "SHADOW",
 		"text": "在2回合後，賦予你的手下+6/+6，\n<i>無論其位於何處</i>",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2,
@@ -1386399,7 +1387291,8 @@
 		"flavor": "從虛無來的虛無生物，名字總得特別一點。",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"assembleHalves": {
@@ -1393106,7 +1393999,8 @@
 		"health": 2,
 		"text": "<b>啟動：</b>賦予一個手下+1/+1(每回合一次)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1393350,7 +1394244,8 @@
 		"health": 2,
 		"text": "<b>啟動：</b>賦予一個手下+1/+1(花費1枚金幣)",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{

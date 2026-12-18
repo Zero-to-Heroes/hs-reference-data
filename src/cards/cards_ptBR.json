@@ -1042,7 +1042,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +2/+2 aos seus outros lacaios; ou Evoque dois Arvorosos 2/2 com <b>Provocar</b>.",
 		"flavor": "Sim ele é um semideus. Não, ele não precisa usar uma camisa.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -1842,6 +1843,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +3 de Ataque a um lacaio.",
 		"flavor": "\"Tipo, vai ser uma BÊNÇÃO você PODER sumir da minha frente.\" - Sá Poboi, com um bônus aplicado recentemente.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -2833,7 +2837,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +4 de Ataque a um lacaio; ou +4 de Vida e <b>Provocar</b>.",
 		"flavor": "Os druidas chamam de \"Marca da Natureza\". Todos os outros chamam de \"precisa de um banho\".",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -3980,6 +3985,9 @@
 		"cost": 0,
 		"spellSchool": "SHADOW",
 		"text": "[x]Conceda +5/+5 a\num lacaio. No início do seu\npróximo turno, destrua-o.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -4359,7 +4367,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda a um lacaio +2 de Ataque neste turno.",
 		"flavor": "ME ADICIONE AO SEU DECK, VERME!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -4675,7 +4684,8 @@
 		"text": "Conceda +2 de Ataque a um lacaio. <b>Combo:</b> +4 de Ataque em vez de +2.",
 		"flavor": "\"Meu sangue é frio, vem ver!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -6008,6 +6018,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Conceda +1/+1 a um lacaio aliado. <i>(+1 de Ataque/+1 de Vida)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -6459,6 +6472,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +2 de Ataque e <b>Investida</b> a um lacaio aliado.",
 		"flavor": "\"Galera! Galera! Mais devagar!\" — Algum tipo de lacaio não-guerreiro.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -6562,7 +6578,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +2 de Ataque a um lacaio neste turno.",
 		"flavor": "Guardiões do Minério de Ferro Negro. Talvez seja o minério mais irritante de todos, considerando aonde você precisa ir para forjá-lo.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -8774,6 +8791,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Conceda +4 de Ataque a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Clint Langley",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -9638,7 +9658,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +1/+1 aos seus lacaios; ou Evoque uma Pantera 3/2.",
 		"flavor": "Nunca olhe uma pantera nos olhos. Ou é \"Sempre olhe uma pantera nos olhos\"? Bom, é um desses dois.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -11803,7 +11824,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 a um lacaio aliado.",
 		"flavor": "Eles sempre têm um frasquinho do Energético Nascente do Sol™ à mão!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -14785,7 +14807,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 e <b>Provocar</b> aos lacaios adjacentes.",
 		"flavor": "Ninguém iria imaginar que Argus precisa de tanta defesa. Mas precisa.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"battlegroundsPremiumDbfId": 57404,
@@ -16819,6 +16842,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Conceda +1/+1 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -16942,6 +16968,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +4/+4 a um lacaio aliado até o final do turno. Depois, ele morre. Uma morte horrível.",
 		"flavor": "Não conseguimos nem descrever a morte dele, de tão horrível. É BIZARRO de ruim! Talvez ainda pior. Não faça isso.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -19100,6 +19129,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +4/+4 a um lacaio. <i>(+4 de Ataque/+4 de Vida)</i>",
 		"flavor": "Levando em consideração o grande número de reis assassinados ultimamente, tem certeza que você quer esse bônus?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -22922,7 +22954,10 @@
 		"set": "Legacy",
 		"cost": 8,
 		"faction": "NEUTRAL",
-		"text": "Conceda aos seus outros lacaios +2/+2."
+		"text": "Conceda aos seus outros lacaios +2/+2.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1147,
@@ -23195,6 +23230,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +3 de Ataque aos seus lacaios neste turno.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -26135,7 +26173,10 @@
 		"set": "Missions",
 		"rarity": "Common",
 		"cost": 3,
-		"text": "Conceda +2/+2 aos seus lacaios. <i>(+2 de Ataque/+2 de Vida)</i>"
+		"text": "Conceda +2/+2 aos seus lacaios. <i>(+2 de Ataque/+2 de Vida)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 1673,
@@ -26613,6 +26654,9 @@
 		"set": "Legacy",
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -31620,6 +31664,9 @@
 		"cost": 3,
 		"spellSchool": "NATURE",
 		"text": "Conceda +4/+4 e <b>Provocar</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -32008,6 +32055,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+4 e <b>+1 de Dano Mágico</b> a um lacaio.",
 		"flavor": "Velen escreveu um \"Lindo Cartão\" para Tyrande com uma imagem do Metrô Correfundo dizendo: \"Meu amor por você corre fundo em meu peito\".",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -33285,7 +33335,8 @@
 		"text": "<b>Escolha Um -</b> Evoque 5 Fogos-fátuos; ou Conceda +5/+5 e <b>Provocar</b> a um lacaio.",
 		"flavor": "Não se preocupe, a gente despediu a pessoa que traduziu esse card.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Trent Kaniuga",
 		"otherTags": [
@@ -38667,6 +38718,9 @@
 		"set": "Gvg",
 		"cost": 1,
 		"text": "Conceda +1 de Ataque a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nutchapol Thitinunthakorn",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -46725,7 +46779,8 @@
 		"text": "<b>Inspirar:</b> Conceda +1/+1 aos seus outros lacaios.",
 		"flavor": "Um gorila elegante para uma época mais civilizada.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -49587,7 +49642,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +2 de Ataque a um lacaio aliado.",
 		"flavor": "Você tem um carregador de lança aí? Tô precisando furar o bucho de um inimigo e a bateria acabou...",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyson Murphy",
 		"otherTags": [
@@ -51578,7 +51634,8 @@
 		"text": "<b>Segredo:</b> Quando seu turno começar, conceda +1/+1 aos seus lacaios.",
 		"flavor": "A competição é uma oportunidade de superarmos nossos limites. Ou matarmos todos os concorrentes.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson"
 	},
@@ -52088,6 +52145,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Conceda +2/+2 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -52516,7 +52576,8 @@
 		"health": 12,
 		"text": "No início do seu turno, conceda +3 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -53152,6 +53213,7 @@
 		"text": "Conceda \n+3 de Ataque e <b>Escudo Divino</b> a um lacaio.",
 		"flavor": "Se você tentar lamber o selo dos campeões, vai levar uma bolacha.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -59702,6 +59764,9 @@
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio e \"<b>Último Suspiro:</b> Obtenha um Chapéu de Explorador\".",
 		"flavor": "Harrison Jones ficou decepcionado por não ter entrado na Liga dos Exploradores enquanto o chapéu dele entrou.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -59743,6 +59808,9 @@
 		"cost": 7,
 		"text": "Conceda aos seus lacaios +2/+2.\nCusta (1) a menos por cada Murloc sob seu controle.",
 		"flavor": "Um retoque é sempre bom pra não ficar com olho de mulroc morto.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Andrius Matijoshius",
 		"audio2": {
 			"BASIC_play": {
@@ -61596,6 +61664,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Conceda +1/+1 e <b>Provocar</b> aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -61927,6 +61998,9 @@
 		"set": "Loe",
 		"cost": 10,
 		"text": "Conceda +10/+10 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -64436,6 +64510,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +1/+1 a um lacaio para cada um dos seus Totens.",
 		"flavor": "A Z&A está com uma nova linha de Totens da Terra, à venda nos melhores comerciantes nesta temporada de festas.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -65349,6 +65426,9 @@
 		"cost": 2,
 		"text": "Conceda +2/+2 a um lacaio.\nSe for uma Fera, compre\n um card.",
 		"flavor": "Y'Shaarj teve três filhos: M'arcos, T'eodoro e C'ris.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Efrem Palacios",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66028,6 +66108,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +2/+6 a um lacaio.",
 		"flavor": "É porque você tem a proteção de uma camada de... tentáculos?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jesper Ejsing",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -66700,7 +66783,8 @@
 		"text": "<b>Grito de Guerra:</b> Adicione 2 Bananas à sua mão.",
 		"flavor": "Dica de profissional: NÃO RIDIQUE AS BANANAS.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Sam Nielson",
 		"relatedCardDbfIds": [
@@ -68524,6 +68608,9 @@
 		"set": "Loe",
 		"cost": 2,
 		"text": "Conceda +3/+3 e <b>Provocar</b> aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		]
@@ -69246,6 +69333,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan"
 	},
 	{
@@ -69328,7 +69418,8 @@
 		"text": "<b>Escolha Um -</b> Evoque sete Fogos-fátuos 1/1; ou Conceda +2/+2 aos seus lacaios.",
 		"flavor": "Eles são apenas fogos-fátuos normais, na verdade. O \"dos Deuses Antigos\" é só marketing.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
@@ -71135,6 +71226,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +1/+2 a um lacaio.",
 		"flavor": "Todo ano alguns paladinos são desclassificados do campeonato de halterofilismo de Cerro Oeste por usarem Força Divina.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -71697,7 +71791,8 @@
 		"text": "<b>Último Suspiro:</b> Conceda +1/+1 aos seus lacaios.",
 		"flavor": "Cadê o N'Zoth fofuchinho? Achou! É, você é o N'Zoth fofuchinho! O N'Zoth mais fofinho, mais lindinho do mundo inteiro!!!",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"audio2": {
@@ -74173,6 +74268,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Conceda +3 de Ataque a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matthew O'Connor",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -76560,7 +76658,8 @@
 		"health": 5,
 		"text": "Sempre que um lacaio inimigo morrer, evoque um Esqueleto 1/1 e conceda +1/+1 a seus outros lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -80764,7 +80863,8 @@
 		"health": 3,
 		"text": "<b>Grito de Guerra:</b> Conceda +2/+2 a um lacaio.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & N. Thitinunthakorn",
 		"otherTags": [
@@ -81985,6 +82085,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 a um lacaio. Evoque um lacaio aleatório\ncom 2 de Custo.",
 		"flavor": "O que Millhouse Manavento está fazendo em Luaprata?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -87229,6 +87332,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +3 de Ataque a um lacaio. Se for um\nDemônio, também conceda\n+3 de Vida.",
 		"flavor": "Sabe o que faz o meu sangue ferver? O aumento absurdo dos preços das poções de Furissangue!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Raven Mimura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -87264,6 +87370,9 @@
 		"cost": 1,
 		"text": "Conceda +1/+1 aos seus lacaios.",
 		"flavor": "A marca do Lótus é uma pequena flor desenhada com canetinha permanente no tornozelo.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Wayne Reynolds"
 	},
 	{
@@ -89049,7 +89158,8 @@
 		"health": 4,
 		"text": "<b>Grito de Guerra:</b> Conceda +2/+2 a todos os outros lacaios, menos o <b>Chefe</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -92886,7 +92996,8 @@
 		"health": 5,
 		"text": "<b>Grito de Guerra:</b> Conceda +3/+3 a um lacaio.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -95714,6 +95825,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +1/+1 a um lacaio aliado, depois receba Armadura equivalente ao Ataque dele.",
 		"flavor": "Você pode fazer Escamas Terrosas em sua própria casa. Passo 1: Role pelo chão sujo. Passo 2: Mágica.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -102718,7 +102832,8 @@
 		"health": 4,
 		"text": "<b>Grito de Guerra:</b> Conceda +2/+2 a todos os outros lacaios, menos o <b>Chefe</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -103292,6 +103407,9 @@
 		"cost": 5,
 		"text": "Conceda +2/+6 e <b>Provocar</b> a um lacaio. Quando ele morrer, evoque um Estegodon.",
 		"flavor": "Melhor que cavalaria, só cavalaria de dinossauros.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -110664,6 +110782,9 @@
 		"spellSchool": "FROST",
 		"text": "Conceda +3/+3 a um lacaio e <b>Congele-o</b>.",
 		"flavor": "Vamos descongelar você quando acharmos a cura!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -111837,7 +111958,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1 de Ataque a um lacaio aliado.",
 		"flavor": "Esta é a minha Lâmina Rúnica. Há muitas iguazinhas, mas esta aqui é minha.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -111980,7 +112102,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 a um lacaio aliado.",
 		"flavor": "É difícil um Clérigo do Sol Partido ficar decadente.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -112448,7 +112571,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +4/+4 e <b>Provocar</b> a um lacaio aliado.",
 		"flavor": "Sempre é chamada para tomar as rédeas da situação.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -116020,6 +116144,7 @@
 		"mechanics": [
 			"CHOOSE_TWICE",
 			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR"
 		],
 		"artist": "Matt Dixon",
@@ -116051,6 +116176,9 @@
 		"set": "Lootapalooza",
 		"cost": 4,
 		"text": "Conceda +1 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -118638,7 +118766,10 @@
 		],
 		"set": "Icecrown",
 		"cost": 5,
-		"text": "<b>Último Suspiro:</b> Conceda +2/+2 a todos os lacaios."
+		"text": "<b>Último Suspiro:</b> Conceda +2/+2 a todos os lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 43439,
@@ -120183,7 +120314,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +2/+2 aos lacaios adjacentes.",
 		"flavor": "Fungimancia é a opção mais fácil para quem não consegue entrar em Ceromancia.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"audio2": {
@@ -121893,6 +122025,9 @@
 		"cost": 4,
 		"spellSchool": "SHADOW",
 		"text": "Conceda +2/+2 e <b>Elusivo</b> aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -124414,6 +124549,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 e <b>Roubar Vida</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124449,6 +124587,7 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 e <b>Escudo Divino</b> a um lacaio.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ivan Fomin",
@@ -124499,6 +124638,9 @@
 		"cost": 3,
 		"spellSchool": "SHADOW",
 		"text": "Conceda +2/+2 a um lacaio. Evoque uma cópia 1/1 dele.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -124520,6 +124662,9 @@
 		"cost": 3,
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 e \"<b>Último Suspiro:</b> Devolva este lacaio à sua mão\" a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Slawomir Maniak",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124556,6 +124701,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 a um lacaio. Recebe um efeito bônus na sua mão.",
 		"flavor": "\"Toma, prova isso.\" (Chlup) \"O que é?\" \"Não sei. Achei num dos laboratórios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Dan Scott",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -124753,7 +124901,8 @@
 		"durability": 2,
 		"text": "<b>Grito de Guerra</b>: Conceda +1 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec"
 	},
@@ -134711,7 +134860,8 @@
 		"text": "<b>Eco</b>\nConceda +1/+2\na um lacaio.",
 		"flavor": "Estranhamente, os sinos só batem até 5.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -136468,7 +136618,8 @@
 		"text": "<b>Último Suspiro:</b> Conceda +1 de Ataque aos seus lacaios.",
 		"flavor": "Simplesmente se recusa a pedir informações.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"audio2": {
@@ -137845,6 +137996,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Conceda +3/+3 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -139209,6 +139363,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 a um lacaio. Se for um Elemental, adicione um Elemental aleatório à sua mão.",
 		"flavor": "Aterrador.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -139310,7 +139467,8 @@
 		"text": "Depois que seu herói atacar, conceda +1/+1 aos seus lacaios.",
 		"flavor": "A maleabilidade da prata limita sua eficácia em armas brancas. Por outro lado... BRILHOSO!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Nutchapol Thitinunthakorn"
 	},
@@ -140863,7 +141021,10 @@
 		],
 		"set": "Lootapalooza",
 		"cost": 2,
-		"text": "Conceda +1/+1 aos seus lacaios."
+		"text": "Conceda +1/+1 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 47320,
@@ -146572,7 +146733,8 @@
 		"text": "<b>Passivo</b>\nSempre que você disparar seus Canhões, conceda +1 de Ataque aos seus lacaios neste turno.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"HERO_POWER": 47847
@@ -147498,6 +147660,9 @@
 		"cost": 3,
 		"text": "Conceda +2/+2 a um lacaio. Adicione \"Mais Braços!\" à sua mão, que concede +2/+2.",
 		"flavor": "É para te abraçar melhor!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -149780,7 +149945,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Conceda +1/+1 a todos os lacaios."
+		"text": "Conceda +1/+1 a todos os lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48314,
@@ -150723,6 +150891,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Conceda +2/+2 e <b>Provocar</b> aos seus lacaios. Aprimore este card e coloque-o no seu deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150744,6 +150915,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Conceda +1/+1 e <b>Provocar</b> aos seus lacaios. Aprimore este card e coloque-o no seu deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jason Kang",
 		"referencedTags": [
 			"TAUNT"
@@ -150767,6 +150941,7 @@
 		"cost": 2,
 		"text": "Conceda +4/+4, <b>Provocar</b> e <b>Escudo Divino</b> aos seus lacaios.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jason Kang",
@@ -154125,7 +154300,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +1/+1 aos seus outros lacaios; ou Evoque dois Arvorosos 2/2.",
 		"flavor": "Aquele bônus racial de herborismo finalmente deu algum resultado.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -155611,6 +155787,9 @@
 		"set": "Gilneas",
 		"cost": 2,
 		"text": "Conceda +1/+1 e <b>Roubar Vida</b> aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"referencedTags": [
 			"LIFESTEAL"
@@ -155768,6 +155947,9 @@
 		"cost": 2,
 		"text": "Conceda +3/+3 e <b>Rapidez</b> a um lacaio aliado. No final do turno, ele morre.",
 		"flavor": "\"Haha! Glork está ridículo! ... Glork? Glork?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -156164,6 +156346,9 @@
 		"set": "Gilneas",
 		"cost": 4,
 		"text": "Conceda +2/+2 a um lacaio para cada lacaio que você controlar.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156196,6 +156381,9 @@
 		"set": "Gilneas",
 		"cost": 1,
 		"text": "Conceda +2/+2 a um lacaio e \"<b>Último Suspiro:</b> Conceda sua Cartola a outro lacaio aliado aleatório\".",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156741,7 +156929,8 @@
 		"health": 1,
 		"text": "<b>Grito de Guerra:</b> Conceda +2 de Ataque a um lacaio neste turno.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -156842,7 +157031,10 @@
 		],
 		"set": "Gilneas",
 		"cost": 1,
-		"text": "Conceda +1 de Ataque aos seus lacaios."
+		"text": "Conceda +1 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 48873,
@@ -163426,7 +163618,8 @@
 		"text": "<b>Combo:</b> Conceda +4 de Ataque a um lacaio aliado.",
 		"flavor": "Não é preciso ser louco para trabalhar aqui, mas ajuda.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -164815,6 +165008,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Conceda +1/+1 aos lacaios aliados ou +2/+2 se for um <b>Coelhinho</b>.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"relatedCardDbfIds": [
 			49586
 		]
@@ -164869,6 +165065,9 @@
 		"cost": 6,
 		"faction": "NEUTRAL",
 		"text": "Conceda +1/+1 aos seus outros lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -166327,6 +166526,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+4 e <b>Provocar</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -166563,6 +166765,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Destrua um lacaio aliado. Conceda +1/+1 aos seus lacaios.",
 		"flavor": "Chegaram a fazer um agrupamento risonho, mas não deu muita mídia.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -167096,7 +167301,8 @@
 		"text": "<b>Escolha Um</b> - Conceda +2/+4 e <b>Provocar</b> a um lacaio; ou Evoque dois Raptores 3/2.",
 		"flavor": "Para os loas de marca maior.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -170073,7 +170279,8 @@
 		"text": "<b>Grito de Guerra:</b> Adicione 2 Bananas à sua mão.",
 		"flavor": "Ex-presidente da República das Bananas.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -172825,6 +173032,9 @@
 		"set": "Boomsday",
 		"cost": 3,
 		"text": "Conceda +2/+2 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Nicola Saviori",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -174409,7 +174619,8 @@
 		"health": 2,
 		"text": "<b>Santuário</b>\nSeus outros lacaios têm <b>Furtividade</b>. <b>Último Suspiro:</b> Conceda +2 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jason Kang",
 		"referencedTags": [
@@ -175879,7 +176090,8 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +1/+2 e \"No final do seu turno, restaure toda a Vida deste lacaio\" a um lacaio.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -177856,7 +178068,8 @@
 		"cost": 4,
 		"text": "<b>Lançado ao Comprar</b> \nConceda +2/+2 aos seus lacaios.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -178283,7 +178496,8 @@
 		"health": 5,
 		"text": "Depois que seu herói atacar, conceda\n +2 de Ataque\n aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -179081,7 +179295,10 @@
 		"set": "Tb",
 		"cost": 1,
 		"spellSchool": "FIRE",
-		"text": "Conceda +2/+2 aos seus lacaios."
+		"text": "Conceda +2/+2 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 51531,
@@ -180489,7 +180706,8 @@
 		"text": "<b>Feitiço Duplo</b>\nConceda +1/+1 \naos seus lacaios.",
 		"flavor": "Talvez a bênção mais fófis da natureza.",
 		"mechanics": [
-			"TWINSPELL"
+			"TWINSPELL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steven Prescott",
 		"audio2": {
@@ -192275,7 +192493,8 @@
 		"text": "<b>Grito de Guerra:</b>\nConceda +1 de Ataque e <b>Rapidez</b> a um lacaio aliado.",
 		"mechanics": [
 			"BATTLECRY",
-			"EVILZUG"
+			"EVILZUG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
@@ -197325,6 +197544,9 @@
 		"set": "Troll",
 		"cost": 1,
 		"text": "Conceda +1/+1 \na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -199150,6 +199372,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Conceda +1/+1\na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -199180,6 +199405,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Conceda +2 de Ataque a um lacaio neste turno.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -200481,6 +200709,9 @@
 		"set": "Tb",
 		"cost": 1,
 		"text": "Conceda +1/+1 e <b>Roubar Vida</b> a um lacaio aliado.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -204256,6 +204487,7 @@
 		"text": "Conceda +4/+4, <b>Escudo Divino</b> e <b>Provocar</b> a um lacaio.",
 		"flavor": "Bênçãos não são exclusividade da faravó.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Arthur Gimaldinov",
@@ -205265,6 +205497,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "Conceda +2 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi"
 	},
 	{
@@ -210128,7 +210363,10 @@
 		"rarity": "Common",
 		"cost": 3,
 		"spellSchool": "NATURE",
-		"text": "Conceda +1/+1 aos seus lacaios."
+		"text": "Conceda +1/+1 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54129,
@@ -213876,6 +214114,9 @@
 		"set": "Dalaran",
 		"cost": 2,
 		"text": "Conceda +2/+2 a um lacaio aliado. Evoque duas cópias dele.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -216253,7 +216494,10 @@
 		"cost": 7,
 		"attack": 3,
 		"health": 3,
-		"text": "<b>Provocar</b>, <b>Enfurecer:</b> Conceda +2/+2 aos seus outros lacaios."
+		"text": "<b>Provocar</b>, <b>Enfurecer:</b> Conceda +2/+2 aos seus outros lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 54518,
@@ -219166,6 +219410,9 @@
 		"set": "Dalaran",
 		"cost": 1,
 		"text": "Conceda +2/+2 a um lacaio aliado nesta sessão.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -220082,6 +220329,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 e <b>Provocar</b> aos seus lacaios.",
 		"flavor": "E o melhor: totalmente livre de impostos.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"referencedTags": [
 			"TAUNT"
@@ -221797,6 +222047,9 @@
 		"cost": 1,
 		"text": "<b>Tarefa:</b> Evoque 5 lacaios. <b>Recompensa:</b> Conceda +1/+1 aos seus lacaios.",
 		"flavor": "\"Pelos poderes a mim concedidos, eu te nomeio cadete da Liga dos Exploradores! PRÓXIMO!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -222067,7 +222320,8 @@
 		"text": "Conceda +1/+1 aos seus lacaios. <b>Sobrecarga:</b> (1)",
 		"flavor": "Com quantos dragões se destrói um balão de ar quente? Um, dois, três, CRAU!",
 		"mechanics": [
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros"
 	},
@@ -223542,6 +223796,7 @@
 		"text": "Conceda +1/+2 a um lacaio. Se você tiver um Dragão na mão, conceda também <b>Escudo Divino</b>.",
 		"flavor": "Depois de Uldum, TODO MUNDO aprendeu sopro de areia.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Anton Zemskov",
@@ -223722,6 +223977,7 @@
 		"text": "Conceda +1 de Ataque a um lacaio. <b>Invoque</b> Galakrond.",
 		"flavor": "\"Abram em Galakrond, capítulo 3, versículo 12. 'GRRRR! ROAR! GRAAAUR!'. Vamos refletir sobre essas sábias palavras.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Andrew Hou",
@@ -224070,7 +224326,8 @@
 		"health": 5,
 		"text": "<b>Grito de Guerra:</b> \nConceda +4/+4 e <b>Provocar</b> a um lacaio aliado.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -225135,6 +225392,7 @@
 		"text": "<b>Invoque</b> Galakrond. Conceda +1 de Ataque aos seus lacaios.",
 		"flavor": "\"Você tem o direito de sacrificar um aliado. Se não tiver um aliado, será sacrificado um em seu nome.\"",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GALAKROND"
 		],
 		"artist": "Dave Allsop"
@@ -230377,7 +230635,8 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +2 de Ataque a um lacaio. <b>Combo:</b> +4 de Ataque em vez de +2.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -239954,6 +240213,9 @@
 		"cost": 3,
 		"text": "Conceda +2/+2 a um lacaio. Se for um Totem, evoque uma cópia dele.",
 		"flavor": "\"Depois de muito refletir, decidi que seu tabuleiro precisa de mais de MIM.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Daria Tuzova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -241773,6 +242035,7 @@
 		"text": "Conceda +1/+1 e \"<b>Último Suspiro:</b> Adicione\num feitiço 'Incunábulo da Sabedoria' à sua mão\"\na um lacaio.",
 		"flavor": "A melhor sabedoria é passada adiante.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"artist": "Adam Byrne",
@@ -242110,6 +242373,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +1/+2 a um lacaio. Evoque uma cópia dele.",
 		"flavor": "É assim que os arakkoas fazem amigos.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Evgeniy Dlinnov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -242454,6 +242720,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+3 e <b>Roubar Vida</b> a um lacaio.",
 		"flavor": "Considerada o auge absoluto da existência. Mais Roubar Vida.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -243215,6 +243484,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +1/+3 e <b>Provocar</b> a um lacaio. Custa (0) se você tiver pelo menos 7 Cristais de Mana.",
 		"flavor": "\"O mais importante, meu filho, é proteger seus esporos! Isso é o que rogo!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -246690,7 +246962,10 @@
 		"set": "Uldum",
 		"cost": 2,
 		"faction": "NEUTRAL",
-		"text": "Conceda +1/+1 aos seus lacaios."
+		"text": "Conceda +1/+1 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 57104,
@@ -258833,6 +259108,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+1\na um lacaio.\nCompre um card.",
 		"flavor": "Quando se depara com a Mão de Gul'dan, a coisa vira um APERTO.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -261021,6 +261299,9 @@
 		"cost": 1,
 		"text": "Conceda +2/+2 e\n<b>+2 de Dano Mágico</b>\na um lacaio.",
 		"flavor": "Reno diz que o chapéu está cheio de poder, mas reclama que ele não \"sai da aba\".",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -262236,6 +262517,9 @@
 		"set": "Dragons",
 		"cost": 0,
 		"text": "Conceda +2/+2 aos seus outros lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jakub Kasper",
 		"hideStats": true
 	},
@@ -267427,6 +267711,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Conceda +10 de Ataque a um lacaio aliado até o turno seguinte.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -269981,6 +270268,9 @@
 		"set": "Uldum",
 		"cost": 2,
 		"text": "Remova um lacaio aliado do seu deck de Aventura. Conceda +2/+2 aos lacaios adjacentes.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -270122,7 +270412,8 @@
 		"health": 4,
 		"text": "<b>Último Suspiro:</b>\nConceda +2/+2 aos seus lacaios.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 96772,
 		"premium": true,
@@ -274939,7 +275230,8 @@
 		"set": "Yod",
 		"text": "Conceda +1/+1 aos seus lacaios <i>(onde quer que estejam.)</i>",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "SARIYA"
 	},
@@ -275130,7 +275422,8 @@
 		"text": "<b>Passivo:</b> Depois que um Dragão aliado morrer, conceda +1/+1 a todos os lacaios.",
 		"mechanics": [
 			"HIDE_STATS",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -290443,6 +290736,9 @@
 		"cost": 2,
 		"text": "Conceda +2/+2 a um lacaio. Restaure toda a Vida dele no fim deste turno.",
 		"flavor": "Alguns vieram para cá por causa do nível acadêmico de excelência. Outros vieram pelo self-service.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -290653,6 +290949,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +8/+8 a um lacaio. Ele não pode atacar heróis neste turno.",
 		"flavor": "Um paladino luta com honra! Não vai direto na cara... neste turno!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -292990,6 +293289,9 @@
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio. Evoque um Filhote 1/1. Adicione um Filhote à sua mão.",
 		"flavor": "Alguns cards se baseiam na força bruta; outros tiram sua força do amor.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ivan Fomin",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -300996,6 +301298,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+6 a um lacaio.",
 		"flavor": "Infunde, entusiasma, apraz!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -304575,7 +304880,10 @@
 		],
 		"set": "Black_temple",
 		"cost": 1,
-		"text": "Destrua um Cogumelo\nChapéu-Opalino para conceder +1/+1 aos seus lacaios e compre um card."
+		"text": "Destrua um Cogumelo\nChapéu-Opalino para conceder +1/+1 aos seus lacaios e compre um card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60244,
@@ -308974,6 +309282,9 @@
 		],
 		"set": "Battlegrounds",
 		"text": "Remova um lacaio aliado. Conceda +1/+1 aos lacaios adjacentes.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -310533,7 +310844,10 @@
 		],
 		"set": "Yod",
 		"cost": 0,
-		"text": "Conceda +2/+2 aos seus lacaios."
+		"text": "Conceda +2/+2 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 60549,
@@ -310859,7 +311173,8 @@
 		"health": 2,
 		"text": "<b>Grito de Guerra:</b>\nConceda +1/+2 a um lacaio aliado.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -321355,7 +321670,8 @@
 		"cost": 1,
 		"text": "Conceda +1/+1 aos seus lacaios <i>(onde quer que estejam.)</i>",
 		"mechanics": [
-			"AI_MUST_PLAY"
+			"AI_MUST_PLAY",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -322197,7 +322513,8 @@
 		"mechanics": [
 			"AURA",
 			"HIDE_STATS",
-			"UNTOUCHABLE"
+			"UNTOUCHABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "MAR Studio",
 		"hideStats": true,
@@ -322278,7 +322595,8 @@
 		"set": "Battlegrounds",
 		"text": "<b>Início do Combate:</b> Conceda +2 de Ataque\na TODOS os lacaios permanentemente.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -325274,7 +325592,8 @@
 		"text": "<b>Grito de Guerra:</b>\nAdicione 2 Bananas à mão de cada jogador.",
 		"flavor": "O sonho dele é se tornar presidente de uma República das Bananas.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jim Nelson",
 		"relatedCardDbfIds": [
@@ -325317,6 +325636,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "Conceda +1/+1\na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -326272,6 +326594,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Descarte seu card de menor Custo. Conceda +1/+1 aos seus lacaios.",
 		"flavor": "Quando os Antigos sussurram, outros gritam.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "E. Li & K. Turovec",
 		"audio2": {
 			"BASIC_play": {
@@ -328253,7 +328578,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 aos lacaios adjacentes.",
 		"flavor": "Criado pra assustar, nascido pra menear.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -329896,7 +330222,8 @@
 		"text": "Conceda +2 de Ataque a um lacaio. <b>Corromper:</b> Conceda à sua arma também.",
 		"flavor": "Colocar leite gelado no tanque de combustível do seu veículo NÃO gera nitropropulsão, mas é um ótimo acompanhamento pros biscoitos da vitória.",
 		"mechanics": [
-			"CORRUPT"
+			"CORRUPT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
@@ -330236,7 +330563,8 @@
 		"flavor": "Passou como uma brisa.",
 		"mechanics": [
 			"BATTLECRY",
-			"OVERLOAD"
+			"OVERLOAD",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
@@ -330381,6 +330709,9 @@
 		"spellSchool": "NATURE",
 		"text": "Evoque dois Arvorosos 2/2. Conceda +2/+1 aos seus lacaios.",
 		"flavor": "Se você não consegue correr mais que uma árvore, você realmente não deveria estar aqui.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -337101,7 +337432,8 @@
 		"text": "<b>Frenesi:</b> Conceda +2/+2 aos seus outros lacaios.",
 		"flavor": "\"Quem sabe um dia você chega em Geringontzan, moleque.\"",
 		"mechanics": [
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"battlegroundsPremiumDbfId": 71533,
@@ -337209,7 +337541,8 @@
 		"text": "Não pode atacar. Sempre que seu oponente lançar um feitiço, conceda +1/+1 aos seus lacaios.",
 		"flavor": "Toda Conversa dos Sertões é gravada em milhares de pergaminhos e guardada sob esta torre... para a sua segurança.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -339441,6 +339774,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +3/+5 a um lacaio. Custa (1) a menos para cada feitiço na sua mão.",
 		"flavor": "Nada como um café da manhã reforçado.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Konstantin Turovec",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -341573,6 +341909,9 @@
 		"cost": 4,
 		"text": "Conceda +1/+3 aos seus lacaios.",
 		"flavor": "Dia 4: Acho que estão começando a suspeitar.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros"
 	},
 	{
@@ -342588,6 +342927,9 @@
 		"cost": 3,
 		"text": "Conceda +1/+1 aos seus lacaios. Conceda mais +1/+1 aos seus Murlocs.",
 		"flavor": "Mais tranquilo que um baixinho bom de bola.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon"
 	},
 	{
@@ -343806,6 +344148,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 a um lacaio. Se ele tiver <b>Provocar</b>, adicione uma cópia dele à sua mão.",
 		"flavor": "\"Eu sei... eu vou no dermatologista esta semana.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Peter Stapleton",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -351320,6 +351665,9 @@
 		"rarity": "Rare",
 		"cost": 0,
 		"text": "Conceda +1/+1 a um lacaio e \"<b>Último Suspiro:</b> Adicione um Chapéu de Explorador à sua mão\".",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -354225,7 +354573,8 @@
 		"cost": 0,
 		"text": "<b>Grito de Guerra:</b>\nConceda +1/+1 aos seus outros lacaios.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Akkapoj T.",
 		"hideStats": true
@@ -355392,6 +355741,7 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +1/+1 e \"<b>Último Suspiro:</b> Adicione\num feitiço 'Incunábulo da Sabedoria' à sua mão\"\na um lacaio.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GENERATES_SPELL"
 		],
 		"otherTags": [
@@ -360649,7 +360999,8 @@
 		"text": "<b>Escolha Um</b> - Conceda +1 de Ataque aos seus lacaios; ou Evoque um Arvoroso 2/2.",
 		"flavor": "Também conhecido como \"Introdução ao Reflorestamento\".",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jun Yan",
 		"otherTags": [
@@ -362058,6 +362409,9 @@
 		"cost": 4,
 		"text": "Conceda +4/+2 e <b>Rapidez</b> a um lacaio. Quando ele morrer, evoque um Kodo.",
 		"flavor": "Quem diria que um kodo podia ter rapidez!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -363703,6 +364057,9 @@
 		"cost": 7,
 		"text": "Conceda +4/+7 e <b>Provocar</b> a um lacaio. Quando ele morrer, evoque um Elekk.",
 		"flavor": "Elekk Rosa está na moda!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "James Ryman",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -366453,6 +366810,9 @@
 		"cost": 2,
 		"text": "Conceda +1/+1 e <b>Escudo Divino</b> a um lacaio. Quando ele morrer, evoque um Cavalo de Guerra.",
 		"flavor": "O cavaleiro cai, mas o cavalo continua.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
 			"TARGETS_MINION",
@@ -372911,7 +373271,8 @@
 		"flavor": "1% do tempo montando guarda, 99% dando informações.",
 		"mechanics": [
 			"BATTLECRY",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -381560,6 +381921,9 @@
 		"cost": 3,
 		"text": "Conceda +1/+1 a um lacaio. Quando ele morrer, evoque um Corcel Medonho.",
 		"flavor": "Essa evocação é uma verdadeira mina: não importa quantos morram, nunca termina…",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Gimaldinov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -382301,6 +382665,9 @@
 		"cost": 3,
 		"text": "Conceda +2/+2 e <b>Imune</b> a um lacaio enquanto ataca. Quando ele morrer, evoque um Carneiro.",
 		"flavor": "O carneiro de Tavish sempre aparece nos lugares mais inesperados.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -383718,6 +384085,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Conceda +2/+2\na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -384064,7 +384434,8 @@
 		"cost": 0,
 		"text": "Conceda +2 de Ataque a um lacaio, então dobre o Ataque dele.",
 		"mechanics": [
-			"IS_DARKMOON_PRIZE"
+			"IS_DARKMOON_PRIZE",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_MINION"
@@ -386396,6 +386767,9 @@
 		"cost": 1,
 		"spellSchool": "NATURE",
 		"text": "Conceda +1 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Junru Zhuo & Zhefei Hou"
 	},
 	{
@@ -386614,6 +386988,9 @@
 		"set": "Darkmoon_faire",
 		"faction": "NEUTRAL",
 		"text": "Conceda +3 de Ataque a um lacaio aliado.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -386632,6 +387009,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Destrua um lacaio aliado. Conceda +1/+1 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -388328,7 +388708,8 @@
 		"text": "<b>Trocável</b>. Conceda +2/+3 a um lacaio. Depois que <b>Trocar</b> este card, conceda <b>Rapidez</b> a um lacaio aliado.",
 		"flavor": "Exclusivo para os cães preferidos de Edwin.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -390232,7 +390613,8 @@
 		"text": "<b>Passivo</b>\nSempre que um lacaio aliado morrer, conceda +1 de Ataque aos lacaios adjacentes.",
 		"mechanics": [
 			"DUNGEON_PASSIVE_BUFF",
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -391508,6 +391890,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 a um lacaio aliado. Evoque duas cópias dele.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -394586,6 +394971,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Conceda +1/+1 e <b>Roubar Vida</b> aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"LIFESTEAL"
 		]
@@ -394904,7 +395292,8 @@
 		"text": "No final do turno,\nconceda +1/+1 a um\nlacaio aliado. Repita 0 vezes.\n<i>(Aprimora a cada turno!)</i>",
 		"mechanics": [
 			"END_OF_TURN_TRIGGER",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 1
@@ -394975,6 +395364,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Conceda +1/+1 e <b>Provocar</b> aos seus lacaios. Aprimore este card e coloque-o no seu deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -394996,6 +395388,9 @@
 		"set": "Tb",
 		"cost": 3,
 		"text": "Conceda +2/+2 e <b>Provocar</b> aos seus lacaios. Aprimore este card e coloque-o no seu deck.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"referencedTags": [
 			"TAUNT"
 		],
@@ -395017,6 +395412,7 @@
 		"cost": 3,
 		"text": "Conceda +4/+4, <b>Provocar</b> e <b>Escudo Divino</b> aos seus lacaios.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"referencedTags": [
@@ -396481,6 +396877,9 @@
 		"set": "Stormwind",
 		"cost": 1,
 		"text": "Conceda +2 de Ataque e <b>Furtividade</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kagi",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -398952,6 +399351,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 2,
 		"text": "Conceda +2/+2\na um lacaio.\nCompre um card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -425551,6 +425953,9 @@
 		"set": "Darkmoon_faire",
 		"cost": 1,
 		"text": "<i>Agora você pode enfrentar o Rei Macaco!</i>\nConceda +1/+1 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -427536,7 +427941,8 @@
 		"cost": 0,
 		"text": "<b>Grito de Guerra:</b>\nConceda +2/+2 aos seus outros lacaios.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -427554,7 +427960,8 @@
 		"cost": 0,
 		"text": "<b>Grito de Guerra:</b>\nConceda +4/+4 aos seus outros lacaios.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -429471,6 +429878,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +3 de Ataque aos seus lacaios neste turno.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -430281,6 +430691,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +3 de Ataque a um lacaio.",
 		"flavor": "\"Tipo, vai ser uma BÊNÇÃO você PODER sumir da minha frente.\" - Sá Poboi, com um bônus aplicado recentemente.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
 			70,
@@ -430425,6 +430838,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +4/+4 a um lacaio. <i>(+4 de Ataque/+4 de Vida)</i>",
 		"flavor": "Levando em consideração o grande número de reis assassinados ultimamente, tem certeza que você quer esse bônus?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"counterpartCards": [
 			943,
@@ -430621,6 +431037,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +2 de Ataque e <b>Investida</b> a um lacaio aliado.",
 		"flavor": "\"Galera! Galera! Mais devagar!\" — Algum tipo de lacaio não-guerreiro.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			344,
@@ -433326,7 +433745,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 a um lacaio aliado.",
 		"flavor": "Eles sempre têm um frasquinho do Energético Nascente do Sol™ à mão!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Doug Alexander",
 		"counterpartCards": [
@@ -437416,6 +437836,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +4/+4 a um lacaio. <i>(+4 de Ataque/+4 de Vida)</i>",
 		"flavor": "Levando em consideração o grande número de reis assassinados ultimamente, tem certeza que você quer esse bônus?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -438731,6 +439154,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+6 a um lacaio.",
 		"flavor": "Infunde, entusiasma, apraz!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			60067,
@@ -439394,7 +439820,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +1/+1 aos seus lacaios; ou Evoque uma Pantera 3/2.",
 		"flavor": "Nunca olhe uma pantera nos olhos. Ou é \"Sempre olhe uma pantera nos olhos\"? Bom, é um desses dois.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -439637,7 +440064,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +2/+2 aos seus outros lacaios; ou Evoque dois Arvorosos 2/2 com <b>Provocar</b>.",
 		"flavor": "Sim ele é um semideus. Não, ele não precisa usar uma camisa.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"availableAsSignature": true,
@@ -440716,7 +441144,8 @@
 		"text": "Conceda +2 de Ataque a um lacaio. <b>Combo:</b> +4 de Ataque em vez de +2.",
 		"flavor": "\"Meu sangue é frio, vem ver!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -442456,7 +442885,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +2 de Ataque a um lacaio neste turno.",
 		"flavor": "ME ADICIONE AO SEU DECK, VERME!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -443022,7 +443452,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +2 de Ataque a um lacaio neste turno.",
 		"flavor": "Guardiões do Minério de Ferro Negro. Talvez seja o minério mais irritante de todos, considerando aonde você precisa ir para forjá-lo.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -443249,7 +443680,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 e <b>Provocar</b> aos lacaios adjacentes.",
 		"flavor": "Ninguém iria imaginar que Argus precisa de tanta defesa. Mas precisa.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -447740,7 +448172,8 @@
 		"text": "Conceda +2 de Ataque a um lacaio. <b>Combo:</b> +4 de Ataque em vez de +2.",
 		"flavor": "\"Meu sangue é frio, vem ver!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -448195,7 +448628,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +2 de Ataque a um lacaio neste turno.",
 		"flavor": "ME ADICIONE AO SEU DECK, VERME!",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
@@ -449794,7 +450228,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +2 de Ataque a um lacaio neste turno.",
 		"flavor": "Guardiões do Minério de Ferro Negro. Talvez seja o minério mais irritante de todos, considerando aonde você precisa ir para forjá-lo.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Scott Hampton",
 		"counterpartCards": [
@@ -450692,7 +451127,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 e <b>Provocar</b> aos lacaios adjacentes.",
 		"flavor": "Ninguém iria imaginar que Argus precisa de tanta defesa. Mas precisa.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -451756,7 +452192,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +4 de Ataque a um lacaio; ou +4 de Vida e <b>Provocar</b>.",
 		"flavor": "Os druidas chamam de \"Marca da Natureza\". Todos os outros chamam de \"precisa de um banho\".",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Clint Langley",
 		"counterpartCards": [
@@ -451829,7 +452266,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +1/+1 aos seus lacaios; ou Evoque uma Pantera 3/2.",
 		"flavor": "Nunca olhe uma pantera nos olhos. Ou é \"Sempre olhe uma pantera nos olhos\"? Bom, é um desses dois.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Steve Tappin",
 		"counterpartCards": [
@@ -453602,6 +454040,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +4/+4 a um lacaio aliado até o final do turno. Depois, ele morre. Uma morte horrível.",
 		"flavor": "Não conseguimos nem descrever a morte dele, de tão horrível. É BIZARRO de ruim! Talvez ainda pior. Não faça isso.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -457727,7 +458168,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +2/+2 aos seus outros lacaios; ou Evoque dois Arvorosos 2/2 com <b>Provocar</b>.",
 		"flavor": "Sim ele é um semideus. Não, ele não precisa usar uma camisa.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
@@ -461283,7 +461725,8 @@
 		"cost": 0,
 		"text": "<b>Segredo:</b> Quando seu turno começar, conceda +1/+1 aos seus lacaios.",
 		"mechanics": [
-			"SECRET"
+			"SECRET",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"SECRET"
@@ -463164,7 +463607,8 @@
 		"health": 8,
 		"text": "Depois que uma <b>Gema Sangrenta</b> for jogada neste lacaio, conceda +2 de Ataque aos seus outros lacaios até o turno seguinte.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 70189,
 		"referencedTags": [
@@ -463215,7 +463659,8 @@
 		"health": 16,
 		"text": "Depois que uma <b>Gema Sangrenta</b> for jogada neste lacaio, conceda +4 de Ataque aos seus outros lacaios até o turno seguinte.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 70188,
 		"premium": true,
@@ -464085,7 +464530,8 @@
 		"text": "Sempre que este lacaio receber dano, conceda +1 de Ataque aos seus lacaios.",
 		"flavor": "Nunca doou sangue e não planeja fazer isso jamais.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"audio2": {
@@ -464936,6 +465382,9 @@
 		"cost": 3,
 		"text": "Conceda +2/+2 a um lacaio, então conceda +1/+1 às suas Feras.",
 		"flavor": "Em cada um de nós bate um coração selvagem. Menos nos Renegados, claro.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Paul Mafayon",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -465174,6 +465623,7 @@
 		"text": "Conceda +2/+1 e <b>Escudo Divino</b> a um lacaio. Ele recebe <b>Roubar Vida</b> até o final do turno.",
 		"flavor": "Você! Não vai! Passar!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Ursula Dorada",
@@ -467596,6 +468046,9 @@
 		"set": "Vanilla",
 		"cost": 0,
 		"text": "Conceda +5/+5 a um lacaio. No início do seu próximo turno, destrua-o.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -475730,7 +476183,8 @@
 		"cost": 2,
 		"text": "Conceda +1 de Ataque aos seus Demônios. <b>Combo:</b> Conceda +1 de Ataque a todos os seus lacaios.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -486132,6 +486586,9 @@
 		"cost": 2,
 		"text": "Conceda +1/+2 e <b>+1 de Dano Mágico</b> a um lacaio. Quando ele morrer, evoque um Raptor Espiritual.",
 		"flavor": "Bru'kan disse que o espírito dele sempre estaria conosco. Ele só se esqueceu de dizer que o ráptor viria junto.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -486631,7 +487088,8 @@
 		"text": "<b>Trocável</b>. Conceda +2/+1 e <b>Rapidez</b>\na um lacaio.",
 		"flavor": "Um tapinha não dói.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"otherTags": [
@@ -486724,7 +487182,8 @@
 		"text": "<b>Trocável</b>. Conceda +1/+1 a um lacaio. Repita para cada\nlacaio inimigo.",
 		"flavor": "Agora resta achar o Anel da Sabedoria e o Anel do Poder.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
@@ -491172,6 +491631,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Conceda +1/+1\naos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "MAR Studio"
 	},
 	{
@@ -491297,7 +491759,10 @@
 		"set": "Vanilla",
 		"cost": 9,
 		"faction": "NEUTRAL",
-		"text": "Conceda +2/+2 aos seus outros lacaios."
+		"text": "Conceda +2/+2 aos seus outros lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 71507,
@@ -491827,7 +492292,8 @@
 		"text": "No início do seu turno,\nconceda +2 de Ataque aos seus lacaios. <b>Último Suspiro:</b> Avance a luta.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -492283,6 +492749,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 a um lacaio. Se for um Elemental, adicione um Elemental aleatório à sua mão.",
 		"flavor": "Talvez sim, talvez não.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Alex Horley Orlandelli",
 		"counterpartCards": [
 			47152,
@@ -506594,6 +507063,9 @@
 		"cost": 1,
 		"text": "Conceda +1/+2 a um lacaio. Se você jogar uma Naga enquanto tiver este card na mão, adicione uma Peruca de Serpente à sua mão.",
 		"flavor": "Diz a lenda que todos os que olham nos olhos dela são transformados em pelúcia.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -507709,7 +508181,8 @@
 		"text": "<b>Frenesi:</b> Conceda +2/+2 aos seus outros lacaios.\n<b>Último Suspiro:</b> \n<b>Adormeça</b> por 2 turnos.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"FRENZY"
+			"FRENZY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"DORMANT"
@@ -520339,6 +520812,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Conceda +2/+2 a um lacaio até o final do turno.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -520480,6 +520956,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Conceda +4/+4 a um lacaio até o final do turno.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -521039,6 +521518,9 @@
 		"set": "The_barrens",
 		"cost": 2,
 		"text": "Conceda +1/+1 e <b>Provocar</b> a um lacaio aliado.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -522534,6 +523016,7 @@
 		"text": "Conceda +4/+4 e <b>Escudo Divino</b> a um lacaio. Custa (1) a menos para cada mana gasto em feitiços Sagrados nesta partida.",
 		"flavor": "Quem planta colhe.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Grace Liu",
@@ -539512,7 +539995,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -539770,7 +540254,8 @@
 		"health": 9,
 		"text": "<b>Grito de Guerra:</b> Conceda +2/+2 e <b>Roubar Vida</b> aos seus lacaios.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"LIFESTEAL"
@@ -543490,7 +543975,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Conceda +1 de Ataque aos seus lacaios."
+		"text": "Conceda +1 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74808,
@@ -543555,7 +544043,10 @@
 		],
 		"set": "The_barrens",
 		"cost": 2,
-		"text": "Conceda +1 de Ataque aos seus lacaios."
+		"text": "Conceda +1 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 74812,
@@ -550054,7 +550545,8 @@
 		"text": "<b>Grito de Guerra:</b> Se você lançar um feitiço de Natureza enquanto tiver este card na mão, conceda +1/+1 aos seus outros lacaios.",
 		"flavor": "A madre das plantas em madrepérola.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov",
 		"audio2": {
@@ -555757,7 +556249,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"DEATHRATTLE",
-			"TAUNT"
+			"TAUNT",
+			"GIVES_MINION_ATTACK"
 		],
 		"audio2": {
 			"BASIC_attack": {
@@ -557032,6 +557525,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Conceda +4/+4 e <b>Provocar</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -557667,6 +558163,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 a um lacaio aliado. Evoque duas cópias dele.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -582320,6 +582819,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+3 e <b>Roubar Vida</b> a um lacaio.",
 		"flavor": "Considerada o auge absoluto da existência. Mais Roubar Vida.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"counterpartCards": [
 			56623,
@@ -592117,7 +592619,8 @@
 		"text": "Sempre que um lacaio aliado com <b>Provocar</b> for atacado, conceda +1/+1 aos seus lacaios permanentemente.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77545,
 		"referencedTags": [
@@ -593004,7 +593507,8 @@
 		"text": "Sempre que um lacaio aliado com <b>Provocar</b> for atacado, conceda +2/+2 aos seus lacaios permanentemente.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77502,
 		"premium": true,
@@ -593268,6 +593772,9 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +3 de Ataque aos seus lacaios neste turno.",
 		"flavor": "blaarghghLLGHRHARAAHAHHH!!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"counterpartCards": [
 			1171,
@@ -601251,7 +601758,8 @@
 		"text": "Depois que você evocar\num lacaio do seu Grau, conceda +1/+1 aos seus lacaios.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 77858,
 		"audio2": {
@@ -601290,7 +601798,8 @@
 		"text": "Depois que você evocar\num lacaio do seu Grau, conceda +2/+2 aos seus lacaios.",
 		"mechanics": [
 			"BACON_BUDDY",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 77857,
 		"premium": true,
@@ -606791,7 +607300,8 @@
 		"text": "Dispare 5 raios em lacaios aleatórios. Eles concedem +2/+2 a lacaios aliados e causam $2 de dano a lacaios inimigos.",
 		"flavor": "Só os deuses podem pagar.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -612434,6 +612944,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +1/+1 e <b>Elusivo</b> aos seus lacaios.",
 		"flavor": "Usar um feitiço para responder à magia, isso não é hipocrisia?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -614526,6 +615039,9 @@
 		"health": 3,
 		"text": "Conceda +2 de Ataque a um lacaio aliado. Se for uma Fera, conceda-lhe <b>Rapidez</b>.",
 		"flavor": "Finge de morto! Ah...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -621230,6 +621746,9 @@
 		"health": 2,
 		"text": "Conceda +1/+1 a\num lacaio aliado. Repita para cada Diabrete que você controlar.",
 		"flavor": "Que tipo de biblioteca de ampolas têm 0 ampolas!?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -630103,6 +630622,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+3 e \"<b>Elusivo</b> no turno do seu oponente\" a um lacaio aliado.",
 		"flavor": "\"Você jura conceder o bônus, todo o bônus e nada mais que o bônus, em nome de Kyrestia?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -639976,6 +640498,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "Sempre que um Pirata aliado atacar, conceda +2/+1 a todos os lacaios aliados.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -650263,7 +650788,8 @@
 		"text": "Conceda +1 de Ataque aos seus lacaios. Gaste 5 <b>Cadáveres</b> para, em vez disso, conceder +3.",
 		"flavor": "Eles só estão ali parados... ASSUSTADORES!",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -651536,7 +652062,8 @@
 		"text": "<b>Feitiçaria:</b> Conceda +2 de Ataque a um lacaio até o turno seguinte.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 80757,
 		"audio2": {
@@ -652661,7 +653188,8 @@
 		"text": "<b>Feitiçaria:</b> Conceda +4 de Ataque a um lacaio até o turno seguinte.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 80738,
 		"premium": true,
@@ -664131,6 +664659,7 @@
 		"cost": 2,
 		"text": "Conceda a um lacaio +1/+1 e <b>Rapidez</b>, <b>Venenoso</b>, <b>Provocar</b>, <b>Fúria dos Ventos</b>, <b>Escudo Divino</b> ou <b>Furtividade</b> <i>(aleatoriamente)</i>.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -665332,6 +665861,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Conceda +3/+3 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -668608,6 +669140,9 @@
 		"health": 3,
 		"text": "Conceda +2/+1 a um lacaio e compre um card.",
 		"flavor": "Alguns \"confusos\" foram pegos tentando espiar.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -687125,6 +687660,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "Conceda +2 de Ataque a um lacaio até o turno seguinte.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsPremiumDbfId": 83919,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -687145,6 +687683,9 @@
 		"spellSchool": "SPELLCRAFT",
 		"techLevel": 1,
 		"text": "Conceda +4 de Ataque a um lacaio até o turno seguinte.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"battlegroundsNormalDbfId": 83914,
 		"otherTags": [
 			"TARGETS_MINION"
@@ -697219,6 +697760,9 @@
 		"spellSchool": "FIRE",
 		"text": "Conceda +1/+1 a um lacaio. Repita para cada personagem aliado ferido.",
 		"flavor": "Aplique calor à área ferida.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Luca Zontini",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -699854,6 +700398,7 @@
 		"text": "Conceda +3 de Ataque a um lacaio aliado. Conceda +2 de Ataque ao seu herói neste turno.",
 		"flavor": "Por kwell... kel... por quel... por... Pela cidade!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_HERO_ATTACK"
 		],
 		"artist": "Caroline Gariba",
@@ -700008,7 +700553,8 @@
 		"text": "Depois que seu herói atacar, conceda +1/+1 aos seus lacaios <i>(onde quer que estejam.)</i>",
 		"flavor": "Ei, me dá um minutinho. Eu preciso carregar minha... esperança.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -701162,6 +701708,7 @@
 		"flavor": "Vamos coagular, não odiar!",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -708972,6 +709519,9 @@
 		"cost": 2,
 		"text": "Conceda +2/+2 e\n<b>+2 de Dano Mágico</b>\na um lacaio.",
 		"flavor": "Reno diz que o chapéu está cheio de poder, mas reclama que ele não \"sai da aba\".",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -712130,7 +712680,10 @@
 		],
 		"set": "Tb",
 		"cost": 2,
-		"text": "Dispare seus Canhões! Conceda +1 de Ataque aos seus lacaios."
+		"text": "Dispare seus Canhões! Conceda +1 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 85348,
@@ -720597,7 +721150,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda aos seus outros lacaios \"<b>Último Suspiro:</b> Conceda +1/+1 aos seus lacaios\".",
 		"flavor": "No verão: Calorguelra. Mecanizado: Mecaguelra. Os outros: Nãoguelra.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"referencedTags": [
@@ -722208,6 +722762,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +1/+1 a um lacaio aliado, depois receba Armadura equivalente ao Ataque dele.",
 		"flavor": "Você pode fazer Escamas Terrosas em própria casa. Passo 1: Role pelo chão sujo. Passo 2: Mágica.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mike Azevedo",
 		"counterpartCards": [
 			41081,
@@ -783425,6 +783982,7 @@
 		"health": 4,
 		"text": "<b>Escolha Um - </b>Conceda +1/+2 aos seus lacaios; ou Receba 12 de Armadura; ou <b>Descubra</b> um feitiço de Sombra.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_ARMOR",
 			"GENERATES_SPELL",
 			"GENERATES_SHADOW_SPELL"
@@ -785405,6 +785963,9 @@
 		"attack": 1,
 		"health": 1,
 		"text": "Jogue como lacaio ou Conceda +1/+1 a um lacaio. <i>\"Isso é comida? Não, é o meu bichinho de estimação.\"</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -805488,7 +806049,8 @@
 		"faction": "NEUTRAL",
 		"text": "<b>Início do Combate:</b> Conceda +12/+12 aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -808899,7 +809461,8 @@
 		"cost": 2,
 		"text": "Conceda +3/+3 a um lacaio aliado. Ele morre no final do seu turno.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -808925,6 +809488,9 @@
 		"attack": 4,
 		"health": 6,
 		"text": "Sempre que um lacaio <b>Lendário</b> aliado atacar, conceda +2/+1 a todos os lacaios aliados.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"audio2": {
 			"BASIC_attack": {
 				"Attack": {
@@ -817964,6 +818530,9 @@
 		"cost": 1,
 		"text": "Conceda +1/+2 a um lacaio. Se você jogar uma Naga enquanto tiver este card na mão, adicione uma Peruca de Serpente à sua mão.",
 		"flavor": "Diz a lenda que todos os que olham nos olhos dela são transformados em pelúcia.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"counterpartCards": [
 			72487,
@@ -826095,7 +826664,8 @@
 		"text": "<b>Escolha Um -</b> Evoque cinco Arvorosos 2/2; ou Conceda +2/+4 e <b>Provocar</b> aos seus lacaios.",
 		"flavor": "Na verdade, está mais para um pentágono de tambores.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "BOSi Studio",
 		"otherTags": [
@@ -841305,7 +841875,8 @@
 		"health": 9,
 		"text": "Depois que um lacaio aliado <b>Renascer</b>, conceda +1/+3 aos seus lacaios permanentemente.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 95277,
 		"referencedTags": [
@@ -841357,7 +841928,8 @@
 		"health": 18,
 		"text": "Depois que um lacaio aliado <b>Renascer</b>, conceda +2/+6 aos seus lacaios permanentemente.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 95276,
 		"premium": true,
@@ -844018,7 +844590,8 @@
 		"text": "No final do seu turno, conceda +1/+1 aos seus lacaios para cada tipo diferente de lacaio aliado.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"hideStats": true
 	},
@@ -844115,7 +844688,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1 de Ataque a um lacaio aliado.",
 		"flavor": "Esta é a minha Lâmina Rúnica. Há muitas iguaizinhas, mas esta aqui é minha.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"counterpartCards": [
@@ -845044,7 +845618,8 @@
 		"text": "<b>Grito de Guerra:</b> \nConceda +4/+4 e <b>Provocar</b> a um lacaio aliado.",
 		"flavor": "Sempre é chamada para tomar as rédeas da situação.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"counterpartCards": [
@@ -845568,6 +846143,9 @@
 		"spellSchool": "FROST",
 		"text": "Conceda +3/+3 a um lacaio e <b>Congele-o</b>.",
 		"flavor": "Vamos descongelar você quando acharmos a cura!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "A. J. Nazzaro",
 		"counterpartCards": [
 			42676,
@@ -846625,7 +847203,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 a um lacaio aliado.",
 		"flavor": "É difícil um Clérigo do Sol Partido ficar decadente.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"counterpartCards": [
@@ -858672,7 +859251,8 @@
 		"flavor": "Isso é dueto ou é duelo?",
 		"mechanics": [
 			"OVERLOAD",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -866050,7 +866630,8 @@
 		"text": "<b>Último Suspiro:</b> Conceda +1/+1 aos seus lacaios.",
 		"flavor": "Cadê o N'Zoth fofuchinho? Achou! É, você é o N'Zoth fofuchinho! O N'Zoth mais fofinho, mais lindinho do mundo inteiro!!!",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Peter Stapleton",
 		"battlegroundsPremiumDbfId": 58168,
@@ -869883,6 +870464,9 @@
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio. <i>(Restam 3 Bananas!)</i>",
 		"flavor": "Este card contém bananas. Use antes da casa ficar preta.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -869966,7 +870550,8 @@
 		"flavor": "Você sabe que a pessoa é descolada quando o nome dela parece de tipografia.",
 		"mechanics": [
 			"RUSH",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Rafael Zanchetin",
 		"availableAsDiamond": true,
@@ -870216,7 +870801,8 @@
 		"text": "Depois que você evocar um lacaio com Ataque maior do que este, conceda +1 de Ataque a todos os lacaios aliados.",
 		"flavor": "\"Ah, olha só! Um mito!\"",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Arthur Bozonnet",
 		"audio2": {
@@ -870272,6 +870858,9 @@
 		"cost": 2,
 		"text": "Conceda +2 de Ataque a um lacaio e \"Dano em excesso causado por ataques atinge o herói inimigo.\"",
 		"flavor": "Eu vi! É grande, assustador e azul!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -875893,6 +876482,9 @@
 		"cost": 7,
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+4 e <b>Provocar</b> aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"referencedTags": [
 			"TAUNT"
@@ -876826,6 +877418,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio. <i>(Restam 2 Bananas!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -876849,6 +877444,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio. <i>(Última Banana!)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -879210,7 +879808,8 @@
 		"health": 7,
 		"text": "Depois que você evocar um lacaio em combate, conceda +3 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 97556,
 		"audio2": {
@@ -879259,7 +879858,8 @@
 		"health": 14,
 		"text": "Depois que você evocar um lacaio em combate, conceda +6 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 97555,
 		"premium": true,
@@ -881793,6 +882393,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Conceda +5/+5 e <b>Provocar</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881826,6 +882429,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Conceda +5/+5 e <b>Fúria dos Ventos</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -881847,6 +882453,7 @@
 		"cost": 0,
 		"text": "Conceda +5/+5 e <b>Escudo Divino</b> a um lacaio.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -881870,6 +882477,7 @@
 		"cost": 0,
 		"text": "Conceda +5/+5 e <b>Renascer</b> a um lacaio.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"otherTags": [
@@ -882425,6 +883033,9 @@
 		"set": "Titans",
 		"cost": 1,
 		"text": "Conceda +3 de Ataque a um lacaio aliado. Ele recebe <b>Furtividade</b> até seu próximo turno.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vladimir Kafanov",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -891150,7 +891761,8 @@
 		"cost": 0,
 		"text": "Conceda +2/+2 aos seus outros lacaios.",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vika Yarova",
 		"hideStats": true
@@ -892713,6 +893325,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 aos seus lacaios. Custa (1) a menos para cada Arvoroso que você tiver evocado nesta partida.",
 		"flavor": "Chamar isso de card de 8 de mana é ver as árvores sem enxergar a floresta.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"audio2": {
 			"BASIC_play": {
@@ -892863,6 +893478,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +3/+3 a um lacaio aliado até seu próximo turno.",
 		"flavor": "Então ele vive. Horrivelmente.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Grafit Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -896511,7 +897129,8 @@
 		"text": "<b>Escolha Um -</b> Conceda +2 de Ataque e <b>Rapidez</b> a um lacaio aliado; ou +2 de Vida e <b>Roubar Vida</b>.",
 		"flavor": "O presidente do fã-clube há 28 mandatos.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
@@ -896563,6 +897182,9 @@
 		"set": "Audiopocalypse",
 		"cost": 2,
 		"text": "Conceda +2 de Ataque e <b>Rapidez</b> a um lacaio aliado.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mauricio Herrera",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -908587,7 +909209,8 @@
 		"text": "<b>Último Suspiro:</b> Conceda +1 de Ataque aos seus lacaios.",
 		"flavor": "Simplesmente se recusa a pedir informações.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tyler West Studio",
 		"battlegroundsPutridicePool1": true,
@@ -908961,7 +909584,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +4/+4 e <b>Provocar</b> a um lacaio aliado.",
 		"flavor": "Sempre é chamada para tomar as rédeas da situação.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ralph Horsley",
 		"otherTags": [
@@ -910484,7 +911108,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1 de Ataque a um lacaio aliado.",
 		"flavor": "Esta é a minha Lâmina Rúnica. Há muitas iguaizinhas, mas esta aqui é minha.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luke Mancini",
 		"battlegroundsPutridicePool2": true,
@@ -910590,7 +911215,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 a um lacaio aliado.",
 		"flavor": "É difícil um Clérigo do Sol Partido ficar decadente.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "J. Axer",
 		"battlegroundsPutridicePool2": true,
@@ -914425,6 +915051,9 @@
 		"cost": 4,
 		"text": "Conceda +3/+3 e um <b>Efeito Bônus</b> aleatório a um lacaio. Quando ele morrer, evoque um Camaleão.",
 		"flavor": "Montaria? Não vi nenhuma montaria...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
@@ -915603,6 +916232,9 @@
 		"cost": 2,
 		"text": "Conceda +2/+3 a um lacaio. Se ele tiver um tipo, compre um lacaio do mesmo tipo.",
 		"flavor": "O típico relacionamento entre irmãos.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917727,6 +918359,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +3 de Ataque a um lacaio.",
 		"flavor": "\"Tipo, vai ser uma BÊNÇÃO você PODER sumir da minha frente.\" - Sá Poboi, com um bônus aplicado recentemente.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -917921,7 +918556,8 @@
 		"text": "<b>Eco</b>\nConceda +1/+2\na um lacaio.",
 		"flavor": "Estranhamente, os sinos só batem até 5.",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Milivoj Ceran",
 		"otherTags": [
@@ -918043,6 +918679,7 @@
 		"text": "Conceda \n+3 de Ataque e <b>Escudo Divino</b> a um lacaio.",
 		"flavor": "Se você tentar lamber o selo dos campeões, vai levar uma bolacha.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Jonboy Meyers",
@@ -918132,6 +918769,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +4/+4 a um lacaio. <i>(+4 de Ataque/+4 de Vida)</i>",
 		"flavor": "Levando em consideração o grande número de reis assassinados ultimamente, tem certeza que você quer esse bônus?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Lucas Graciano",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -919373,7 +920013,8 @@
 		"health": 5,
 		"text": "Depois que você jogar um Elemental, conceda +2 de Ataque aos seus lacaios. <i>(Troca para Vida no turno seguinte!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsPremiumDbfId": 100721,
@@ -919517,7 +920158,8 @@
 		"health": 10,
 		"text": "Depois que você jogar um Elemental, conceda +4 de Ataque aos seus lacaios. <i>(Troca para Vida no turno seguinte!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"battlegroundsNormalDbfId": 100718,
@@ -920189,6 +920831,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +1/+2 a um lacaio.",
 		"flavor": "Todo ano alguns paladinos são desclassificados do campeonato de halterofilismo de Cerro Oeste por usarem Força Divina.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Eva Widermann",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -920919,6 +921564,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +1/+1 e <b>Elusivo</b> aos seus lacaios.",
 		"flavor": "Usar um feitiço para responder à magia, isso não é hipocrisia?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Gonzalo Ordonez",
 		"referencedTags": [
 			"ELUSIVE"
@@ -921249,7 +921897,8 @@
 		"text": "Conceda +1 de Ataque aos seus lacaios. Gaste 5 <b>Cadáveres</b> para, em vez disso, conceder +3.",
 		"flavor": "Eles só estão ali parados... ASSUSTADORES!",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Thomas Tenery",
 		"referencedTags": [
@@ -926316,7 +926965,8 @@
 		"text": "Conceda +2/+2 a um lacaio aliado. Cause o dano de Ataque dele a todos os outros lacaios.",
 		"flavor": "Quem não tem a força, vai para a FORCA.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -926741,6 +927391,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Conceda +3 de Ataque a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -926761,6 +927414,9 @@
 		"faction": "NEUTRAL",
 		"spellSchool": "HOLY",
 		"text": "Conceda +4/+4 a um lacaio. <i>(+4 de Ataque/+4 de Vida)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		]
@@ -930567,7 +931223,8 @@
 		"health": 8,
 		"text": "Depois que você jogar um lacaio do Grau {0}, avance para o próximo Grau e conceda +1/+2 aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -930629,7 +931286,8 @@
 		"health": 16,
 		"text": "Depois que você jogar um lacaio do Grau {0}, avance para o próximo Grau e conceda +2/+4 aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -932604,7 +933262,8 @@
 		"text": "Sempre que receber um lacaio que você já possui, conceda +2/+2 aos seus lacaios.",
 		"mechanics": [
 			"BG_SOLO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 101564,
 		"audio2": {
@@ -932694,7 +933353,8 @@
 		"health": 10,
 		"text": "Sempre que receber um lacaio que você já possui, conceda +4/+4 aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 101562,
 		"premium": true,
@@ -950103,7 +950763,8 @@
 		"text": "<b>Trocável</b>. Conceda +2/+3 a um lacaio. Depois que <b>Trocar</b> este card, conceda <b>Rapidez</b> a um lacaio aliado.",
 		"flavor": "Exclusivo para os cães preferidos de Edwin.",
 		"mechanics": [
-			"TRADEABLE"
+			"TRADEABLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jialuan Li",
 		"counterpartCards": [
@@ -950326,6 +950987,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+1\na um lacaio.\nCompre um card.",
 		"flavor": "Quando se depara com a Mão de Gul'dan, a coisa vira um APERTO.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Anton Zemskov",
 		"counterpartCards": [
 			57546,
@@ -955410,6 +956074,9 @@
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio e \"<b>Último Suspiro:</b> Obtenha um Chapéu de Explorador\".",
 		"flavor": "Harrison Jones ficou decepcionado por não ter entrado na Liga dos Exploradores enquanto o chapéu dele entrou.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Joe Wilson",
 		"counterpartCards": [
 			3001,
@@ -964400,7 +965067,8 @@
 		"text": "Conceda +2 de Ataque a um lacaio. <b>Combo:</b> Em vez disso, +4 de Ataque.",
 		"flavor": "\"Meu sangue é frio, vem ver!\"",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Alex Horley Orlandelli",
 		"otherTags": [
@@ -966522,7 +967190,8 @@
 		"cost": 4,
 		"text": "<b>Lançado ao Comprar</b> Conceda +2/+2 aos seus lacaios.",
 		"mechanics": [
-			"CASTS_WHEN_DRAWN"
+			"CASTS_WHEN_DRAWN",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -967185,6 +967854,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 a um lacaio. Evoque um lacaio aleatório de Custo 2.",
 		"flavor": "O que Millhouse Manavento está fazendo em Luaprata?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -967981,7 +968653,8 @@
 		"text": "<b>Inspirar:</b> Conceda +1/+1 aos seus outros lacaios.",
 		"flavor": "Um gorila elegante para uma época mais civilizada.",
 		"mechanics": [
-			"INSPIRE"
+			"INSPIRE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Andrew Hou",
 		"counterpartCards": [
@@ -976133,7 +976806,8 @@
 		"health": 2,
 		"text": "<b>Grito de Guerra:</b> Conceda +1/+1 a um lacaio para cada tipo que você controlar.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsPremiumDbfId": 103669,
@@ -976174,7 +976848,8 @@
 		"health": 4,
 		"text": "<b>Grito de Guerra:</b> Conceda +2/+2 a um lacaio para cada tipo que você controlar.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"battlegroundsNormalDbfId": 103668,
@@ -984816,6 +985491,7 @@
 		"faction": "NEUTRAL",
 		"text": "Conceda +1/+1 e <b>Escudo Divino</b> a um lacaio aliado. (Troca para Chega na Pista)",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"otherTags": [
@@ -987538,7 +988214,8 @@
 		"cost": 1,
 		"text": "Conceda +2/+2 a um lacaio aliado. Cause $2 de dano a um lacaio inimigo aleatório.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Hideaki Takamura",
 		"otherTags": [
@@ -999126,7 +999803,8 @@
 		"text": "<b><b>Renascer</b>. Último Suspiro:</b> Conceda +1/+1 aos seus lacaios.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 105443,
 		"otherTags": [
@@ -999207,7 +999885,8 @@
 		"text": "<b><b>Renascer</b>. Último Suspiro:</b> Conceda +2/+2 aos seus lacaios.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"REBORN"
+			"REBORN",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 105440,
 		"otherTags": [
@@ -1003027,6 +1003706,9 @@
 		"cost": 3,
 		"text": "[x]Conceda +2/+1 a\ntodos os lacaios aliados.\n<i>(+2 de Ataque/+1 de Vida)</i>",
 		"flavor": "Eles só estão ali parados... ASSUSTADORES!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Thomas Tenery"
 	},
 	{
@@ -1003579,6 +1004261,9 @@
 		"cost": 4,
 		"text": "Evoque um Mecanoide 1/2 com <b>Escudo Divino</b> e <b>Provocar</b>. Conceda +1/+2 aos seus lacaios.",
 		"flavor": "QUE TAL? QUE TAL? QUE TAL?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Matt Dixon",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1004113,6 +1004798,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Conceda +1/+1 e <b>Provocar</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1009941,7 +1010629,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Concede +1 de Ataque aos seus lacaios."
+		"text": "Concede +1 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106442,
@@ -1010070,7 +1010761,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Concede +2 de Ataque aos seus lacaios."
+		"text": "Concede +2 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 106449,
@@ -1010162,6 +1010856,9 @@
 		"cost": 5,
 		"health": 8,
 		"text": "Conceda +3 de Ataque e <b>Rapidez</b> a um lacaio aliado. Transforme este Lugar em lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1011236,7 +1011933,8 @@
 		"text": "<b>Grito de Guerra:</b> Conceda +3/+3 a um lacaio e <b>Congele-o</b>.",
 		"flavor": "Nem todos os clientes voltam, porque ela é sempre muito fria com eles.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Mike Sass",
 		"otherTags": [
@@ -1011592,6 +1012290,9 @@
 		"set": "Perils_in_paradise",
 		"cost": 1,
 		"text": "Conceda +1/+2\na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Caroline Gariba",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1014291,7 +1014992,8 @@
 		"health": 7,
 		"text": "Sempre que um Pirata aliado atacar, conceda +3/+1 a todos os lacaios aliados.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 106854,
 		"audio2": {
@@ -1014353,7 +1015055,8 @@
 		"health": 14,
 		"text": "Sempre que um Pirata aliado atacar, conceda +6/+2 a todos os lacaios aliados.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 106852,
 		"premium": true,
@@ -1025686,6 +1026389,7 @@
 		"flavor": "A maioria das lembrancinhas são consideradas cafonas e sem graça. Essa aqui com certeza não é uma dessas!",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Alex Stone",
@@ -1025877,7 +1026581,8 @@
 		"flavor": "Ele costumava trabalhar na piscina de ondas do Resort... até \"O Acidente\".",
 		"mechanics": [
 			"BATTLECRY",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"audio2": {
@@ -1026699,7 +1027404,8 @@
 		"spellSchool": "TAVERN",
 		"text": "Conceda +2 de Ataque aos seus lacaios. <i>(Aprimora com +2 de Ataque depois de <b>Passar</b> este card!)</i>",
 		"mechanics": [
-			"BG_DUO_EXCLUSIVE"
+			"BG_DUO_EXCLUSIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1043348,7 +1044054,8 @@
 		"flavor": "A Dirdra é adepta da energia verde.",
 		"mechanics": [
 			"STARSHIP_PIECE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vlad Botos",
 		"availableAsSignature": true,
@@ -1047563,7 +1048270,8 @@
 		"health": 11,
 		"text": "Depois que você evocar um lacaio em combate, conceda +4 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 110667,
 		"audio2": {
@@ -1047604,7 +1048312,8 @@
 		"health": 22,
 		"text": "Depois que você evocar um lacaio em combate, conceda +8 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 110666,
 		"premium": true,
@@ -1053676,7 +1054385,8 @@
 		"flavor": "Essa água filtrada realmente limpa o espírito.",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"audio2": {
@@ -1054101,6 +1054811,9 @@
 		"cost": 4,
 		"text": "Adicione 8 Bananas à sua mão. As que não couberem serão dadas como alimento aos lacaios aliados em jogo.",
 		"flavor": "Por que não fazer uma bananada e depois dividimos ela aleatoriamente entre a macacada?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"audio2": {
 			"BASIC_play": {
@@ -1057715,6 +1058428,7 @@
 		"text": "Conceda +1/+1 e <b>Escudo Divino</b> a um lacaio. Custa (0) se você jogou um card adjacente neste turno.",
 		"flavor": "Tá sentindo esse cheiro de halo? De HALO!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Vika Yarova",
@@ -1061273,7 +1061987,8 @@
 		"text": "<b>Eco</b>. Conceda +1/+2 e <b>Rapidez</b> a um lacaio.",
 		"flavor": "Velocidade. Eu sou a velocidade!",
 		"mechanics": [
-			"ECHO"
+			"ECHO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ramzy Kamen",
 		"otherTags": [
@@ -1061547,6 +1062262,9 @@
 		"spellSchool": "FEL",
 		"text": "Conceda +3/+3 a um lacaio. Se for um Demônio, o seu próximo custa (2) a menos.",
 		"flavor": "Arquimonde INSISTIU pra chamar de estratagema, em vez de estratégia, porque ele acha que \"soa melhor\".",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1068593,6 +1069311,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 a um lacaio. Evoque um lacaio aleatório de Custo 2.",
 		"flavor": "O que Millhouse Manavento está fazendo em Luaprata?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jimmy Lo",
 		"counterpartCards": [
 			39716,
@@ -1068701,6 +1069422,9 @@
 		"cost": 5,
 		"text": "Conceda +2/+6 e <b>Provocar</b> a um lacaio. Quando ele morrer, evoque um Estegodon.",
 		"flavor": "Melhor que cavalaria, só cavalaria de dinossauros.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Jim Nelson",
 		"counterpartCards": [
 			41864,
@@ -1069607,7 +1070331,8 @@
 		"flavor": "Você só pode ter duas no seu deck porque temos <i>certeza</i> de que os Draeneis nunca se colocarão em uma posição em que precisariam de outras!",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Timur Shevtsov",
 		"audio2": {
@@ -1070026,6 +1070751,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Conceda +4/+4 a um lacaio aliado até o final do turno. Depois, ele morre. Uma morte horrível.",
 		"flavor": "Não conseguimos nem descrever a morte dele, de tão horrível. É BIZARRO de ruim! Talvez ainda pior. Não faça isso.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tom Baxa",
 		"counterpartCards": [
 			846,
@@ -1073283,7 +1074011,8 @@
 		"text": "Conceda +3/+3 a um lacaio. Se este card custar (0), retorne-o para a sua mão no final do seu turno.",
 		"flavor": "Os textos sagrados!!!",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1075495,7 +1076224,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Início do Combate:</b> Conceda +2/+2 aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1075909,6 +1076639,9 @@
 		"cost": 2,
 		"spellSchool": "NATURE",
 		"text": "Conceda +4/+4 e <b>Provocar</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		],
@@ -1076330,6 +1077063,9 @@
 		"cost": 5,
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 a um lacaio aliado. Evoque duas cópias dele.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION",
 			"SUMMONS_MINIONS"
@@ -1113186,7 +1113922,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "Sempre que tentar evocar um lacaio que não couber em sua tropa, conceda +5 de Ataque aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Tanamaes Leejierasaes"
 	},
@@ -1114648,6 +1115385,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Conceda +3/+3 a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"HERO_POWER": 229
 		},
@@ -1115367,7 +1116107,8 @@
 		"flavor": "Ele escolheu Malfurion a dedo, e não Illidan, para ser o primeiro druida, criando, assim, um ciclo eterno de rivalidade entre irmãos.",
 		"mechanics": [
 			"CHOOSE_THRICE",
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "James Ryman",
 		"availableAsSignature": true,
@@ -1116450,7 +1117191,8 @@
 		"text": "Conceda +1 de Ataque aos seus lacaios. Conceda +1/+1 a mais aos seus Zergs.",
 		"flavor": "\"A sobrevivência do Enxame depende da evolução, iteração. Confie no processo, acredite nas sequências. O Enxame não falhará.\" - Abathur",
 		"mechanics": [
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"audio2": {
@@ -1120936,7 +1121678,8 @@
 		"text": "<b><b>Feitiçaria:</b>\nEscolha Um - </b>Conceda +4 de Ataque; ou +4 de Vida aos seus lacaios.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114100,
 		"audio2": {
@@ -1120985,7 +1121728,8 @@
 		"text": "<b><b>Feitiçaria:</b>\nEscolha Um - </b>Conceda +8 de Ataque; ou +8 de Vida aos seus lacaios.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Joseph Weston",
 		"battlegroundsNormalDbfId": 114099,
@@ -1121029,7 +1121773,8 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "<b>Escolha Um -</b> Conceda +4 de Ataque; ou +4 de Vida aos seus lacaios.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114102
 	},
@@ -1121049,7 +1121794,8 @@
 		"techLevel": 4,
 		"text": "<b>Escolha Um -</b> Conceda +8 de Ataque; ou +8 de Vida aos seus lacaios.",
 		"mechanics": [
-			"CHOOSE_ONE"
+			"CHOOSE_ONE",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114101,
 		"premium": true
@@ -1124073,6 +1124819,9 @@
 		"set": "Tb",
 		"cost": 2,
 		"text": "Conceda +2/+2 a um lacaio. Se estiver <b><b>Silenciado</b></b>, compre um card.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Vika Yarova",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1130739,7 +1131488,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Conceda +4 de Ataque aos seus lacaios."
+		"text": "Conceda +4 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 114384,
@@ -1130781,6 +1131533,9 @@
 		"set": "Battlegrounds",
 		"cost": 0,
 		"text": "Conceda +8 de Ataque aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"premium": true
 	},
 	{
@@ -1131330,7 +1132085,8 @@
 		"health": 11,
 		"text": "Depois que um lacaio aliado com <b>Último Suspiro</b> morrer, conceda +2/+2 aos seus lacaios permanentemente.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsPremiumDbfId": 114472,
 		"referencedTags": [
@@ -1131382,7 +1132138,8 @@
 		"health": 22,
 		"text": "Depois que um lacaio aliado com <b>Último Suspiro</b> morrer, conceda +4/+4 aos seus lacaios permanentemente.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"battlegroundsNormalDbfId": 114471,
 		"premium": true,
@@ -1132791,6 +1133548,9 @@
 		"spellSchool": "ARCANE",
 		"text": "Evoque três Elementais 2/3 com <b>Provocar</b>. Se seu tabuleiro estiver cheio, conceda +1/+1 aos seus lacaios.",
 		"flavor": "Tá falando de qual? Hmm, de todos eles?",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Tanamaes Leejierasaes",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1136624,6 +1137384,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +2/+2 e \"<b>Último Suspiro:</b> Conceda +2/+2 e este <b>Último Suspiro</b> a um lacaio aliado.\" a um lacaio.",
 		"flavor": "Olhe antes de saltar.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1137910,7 +1138673,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Início do Combate:</b> Conceda +6/+6 aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Grafit Studio",
 		"otherTags": [
@@ -1141677,6 +1142441,9 @@
 		"spellSchool": "FIRE",
 		"text": "Conceda +1/+1 aos seus lacaios. Descarte um feitiço de Natureza aleatório para conceder +1/+1 a mais.",
 		"flavor": "\"Você trouxe a água?\" \"NÃO, ERA PRA VOCÊ TRAZER A ÁGUA!\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Timur Shevtsov"
 	},
 	{
@@ -1141740,7 +1142507,8 @@
 		"text": "<b>Grito de Guerra:</b> Se você usou seu Poder Heroico neste turno, conceda +1/+2 e <b>Rapidez</b> a um lacaio aliado.",
 		"flavor": "Cama, cama, cama, camaleão, você aquece meu coração, meu coração.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1142024,6 +1142792,9 @@
 		"spellSchool": "ARCANE",
 		"text": "Conceda +3/+3 a um lacaio. <i>(Lance 3 feitiços para devolver este card à sua mão quando jogado.)</i>",
 		"flavor": "MAS ISSO É UMA LUA CRESCENTE!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1142059,6 +1142830,9 @@
 		"cost": 3,
 		"spellSchool": "ARCANE",
 		"text": "Conceda +3/+3 a um lacaio. Adicione uma Luz da Lua Nova à sua mão.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1161634,7 +1162408,8 @@
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "A. J. Nazzaro",
 		"assembleHalves": {
@@ -1168463,7 +1169238,10 @@
 		],
 		"set": "Battlegrounds",
 		"cost": 0,
-		"text": "Concede +3/+3 aos seus lacaios."
+		"text": "Concede +3/+3 aos seus lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		]
 	},
 	{
 		"dbfId": 117455,
@@ -1168531,6 +1169309,9 @@
 		"rarity": "Legendary",
 		"cost": 10,
 		"text": "Conceda +1/+3 aos seus outros lacaios.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & R. Kamen"
 	},
 	{
@@ -1170044,7 +1170825,8 @@
 		"health": 9,
 		"text": "Sempre que você adicionar\n3 cards à sua mão, conceda +1/+1 aos seus outros lacaios. <i>(Resta: 3!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1170096,7 +1170878,8 @@
 		"health": 18,
 		"text": "Sempre que você adicionar\n3 cards à sua mão, conceda +2/+2 aos seus outros lacaios. <i>(Resta: 3!)</i>",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
@@ -1171933,7 +1172716,8 @@
 		"durability": 5,
 		"text": "Depois que seu herói atacar, conceda +2/+2 aos seus lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 1
@@ -1176371,7 +1177155,8 @@
 		"text": "Depois que sua equipe <b>Passar</b>, conceda +2\nde Ataque aos seus lacaios.",
 		"mechanics": [
 			"BG_DUO_EXCLUSIVE",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"referencedTags": [
 			"BACON_PASS_TOOLTIP"
@@ -1176540,7 +1177325,8 @@
 		"text": "<b>Feitiçaria:</b> Conceda +30/+30 a um lacaio até o turno seguinte.",
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		],
 		"otherTags": [
 			"BACON_TRINKET_CAN_BE_DISCOUNTED"
@@ -1176563,6 +1177349,9 @@
 		"cost": 0,
 		"spellSchool": "SPELLCRAFT",
 		"text": "Conceda +30/+30\na um lacaio até o turno seguinte.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1176750,6 +1177539,7 @@
 		"flavor": "Ido, por isso fui.",
 		"mechanics": [
 			"AURA",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"GENERATES_SPELL",
 			"GENERATES_HOLY_SPELL"
@@ -1176816,6 +1177606,7 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+2 e <b>Escudo Divino</b> a um lacaio. <i>(Este card fica na sua mão enquanto Ido estiver vivo!)</i>",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Slawomir Maniak",
@@ -1177883,6 +1178674,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+3 e \"<b>Elusivo</b> no turno do seu oponente\" a um lacaio aliado.",
 		"flavor": "\"Você jura conceder o bônus, todo o bônus e nada mais que o bônus, em nome de Kyrestia?\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
 			79739,
@@ -1180031,6 +1180825,9 @@
 		"health": 3,
 		"text": "Conceda +2/+1 a um lacaio e compre um card.",
 		"flavor": "Alguns \"confusos\" foram pegos tentando espiar.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "L. Lullabi & K. Turovec",
 		"counterpartCards": [
 			82310,
@@ -1181163,6 +1181960,9 @@
 		"health": 3,
 		"text": "Conceda +2 de Ataque a um lacaio aliado. Se for uma Fera, conceda-lhe <b>Rapidez</b>.",
 		"flavor": "Finge de morto! Ah...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Mooncolony",
 		"counterpartCards": [
 			78418,
@@ -1181397,6 +1182197,9 @@
 		"health": 2,
 		"text": "Conceda +1/+1 a\num lacaio aliado. Repita para cada Diabrete que você controlar.",
 		"flavor": "Que tipo de biblioteca de ampolas tem 0 ampola?!",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "BOSi Studio",
 		"counterpartCards": [
 			79147,
@@ -1184287,7 +1185090,8 @@
 		"text": "Dispare 5 raios em lacaios aleatórios. Eles concedem +2/+2 a lacaios aliados e causam $2 de dano a lacaios inimigos.",
 		"flavor": "Só os deuses podem pagar.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"counterpartCards": [
@@ -1187994,7 +1188798,8 @@
 		"text": "No final do seu próximo turno, conceda +2/+2 aos seus lacaios.",
 		"flavor": "O que veio primeiro, o ovo ou o dinossauro?",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
@@ -1188327,7 +1189132,8 @@
 		"flavor": "Infelizmente, filhotes de pescomprido não são chamados de pescurtinhos.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Todd Harris",
 		"assembleHalves": {
@@ -1189270,7 +1190076,8 @@
 		"text": "Conceda +1 de Ataque e <b>Rapidez</b> aos seus lacaios. Eles morrerão no final do seu turno.",
 		"flavor": "Não dá pra fazer uma omelete sem quebrar alguns ovos.",
 		"mechanics": [
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Daniil Kudriavtsev",
 		"referencedTags": [
@@ -1206620,6 +1207427,9 @@
 		"spellSchool": "HOLY",
 		"text": "Conceda +4/+4 e \"<b>Último Suspiro:</b> Evoque um lacaio aleatório de Custo 4\" a um lacaio aliado.",
 		"flavor": "#quebenção",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Danny Beck",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1211576,6 +1212386,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Laura Galiano",
@@ -1211630,6 +1212441,7 @@
 		"mechanics": [
 			"BACON_SPELLCRAFT_ID",
 			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 119921,
@@ -1217947,6 +1218759,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 1,
 		"text": "Conceda ao seu Cruzador de Batalha \"<b>Conclamar:</b> Conceda +2 de Ataque aos seus outros lacaios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2
 		},
@@ -1219032,6 +1219847,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 2,
 		"text": "Conceda ao seu Cruzador de Batalha \"<b>Conclamar:</b> Conceda +3 de Ataque aos seus outros lacaios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 3
 		},
@@ -1219054,6 +1219872,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 3,
 		"text": "Conceda ao seu Cruzador de Batalha \"<b>Conclamar:</b> Conceda +4 de Ataque aos seus outros lacaios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 4
 		},
@@ -1219076,6 +1219897,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 4,
 		"text": "Conceda ao seu Cruzador de Batalha \"<b>Conclamar:</b> Conceda +5 de Ataque aos seus outros lacaios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 5
 		},
@@ -1219098,6 +1219922,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 5,
 		"text": "Conceda ao seu Cruzador de Batalha \"<b>Conclamar:</b> Conceda +6 de Ataque aos seus outros lacaios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 6
 		},
@@ -1219120,6 +1219947,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 6,
 		"text": "Conceda ao seu Cruzador de Batalha \"<b>Conclamar:</b> Conceda +8 de Ataque aos seus outros lacaios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 8
 		},
@@ -1219142,6 +1219972,9 @@
 		"spellSchool": "UPGRADE",
 		"techLevel": 7,
 		"text": "Conceda ao seu Cruzador de Batalha \"<b>Conclamar:</b> Conceda +10 de Ataque aos seus outros lacaios.\"",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 10
 		},
@@ -1220846,7 +1221679,8 @@
 		"text": "Sempre que você jogar um card, conceda +1/+1 aos seus lacaios. <i>(Transmuta-se a cada turno!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsPremiumDbfId": 120385,
@@ -1220905,7 +1221739,8 @@
 		"text": "Sempre que você jogar um card, conceda +2/+2 aos seus lacaios. <i>(Transmuta-se a cada turno!)</i>",
 		"mechanics": [
 			"TRIGGER_VISUAL",
-			"ZERG"
+			"ZERG",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Juan Calle",
 		"battlegroundsNormalDbfId": 120383,
@@ -1223357,6 +1224192,10 @@
 		"cost": 1,
 		"text": "Conceda +1/+1 aos seus lacaios. Coloque 2 Rupturas Temporais no seu deck.",
 		"flavor": "Deve ter acontecido um engano... Minha passagem era para a Continuidade Trópica...",
+		"mechanics": [
+			"GIVES_MINION_ATTACK",
+			"DAMAGES_YOUR_HERO"
+		],
 		"artist": "Zoltan Boros",
 		"relatedCardDbfIds": [
 			120483
@@ -1223379,7 +1224218,8 @@
 		"text": "Cause $6 de dano dividido entre todos os inimigos. Coloque 2 Rupturas Temporais no seu deck.",
 		"flavor": "\"Mas peraí, o que significa Taquiônica?\" \"Sei lá, só corre!\"",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"DAMAGES_YOUR_HERO"
 		],
 		"artist": "Kevin Sidharta",
 		"relatedCardDbfIds": [
@@ -1228786,6 +1229626,9 @@
 		"set": "Across_the_timeways",
 		"cost": 1,
 		"text": "Conceda +1/+1 a um lacaio. <i>(Este card fica na sua mão.)</i>",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Felideus Bubastis",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229333,6 +1230176,9 @@
 		"health": 3,
 		"text": "Conceda +2/+1 a um lacaio. <i>Avance para o presente!</i>",
 		"flavor": "Antes da invasão dos troggs, Gnomeregan era uma metrópole próspera com tecnologia de ponta.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1229358,7 +1230204,8 @@
 		"health": 3,
 		"text": "Conceda a um lacaio +2/+1 e \"<b>Último Suspiro:</b> Cause 2 de dano ao herói inimigo.\" <i>Avance para o futuro!</i>",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"otherTags": [
@@ -1229388,6 +1230235,7 @@
 		"text": "Conceda a um lacaio +2/+1, <b>Escudo Divino</b> e <b>\"Último Suspiro:</b> Cause 2 de dano ao herói inimigo.\"",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "Kevin Sidharta",
@@ -1230778,6 +1231626,7 @@
 		"spellSchool": "SPELLCRAFT",
 		"text": "Conceda +2/+2 a um lacaio. Se for uma Naga, conceda-lhe também <b>Renascer</b> até o turno seguinte.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsPremiumDbfId": 120897,
@@ -1230804,6 +1231653,7 @@
 		"techLevel": 4,
 		"text": "Conceda +4/+4 a um lacaio. Se for uma Naga, conceda-lhe também <b>Renascer</b> até o turno seguinte.",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"battlegroundsNormalDbfId": 120896,
@@ -1233818,7 +1234668,8 @@
 		"text": "<b>Grito de Guerra:</b> Se todos os lacaios do seu deck compartilharem um mesmo tipo, conceda +2/+2 aos seus outros lacaios <i>(onde quer que estejam)</i>.",
 		"flavor": "“DEsho te mostrar a cidade primeiro!\"",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kevin Sidharta",
 		"availableAsSignature": true,
@@ -1238016,7 +1238867,8 @@
 		"health": 6,
 		"text": "<b>Grito de Guerra:</b>\nConceda +2/+2 aos\nseus outros lacaios.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"availableAsDiamond": true,
 		"referencedTags": [
@@ -1239242,7 +1240094,8 @@
 		"spellSchool": "LESSER_TRINKET",
 		"text": "<b>Vingar (2):</b> Conceda +1/+1 aos seus lacaios.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Gabriel Lopes"
 	},
@@ -1239261,7 +1240114,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "<b>Vingar (2):</b> Conceda +4/+4 aos seus lacaios.",
 		"mechanics": [
-			"AVENGE"
+			"AVENGE",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1239292,7 +1240146,8 @@
 		"spellSchool": "GREATER_TRINKET",
 		"text": "Receba um Arquilich Kel’Thuzad. Depois que você destruir um lacaio fora de combate,\nconceda +2/+2 aos seus outros lacaios.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1267087,7 +1267942,8 @@
 		"text": "<b>Partir</b>\nConceda +2/+3 e\n<b>Elusivo</b> a um lacaio aliado. Evoque uma cópia dele.122876Conceda +2/+3 e <b>Elusivo</b> a um lacaio aliado. Evoque uma cópia dele.",
 		"flavor": "Eu sei que pedaços de cards se encaixam, eu já vi eles quebrando.",
 		"mechanics": [
-			"SHATTER"
+			"SHATTER",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 122876,
@@ -1267136,7 +1267992,8 @@
 		"text": "<b>Partido</b>\nConceda +2/+3 e <b>Elusivo</b> a um lacaio aliado.",
 		"mechanics": [
 			"EVIL_GLOW",
-			"SHATTERED"
+			"SHATTERED",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_2": 122877,
@@ -1267568,6 +1268425,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Conceda +1/+1\na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1267598,6 +1268458,9 @@
 		"set": "Battlegrounds",
 		"cost": 1,
 		"text": "Conceda +2/+2\na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_MINION"
 		]
@@ -1268804,7 +1269667,8 @@
 			"CRAFTABLE_OUTPUT_POWER",
 			"ELUSIVE",
 			"TRIGGER_VISUAL",
-			"END_OF_TURN"
+			"END_OF_TURN",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Kati Sarin",
 		"assembleHalves": {
@@ -1269608,6 +1270472,9 @@
 		"spellSchool": "NATURE",
 		"text": "Conceda +1/+1 a um lacaio aliado\npara cada lacaio\nque você controla.",
 		"flavor": "Os druidas aprenderam a fazer isso numa biblioteca torpe.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Milica Celikovic",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1273778,6 +1274645,7 @@
 		"flavor": "Primeiro, as fileiras A até C vão embarcar, aí a gente decola, dá um rolê pelo aeroporto e pousa. Aí o pessoal da econômica embarca.",
 		"mechanics": [
 			"SHATTER",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"tags": {
@@ -1273932,6 +1274800,7 @@
 		"mechanics": [
 			"EVIL_GLOW",
 			"SHATTERED",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD"
 		],
 		"artist": "BOSi Studio",
@@ -1291559,7 +1292428,8 @@
 		"text": "<b>Preparar</b>\nConceda +5/+5 e\n<b>Roubar Vida</b> a um lacaio.",
 		"flavor": "Eu me <b>Preparei</b> para este momento durante toda a minha prisão perpétua.",
 		"mechanics": [
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Jakub Kasper",
 		"otherTags": [
@@ -1295986,7 +1296856,8 @@
 		"flavor": "Foi só o vento.",
 		"mechanics": [
 			"BATTLECRY",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Matt Dixon",
 		"availableAsSignature": true,
@@ -1298324,6 +1299195,9 @@
 		"set": "Battlegrounds",
 		"cost": 2,
 		"text": "Conceda +6/+6\ne <b>Provocar</b> a um lacaio aliado.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
 		],
@@ -1301819,7 +1302693,8 @@
 		"cost": 3,
 		"text": "Conceda +3 de Ataque a um lacaio. Este poder custa <b>Cadáveres</b> em vez de Mana.",
 		"mechanics": [
-			"SPEND_CORPSE"
+			"SPEND_CORPSE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Ursula Dorada",
 		"otherTags": [
@@ -1303388,6 +1304263,9 @@
 		"set": "Violet_hold",
 		"cost": 4,
 		"text": "Conceda +4/+4 e <b>Rapidez</b> a um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Max Grecke",
 		"otherTags": [
 			"TARGETS_MINION"
@@ -1314178,7 +1315056,8 @@
 		"text": "Conceda +3 de Ataque a um lacaio. Se ele tiver <b><b>Furtividade</b></b>, cause dano igual ao Ataque dele a um lacaio inimigo aleatório.",
 		"flavor": "Fique bem quietinho... estou caçando Défias.",
 		"mechanics": [
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -1314864,6 +1315743,7 @@
 		"text": "Conceda +2/+3, <b>Renascer</b> e <b>Provocar</b>\na um lacaio.",
 		"flavor": "Esse feno não vai se jogar sozinho!",
 		"mechanics": [
+			"GIVES_MINION_ATTACK",
 			"GIVES_REBORN"
 		],
 		"artist": "Jakub Kasper",
@@ -1334742,7 +1335622,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"PREPARE"
+			"PREPARE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Melvin Chan",
 		"assembleHalves": {
@@ -1351159,7 +1352040,8 @@
 		"text": "<b>Grito de Guerra:</b>\nSe você lançar um feitiço de Natureza enquanto tiver este card na mão, conceda +1/+1 aos seus outros lacaios.",
 		"flavor": "A madre das plantas em madrepérola.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Vladimir Kafanov"
 	},
@@ -1351282,6 +1352164,7 @@
 		"flavor": "Vamos coagular,\nnão odiar!",
 		"mechanics": [
 			"DEAL_DAMAGE",
+			"GIVES_MINION_ATTACK",
 			"GIVES_DIVINE_SHIELD",
 			"DAMAGES_YOUR_HERO"
 		],
@@ -1353141,7 +1354024,8 @@
 		"mechanics": [
 			"BATTLECRY",
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Luca Zontini",
 		"assembleHalves": {
@@ -1355897,6 +1356781,9 @@
 		"spellSchool": "SHADOW",
 		"text": "Destrua um lacaio. Restaure a Vida do lacaio para o dono.",
 		"flavor": "\"Não é o que parece, eu juro! Ele tá me devorando!\"",
+		"mechanics": [
+			"RESTORE_HEALTH"
+		],
 		"artist": "Slawomir Maniak",
 		"availableAsSignature": true,
 		"otherTags": [
@@ -1366439,7 +1367326,8 @@
 		"text": "<b>Combo:</b>\nConceda +4 de Ataque a um lacaio aliado.",
 		"flavor": "Não é preciso ser louco para trabalhar aqui, mas ajuda.",
 		"mechanics": [
-			"COMBO"
+			"COMBO",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Max Grecke",
 		"counterpartCards": [
@@ -1368403,6 +1369291,9 @@
 		"cost": 2,
 		"spellSchool": "HOLY",
 		"text": "Conceda +2/+3\na um lacaio.",
+		"mechanics": [
+			"GIVES_MINION_ATTACK"
+		],
 		"artist": "Sergey Tsvelykh",
 		"otherTags": [
 			"TARGETS_FRIENDLY_MINION"
@@ -1368774,7 +1369665,8 @@
 		"spellSchool": "SHADOW",
 		"text": "Em 2 turnos, conceda +6/+6 aos\nseus lacaios <i>(onde quer que estejam)</i>.",
 		"mechanics": [
-			"OBJECTIVE"
+			"OBJECTIVE",
+			"GIVES_MINION_ATTACK"
 		],
 		"tags": {
 			"TAG_SCRIPT_DATA_NUM_1": 2,
@@ -1386399,7 +1387291,8 @@
 		"flavor": "Sabe do que eu morro de medo? Criaturas do Caos com um nome sem apóstrofo.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GIVES_MINION_ATTACK"
 		],
 		"artist": "Stefan Bogdasarov",
 		"assembleHalves": {
@@ -1393106,7 +1393999,8 @@
 		"health": 2,
 		"text": "<b>Ativar:</b>\nConceda +1/+1 a um lacaio (uma vez por turno).",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
@@ -1393350,7 +1394244,8 @@
 		"health": 2,
 		"text": "<b>Ativar:</b>\nConceda +1/+1 a um lacaio (custa 1 de Ouro).",
 		"mechanics": [
-			"INTERACTABLE_OBJECT"
+			"INTERACTABLE_OBJECT",
+			"GIVES_MINION_ATTACK"
 		]
 	},
 	{
