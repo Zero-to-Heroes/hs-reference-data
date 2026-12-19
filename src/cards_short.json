@@ -28384,7 +28384,8 @@
 		"health": 4,
 		"text": "<b>Deathrattle:</b> Get a Coin.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			1746
@@ -40995,6 +40996,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "Summon a random Mech.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -43791,6 +43795,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "Summon a random Mech.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -79204,7 +79211,8 @@
 		"health": 6,
 		"text": "[x]Whenever this minion\ntakes damage, summon a\n2/3 Mech with <b>Taunt</b>.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"battlegroundsPremiumDbfId": 58392,
 		"otherTags": [
@@ -80070,7 +80078,8 @@
 		"health": 1,
 		"text": "<b>Battlecry:</b> Summon two 1/2 Mechs with <b>Taunt</b> and <b>Divine Shield</b>.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -99774,7 +99783,8 @@
 		"health": 4,
 		"text": "[x]<b>Deathrattle:</b> Summon a\nMech from your hand and\ntrigger its <b>Deathrattle</b>.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -148625,7 +148635,8 @@
 		"health": 12,
 		"text": "[x]Whenever this minion\ntakes damage, summon a\n4/6 Mech with <b>Taunt</b>.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -162167,7 +162178,8 @@
 		"health": 4,
 		"text": "<b>Deathrattle:</b> Summon a random Mech.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -201031,7 +201043,8 @@
 		"health": 6,
 		"text": "[x]After this takes damage,\nshuffle two Golem Parts into\nyour deck. When drawn,\n summon a 2/1 Mech.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"relatedCardDbfIds": [
 			65694
@@ -208786,6 +208799,9 @@
 		"set": "Tb",
 		"cost": 6,
 		"text": "Summon a Mech, Pirate, and Dragon from your deck.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -229160,7 +229176,8 @@
 		"health": 4,
 		"text": "<b>Deathrattle:</b> Get a Coin.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			1746
@@ -263293,7 +263310,8 @@
 		"text": "<b>Rush</b>\n<b>Deathrattle:</b> Summon two random Mechs that cost (3) or less.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -322374,6 +322392,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "Summon a Mech with stats\nequal to friendly Mechs that\ndied this game.\n(0 currently)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -322391,6 +322412,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Summon a Mech with stats\nequal to friendly Mechs that\ndied this game.\n(0 currently)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -395889,6 +395913,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "Summon a Mech with stats\nequal to friendly Mechs that\ndied this game.\n(0 currently)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -402500,7 +402527,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -402705,7 +402733,8 @@
 		"text": "<b>Rush</b>\n<b>Deathrattle:</b> Summon two random Mechs that cost (3) or less.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -418484,7 +418513,8 @@
 		"health": 6,
 		"text": "[x]After this takes damage,\nshuffle two Golem Parts into\nyour deck. When drawn,\n summon a 2/1 Mech.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		]
 	},
 	{
@@ -435968,7 +435998,8 @@
 		"health": 3,
 		"text": "[x]<b>Battlecry:</b> Get two Coins.\n<i>(Changes each turn.)</i>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			94728,
@@ -439938,6 +439969,9 @@
 		"rarity": "Free",
 		"cost": 0,
 		"text": "Whenever a player ends their turn with unspent Mana, they get a Coin.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"hideStats": true,
 		"relatedCardDbfIds": [
 			1746
@@ -455219,7 +455253,8 @@
 		"text": "[x]<b>Magnetic</b>\nWhenever this attacks,\nget a Coin.",
 		"mechanics": [
 			"MODULAR",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"enchantmentDbfId": 97110,
 		"relatedCardDbfIds": [
@@ -455238,7 +455273,8 @@
 		"set": "Titans",
 		"text": "Whenever this attacks, get a Coin.",
 		"mechanics": [
-			"MODULAR"
+			"MODULAR",
+			"GENERATES_SPELL"
 		]
 	},
 	{
@@ -470846,6 +470882,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "[x]Summon a 1/2 Mech\n with <b>Taunt</b>.\n(Swaps to Light up the Stage)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -471301,7 +471340,8 @@
 		"health": 3,
 		"text": "<b>Battlecry:</b> If you're holding another 2-Cost card,\nget a Coin.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			1746
@@ -473059,7 +473099,10 @@
 		"set": "Wild_west",
 		"rarity": "Common",
 		"cost": 1,
-		"text": "Get two Coins."
+		"text": "Get two Coins.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 98860,
@@ -474453,6 +474496,9 @@
 		"rarity": "Epic",
 		"cost": 2,
 		"text": "[x]Throw two $2 damage\ndarts at random enemy\nminions. <i>(If both hit the\nsame minion, get a Coin!)</i>",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"relatedCardDbfIds": [
 			1746
 		]
@@ -486227,7 +486273,8 @@
 		"text": "<b>Quickdraw or Combo:</b>\nGet a Coin.",
 		"mechanics": [
 			"COMBO",
-			"QUICKDRAW"
+			"QUICKDRAW",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			1746
@@ -501063,7 +501110,10 @@
 			"NEUTRAL"
 		],
 		"set": "Titans",
-		"text": "If you end your turn with unspent mana, get a Coin."
+		"text": "If you end your turn with unspent mana, get a Coin.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 103124,
@@ -503074,7 +503124,10 @@
 		"set": "Whizbangs_workshop",
 		"rarity": "Rare",
 		"cost": 1,
-		"text": "Draw a minion. If it's a Pirate, get a Coin."
+		"text": "Draw a minion. If it's a Pirate, get a Coin.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 103343,
@@ -512094,7 +512147,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"battlegroundsPremiumDbfId": 104848,
 		"otherTags": [
@@ -512123,7 +512177,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"battlegroundsNormalDbfId": 104847,
 		"otherTags": [
@@ -514691,7 +514746,8 @@
 		"health": 1,
 		"text": "<b>Deathrattle:</b> Summon two 1/2 Mechs with <b>Taunt</b> and <b>Divine Shield</b>.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -516921,7 +516977,8 @@
 		"health": 4,
 		"text": "<b>Deathrattle:</b> Get a Coin.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		]
 	},
 	{
@@ -518539,7 +518596,8 @@
 		"cost": 4,
 		"text": "Summon a 1/2 Mech with <b>Divine Shield</b> and <b>Taunt</b>. Give your minions +1/+2.",
 		"mechanics": [
-			"GIVES_MINION_ATTACK"
+			"GIVES_MINION_ATTACK",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -526173,7 +526231,8 @@
 		"durability": 2,
 		"text": "[x]<b>Deathrattle:</b> Get a Coin.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			1746
@@ -532084,7 +532143,8 @@
 		"text": "Deal $2 damage.\n<b>Combo:</b> Get a Coin.",
 		"mechanics": [
 			"COMBO",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			1746
@@ -537869,7 +537929,8 @@
 		"text": "[x]<b>Taunt</b>\nWhenever this takes\ndamage, get a Coin.",
 		"mechanics": [
 			"TAUNT",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"relatedCardDbfIds": [
 			1746
@@ -637390,7 +637451,8 @@
 		"text": "<b>Deathrattle:</b> Get a Coin.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"assembleHalves": {
 			"first": {
@@ -640846,7 +640908,8 @@
 		"health": 5,
 		"text": "[x]<b>Battlecry:</b> Investigate a card\nin the enemy hand. If they\nplay a card with that name\n next turn, get 3 Coins.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"availableAsSignature": true
 	},
@@ -640860,7 +640923,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "If the suspect is played next turn, get 3 Coins."
+		"text": "If the suspect is played next turn, get 3 Coins.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 126604,
@@ -671342,6 +671408,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "[x]Summon two 1/1 Mech\nBeasts with <b>Charge</b>.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		],
@@ -682703,7 +682772,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "If the suspect is played next turn, get 3 Coins."
+		"text": "If the suspect is played next turn, get 3 Coins.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 132587,
@@ -705902,7 +705974,8 @@
 		"health": 1,
 		"text": "<i>(Guess that they had no minions last combat. If correct, get a Coin Pouch)</i>",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATES_SPELL"
 		],
 		"hideStats": true,
 		"relatedCardDbfIds": [

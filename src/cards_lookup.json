@@ -14087,7 +14087,7 @@
 		"race": "UNDEAD",
 		"races": ["UNDEAD"],
 		"text": "<b>Deathrattle:</b> Get a Coin.",
-		"mechanics": ["DEATHRATTLE"]
+		"mechanics": ["DEATHRATTLE","GENERATES_SPELL"]
 	},
 	{
 		"id": "LOE_016",
@@ -20593,6 +20593,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "Kara",
 		"text": "Summon a random Mech.",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -22162,6 +22163,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "Kara",
 		"text": "Summon a random Mech.",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -40163,7 +40165,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]Whenever this minion\ntakes damage, summon a\n2/3 Mech with <b>Taunt</b>.",
-		"mechanics": ["TRIGGER_VISUAL"],
+		"mechanics": ["TRIGGER_VISUAL","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"],
 		"referencedTags": ["TAUNT"]
 	},
@@ -40600,7 +40602,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "Boomsday",
 		"text": "<b>Battlecry:</b> Summon two 1/2 Mechs with <b>Taunt</b> and <b>Divine Shield</b>.",
-		"mechanics": ["BATTLECRY"],
+		"mechanics": ["BATTLECRY","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"],
 		"referencedTags": ["DIVINE_SHIELD","TAUNT"]
 	},
@@ -50892,7 +50894,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]<b>Deathrattle:</b> Summon a\nMech from your hand and\ntrigger its <b>Deathrattle</b>.",
-		"mechanics": ["DEATHRATTLE"],
+		"mechanics": ["DEATHRATTLE","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -76833,7 +76835,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]Whenever this minion\ntakes damage, summon a\n4/6 Mech with <b>Taunt</b>.",
-		"mechanics": ["TRIGGER_VISUAL"],
+		"mechanics": ["TRIGGER_VISUAL","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"],
 		"premium": true,
 		"referencedTags": ["TAUNT"]
@@ -84070,7 +84072,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "Black_temple",
 		"text": "<b>Deathrattle:</b> Summon a random Mech.",
-		"mechanics": ["DEATHRATTLE"],
+		"mechanics": ["DEATHRATTLE","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -102071,7 +102073,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]After this takes damage,\nshuffle two Golem Parts into\nyour deck. When drawn,\n summon a 2/1 Mech.",
-		"mechanics": ["TRIGGER_VISUAL"]
+		"mechanics": ["TRIGGER_VISUAL","SUMMONS_MECH"]
 	},
 	{
 		"id": "SW_097t",
@@ -104681,6 +104683,7 @@
 		"classes": ["WARRIOR"],
 		"set": "Tb",
 		"text": "Summon a Mech, Pirate, and Dragon from your deck.",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -113759,7 +113762,7 @@
 		"race": "UNDEAD",
 		"races": ["UNDEAD"],
 		"text": "<b>Deathrattle:</b> Get a Coin.",
-		"mechanics": ["DEATHRATTLE"]
+		"mechanics": ["DEATHRATTLE","GENERATES_SPELL"]
 	},
 	{
 		"id": "CORE_BT_801",
@@ -126010,7 +126013,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "<b>Rush</b>\n<b>Deathrattle:</b> Summon two random Mechs that cost (3) or less.",
-		"mechanics": ["DEATHRATTLE","RUSH"],
+		"mechanics": ["DEATHRATTLE","RUSH","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -141309,6 +141312,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "The_sunken_city",
 		"text": "Summon a Mech with stats\nequal to friendly Mechs that\ndied this game.\n(0 currently)",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -141318,6 +141322,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "The_sunken_city",
 		"text": "Summon a Mech with stats\nequal to friendly Mechs that\ndied this game.\n(0 currently)",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -159931,6 +159936,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "The_sunken_city",
 		"text": "Summon a Mech with stats\nequal to friendly Mechs that\ndied this game.\n(0 currently)",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -161158,7 +161164,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]<b>Taunt</b>, <b>Divine Shield</b>\n<b>Deathrattle:</b> Summon three\n1/2 Mechs with <b>Taunt</b>\nand <b>Divine Shield</b>.",
-		"mechanics": ["DEATHRATTLE","DIVINE_SHIELD","TAUNT"],
+		"mechanics": ["DEATHRATTLE","DIVINE_SHIELD","TAUNT","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -161200,7 +161206,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "<b>Rush</b>\n<b>Deathrattle:</b> Summon two random Mechs that cost (3) or less.",
-		"mechanics": ["DEATHRATTLE","RUSH"],
+		"mechanics": ["DEATHRATTLE","RUSH","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -165704,7 +165710,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]After this takes damage,\nshuffle two Golem Parts into\nyour deck. When drawn,\n summon a 2/1 Mech.",
-		"mechanics": ["TRIGGER_VISUAL"]
+		"mechanics": ["TRIGGER_VISUAL","SUMMONS_MECH"]
 	},
 	{
 		"id": "Story_11_GiantTentacleRight",
@@ -168188,7 +168194,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]<b>Battlecry:</b> Get two Coins.\n<i>(Changes each turn.)</i>",
-		"mechanics": ["BATTLECRY"]
+		"mechanics": ["BATTLECRY","GENERATES_SPELL"]
 	},
 	{
 		"id": "JAM_000t4",
@@ -168799,7 +168805,8 @@
 		"type": "Spell",
 		"classes": ["NEUTRAL"],
 		"set": "Titans",
-		"text": "Whenever a player ends their turn with unspent Mana, they get a Coin."
+		"text": "Whenever a player ends their turn with unspent Mana, they get a Coin.",
+		"mechanics": ["GENERATES_SPELL"]
 	},
 	{
 		"id": "TTN_002t120e",
@@ -174346,7 +174353,7 @@
 		"race": "MECH",
 		"races": ["MECH","BEAST"],
 		"text": "[x]<b>Magnetic</b>\nWhenever this attacks,\nget a Coin.",
-		"mechanics": ["MODULAR","TRIGGER_VISUAL"],
+		"mechanics": ["MODULAR","TRIGGER_VISUAL","GENERATES_SPELL"],
 		"enchantmentDbfId": 97110
 	},
 	{
@@ -174356,7 +174363,7 @@
 		"classes": ["ROGUE"],
 		"set": "Titans",
 		"text": "Whenever this attacks, get a Coin.",
-		"mechanics": ["MODULAR"]
+		"mechanics": ["MODULAR","GENERATES_SPELL"]
 	},
 	{
 		"id": "CORE_BOT_548",
@@ -179512,6 +179519,7 @@
 		"classes": ["PALADIN"],
 		"set": "Tb",
 		"text": "[x]Summon a 1/2 Mech\n with <b>Taunt</b>.\n(Swaps to Light up the Stage)",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -179735,7 +179743,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "Wild_west",
 		"text": "<b>Battlecry:</b> If you're holding another 2-Cost card,\nget a Coin.",
-		"mechanics": ["BATTLECRY"]
+		"mechanics": ["BATTLECRY","GENERATES_SPELL"]
 	},
 	{
 		"id": "BG26_149",
@@ -180663,7 +180671,8 @@
 		"type": "Spell",
 		"classes": ["NEUTRAL"],
 		"set": "Wild_west",
-		"text": "Get two Coins."
+		"text": "Get two Coins.",
+		"mechanics": ["GENERATES_SPELL"]
 	},
 	{
 		"id": "WW_001t8e",
@@ -181389,7 +181398,8 @@
 		"type": "Spell",
 		"classes": ["ROGUE"],
 		"set": "Wild_west",
-		"text": "[x]Throw two $2 damage\ndarts at random enemy\nminions. <i>(If both hit the\nsame minion, get a Coin!)</i>"
+		"text": "[x]Throw two $2 damage\ndarts at random enemy\nminions. <i>(If both hit the\nsame minion, get a Coin!)</i>",
+		"mechanics": ["GENERATES_SPELL"]
 	},
 	{
 		"id": "BG26_GIL_513",
@@ -186694,7 +186704,7 @@
 		"classes": ["ROGUE"],
 		"set": "Wild_west",
 		"text": "<b>Quickdraw or Combo:</b>\nGet a Coin.",
-		"mechanics": ["COMBO","QUICKDRAW"]
+		"mechanics": ["COMBO","QUICKDRAW","GENERATES_SPELL"]
 	},
 	{
 		"id": "WW_364",
@@ -193950,7 +193960,8 @@
 		"type": "Enchantment",
 		"classes": ["NEUTRAL"],
 		"set": "Titans",
-		"text": "If you end your turn with unspent mana, get a Coin."
+		"text": "If you end your turn with unspent mana, get a Coin.",
+		"mechanics": ["GENERATES_SPELL"]
 	},
 	{
 		"id": "TOY_504",
@@ -194901,7 +194912,8 @@
 		"type": "Spell",
 		"classes": ["ROGUE"],
 		"set": "Whizbangs_workshop",
-		"text": "Draw a minion. If it's a Pirate, get a Coin."
+		"text": "Draw a minion. If it's a Pirate, get a Coin.",
+		"mechanics": ["GENERATES_SPELL"]
 	},
 	{
 		"id": "TOY_511",
@@ -199445,7 +199457,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]<b>Taunt</b>, <b>Divine Shield</b>\n<b>Deathrattle:</b> Summon three\n1/2 Mechs with <b>Taunt</b>\nand <b>Divine Shield</b>.",
-		"mechanics": ["DEATHRATTLE","DIVINE_SHIELD","TAUNT"],
+		"mechanics": ["DEATHRATTLE","DIVINE_SHIELD","TAUNT","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"]
 	},
 	{
@@ -199457,7 +199469,7 @@
 		"race": "MECH",
 		"races": ["MECH"],
 		"text": "[x]<b>Taunt</b>, <b>Divine Shield</b>\n<b>Deathrattle:</b> Summon three\n2/4 Mechs with <b>Taunt</b>\nand <b>Divine Shield</b>.",
-		"mechanics": ["DEATHRATTLE","DIVINE_SHIELD","TAUNT"],
+		"mechanics": ["DEATHRATTLE","DIVINE_SHIELD","TAUNT","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"],
 		"premium": true
 	},
@@ -200813,7 +200825,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "Whizbangs_workshop",
 		"text": "<b>Deathrattle:</b> Summon two 1/2 Mechs with <b>Taunt</b> and <b>Divine Shield</b>.",
-		"mechanics": ["DEATHRATTLE"],
+		"mechanics": ["DEATHRATTLE","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"],
 		"referencedTags": ["DIVINE_SHIELD","TAUNT"]
 	},
@@ -201950,7 +201962,7 @@
 		"race": "UNDEAD",
 		"races": ["UNDEAD"],
 		"text": "<b>Deathrattle:</b> Get a Coin.",
-		"mechanics": ["DEATHRATTLE"]
+		"mechanics": ["DEATHRATTLE","GENERATES_SPELL"]
 	},
 	{
 		"id": "WON_341",
@@ -202775,7 +202787,7 @@
 		"classes": ["PALADIN"],
 		"set": "Whizbangs_workshop",
 		"text": "Summon a 1/2 Mech with <b>Divine Shield</b> and <b>Taunt</b>. Give your minions +1/+2.",
-		"mechanics": ["GIVES_MINION_ATTACK"],
+		"mechanics": ["GIVES_MINION_ATTACK","SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"],
 		"referencedTags": ["DIVINE_SHIELD","TAUNT"]
 	},
@@ -206806,7 +206818,7 @@
 		"set": "Perils_in_paradise",
 		"durability": 2,
 		"text": "[x]<b>Deathrattle:</b> Get a Coin.",
-		"mechanics": ["DEATHRATTLE"]
+		"mechanics": ["DEATHRATTLE","GENERATES_SPELL"]
 	},
 	{
 		"id": "VAC_332",
@@ -209808,7 +209820,7 @@
 		"classes": ["ROGUE"],
 		"set": "Perils_in_paradise",
 		"text": "Deal $2 damage.\n<b>Combo:</b> Get a Coin.",
-		"mechanics": ["COMBO","DEAL_DAMAGE"]
+		"mechanics": ["COMBO","DEAL_DAMAGE","GENERATES_SPELL"]
 	},
 	{
 		"id": "VAC_412t",
@@ -212737,7 +212749,7 @@
 		"race": "BEAST",
 		"races": ["BEAST"],
 		"text": "[x]<b>Taunt</b>\nWhenever this takes\ndamage, get a Coin.",
-		"mechanics": ["TAUNT","TRIGGER_VISUAL"]
+		"mechanics": ["TAUNT","TRIGGER_VISUAL","GENERATES_SPELL"]
 	},
 	{
 		"id": "WORK_020",
@@ -264269,7 +264281,7 @@
 		"classes": ["ROGUE"],
 		"set": "Violet_hold",
 		"text": "<b>Deathrattle:</b> Get a Coin.",
-		"mechanics": ["CRAFTABLE_OUTPUT_POWER","DEATHRATTLE"],
+		"mechanics": ["CRAFTABLE_OUTPUT_POWER","DEATHRATTLE","GENERATES_SPELL"],
 		"assembleHalves": {
 			"first": {
 				"text": "<b>Deathrattle:</b>",
@@ -266026,7 +266038,7 @@
 		"race": "MURLOC",
 		"races": ["MURLOC"],
 		"text": "[x]<b>Battlecry:</b> Investigate a card\nin the enemy hand. If they\nplay a card with that name\n next turn, get 3 Coins.",
-		"mechanics": ["BATTLECRY"],
+		"mechanics": ["BATTLECRY","GENERATES_SPELL"],
 		"availableAsSignature": true
 	},
 	{
@@ -266035,7 +266047,8 @@
 		"type": "Enchantment",
 		"classes": ["NEUTRAL"],
 		"set": "Violet_hold",
-		"text": "If the suspect is played next turn, get 3 Coins."
+		"text": "If the suspect is played next turn, get 3 Coins.",
+		"mechanics": ["GENERATES_SPELL"]
 	},
 	{
 		"id": "JAIL_852",
@@ -281510,6 +281523,7 @@
 		"classes": ["HUNTER"],
 		"set": "Black_empire",
 		"text": "[x]Summon two 1/1 Mech\nBeasts with <b>Charge</b>.",
+		"mechanics": ["SUMMONS_MECH"],
 		"otherTags": ["SUMMONS_MINIONS"],
 		"referencedTags": ["CHARGE"]
 	},
@@ -287851,7 +287865,8 @@
 		"type": "Enchantment",
 		"classes": ["NEUTRAL"],
 		"set": "Violet_hold",
-		"text": "If the suspect is played next turn, get 3 Coins."
+		"text": "If the suspect is played next turn, get 3 Coins.",
+		"mechanics": ["GENERATES_SPELL"]
 	},
 	{
 		"id": "JAIL_861e",
@@ -300193,7 +300208,7 @@
 		"classes": ["NEUTRAL"],
 		"set": "Battlegrounds",
 		"text": "<i>(Guess that they had no minions last combat. If correct, get a Coin Pouch)</i>",
-		"mechanics": ["HIDE_STATS"]
+		"mechanics": ["HIDE_STATS","GENERATES_SPELL"]
 	},
 	{
 		"id": "BG37_Giant_910t2",

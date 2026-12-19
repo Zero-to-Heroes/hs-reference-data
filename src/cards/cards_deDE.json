@@ -58095,7 +58095,8 @@
 		"text": "<b>Todesröcheln:</b> Erhaltet eine Münze auf die Hand.",
 		"flavor": "In der Theorie hört sich Plündern immer so toll an, aber eigentlich findet er ständig nur wertlosen Plunder.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -81098,6 +81099,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "Ruft einen zufälligen Mech herbei.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -86096,6 +86100,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "Ruft einen zufälligen Mech herbei.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -147587,7 +147594,8 @@
 		"text": "Ruft jedes Mal einen Mech (2/3) mit <b>Spott</b> herbei, wenn dieser Diener Schaden erleidet.",
 		"flavor": "Nein, er ist nicht mit HAL verwandt.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Adam Byrne",
 		"battlegroundsPremiumDbfId": 58392,
@@ -149272,7 +149280,8 @@
 		"text": "<b>Kampfschrei:</b> Ruft\n2 Mechs (1/2) mit <b>Spott</b> und <b>Gottesschild</b> herbei.",
 		"flavor": "Sie hat den ersten Prototyp des Nerv-o-Trons konstruiert. Eigentlich war er nur als Haushaltsroboter gedacht, dem sie ihre eigene Persönlichkeit einprogrammiert hat.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -183185,7 +183194,8 @@
 		"text": "<b>Todesröcheln:</b> Ruft einen Mech aus Eurer Hand herbei und löst sein <b>Todesröcheln</b> aus.",
 		"flavor": "♫ Zerreißen, zerschmeißen!\nZerdrücken, zerpflücken!\nICH MUSS ZERSTÖÖÖREEEN! ♫",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -277858,7 +277868,8 @@
 		"health": 12,
 		"text": "Ruft jedes Mal einen Mech (4/6) mit <b>Spott</b> herbei, wenn dieser Diener Schaden erleidet.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -305756,7 +305767,8 @@
 		"health": 4,
 		"text": "<b>Todesröcheln:</b> Ruft einen zufälligen Mech herbei.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -390534,7 +390546,8 @@
 		"text": "[x]Mischt 2 Golemteile in Euer\nDeck, nachdem dieser Diener\nSchaden erlitten hat. Ruft einen\nMech (2/1) herbei, wenn sie\ngezogen werden.",
 		"flavor": "Da hatte jemand beim Erfinden eines Dosenöffners ein bisschen zu viel Spaß.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Konstantin Turovec",
 		"relatedCardDbfIds": [
@@ -400437,6 +400450,9 @@
 		"cost": 6,
 		"text": "[x]Ruft einen Mech, einen\nPiraten und einen Drachen\naus Eurem Deck herbei.",
 		"flavor": "Nicht anfassen! Die sind noch originalverpackt!",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -447526,7 +447542,8 @@
 		"text": "<b>Todesröcheln:</b> Erhaltet eine Münze auf die Hand.",
 		"flavor": "In der Theorie hört sich Plündern immer so toll an, aber eigentlich findet er ständig nur wertlosen Plunder.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -515574,7 +515591,8 @@
 		"flavor": "Entführt gerne mal Seekühe und hinterlässt Tangkreise.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
@@ -626441,6 +626459,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "[x]Ruft einen Mech mit Werten\nentsprechend der Anzahl\nbefreundeter Mechs herbei,\ndie in diesem Spiel gestorben\nsind. <i>(Derzeit 0)</i>",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -626459,6 +626480,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "[x]Ruft einen Mech mit Werten\nentsprechend der Anzahl\nbefreundeter Mechs herbei,\ndie in diesem Spiel gestorben\nsind. <i>(Derzeit 0)</i>",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -760198,6 +760222,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "[x]Ruft einen Mech mit Werten\nentsprechend der Anzahl\nbefreundeter Mechs herbei,\ndie in diesem Spiel gestorben\nsind. <i>(Derzeit 0)</i>",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -772648,7 +772675,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -772958,7 +772986,8 @@
 		"flavor": "Entführt gerne mal Seekühe und hinterlässt Tangkreise.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
@@ -804422,7 +804451,8 @@
 		"text": "[x]Mischt 2 Golemteile in Euer\nDeck, nachdem dieser Diener\nSchaden erlitten hat. Ruft einen\nMech (2/1) herbei, wenn sie\ngezogen werden.",
 		"flavor": "Da hatte jemand beim Erfinden eines Dosenöffners ein bisschen zu viel Spaß.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -835466,7 +835496,8 @@
 		"health": 3,
 		"text": "<b>Kampfschrei:</b> Erhaltet zwei Münzen. <i>(Ändert sich in jedem Zug.)</i>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Mooncolony",
 		"relatedCardDbfIds": [
@@ -840431,6 +840462,9 @@
 		"rarity": "Free",
 		"cost": 0,
 		"text": "Immer wenn ein Spieler seinen Zug mit unverbrauchtem Mana beendet, erhält er eine Münze.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"hideStats": true,
 		"relatedCardDbfIds": [
 			1746
@@ -871954,7 +871988,8 @@
 		"flavor": "Sammelt Schrauben und Muttern für den Winter.",
 		"mechanics": [
 			"MODULAR",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"enchantmentDbfId": 97110,
 		"artist": "Kleston Marques",
@@ -871998,7 +872033,8 @@
 		"set": "Titans",
 		"text": "Erhaltet jedes Mal eine Münze auf die Hand, wenn diese Karte angreift.",
 		"mechanics": [
-			"MODULAR"
+			"MODULAR",
+			"GENERATES_SPELL"
 		]
 	},
 	{
@@ -901761,6 +901797,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "Ruft einen Mech (1/2) mit <b>Spott</b> herbei. (Wechselt zu Bühnenbeleuchtung)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -902574,7 +902613,8 @@
 		"text": "<b>Kampfschrei:</b> Wenn Ihr eine andere Karte auf Eurer Hand habt, die (2) kostet, erhaltet Ihr eine Münze.",
 		"flavor": "„Keine Sorge, wir werden das Kopfgeld gleichmäßig aufteilen. Dann habe ich zwei gleich große Haufen Gold!“",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Vika Yarova",
 		"relatedCardDbfIds": [
@@ -906805,6 +906845,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "Erhaltet 2 Münzen.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "Vladimir Kafanov"
 	},
 	{
@@ -909183,6 +909226,9 @@
 		"cost": 2,
 		"text": "Werft zwei Pfeile auf zufällige feindliche Diener, die jeweils $2 Schaden verursachen. <i>\n(Erhaltet eine Münze, wenn beide \ndenselben Diener treffen!)</i>",
 		"flavor": "Wusstet Ihr schon: Nur erfahrene Spieler treffen das gleiche Ziel zweimal. Das ist eine Weisheit der Dartlegenden!",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "Caroline Gariba",
 		"relatedCardDbfIds": [
 			1746
@@ -929442,7 +929488,8 @@
 		"flavor": "Mit einem solchen Lächeln und Münzen in den Händen ist sie eine gierige Grinserin.",
 		"mechanics": [
 			"COMBO",
-			"QUICKDRAW"
+			"QUICKDRAW",
+			"GENERATES_SPELL"
 		],
 		"artist": "Matt Dixon",
 		"relatedCardDbfIds": [
@@ -966302,7 +966349,10 @@
 			"NEUTRAL"
 		],
 		"set": "Titans",
-		"text": "Wenn Ihr Euren Zug mit unverbrauchtem Mana beendet, erhaltet eine Münze."
+		"text": "Wenn Ihr Euren Zug mit unverbrauchtem Mana beendet, erhaltet eine Münze.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 103124,
@@ -970568,6 +970618,9 @@
 		"cost": 1,
 		"text": "Zieht einen Diener.\nWenn es sich um einen Piraten handelt, erhaltet\nIhr eine Münze.",
 		"flavor": "„Oh, wie toll! Ich hab einen Piraten ausgegraben!“",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "A. J. Nazzaro"
 	},
 	{
@@ -991339,7 +991392,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"battlegroundsPremiumDbfId": 104848,
@@ -991394,7 +991448,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"battlegroundsNormalDbfId": 104847,
@@ -998192,7 +998247,8 @@
 		"text": "<b>Todesröcheln:</b> Ruft zwei Mechs (1/2) mit <b>Spott</b> und <b>Gottesschild</b> herbei.",
 		"flavor": "Nein, hier geht nichts Seltsames vor sich. Da hat einfach nur jemand Spaß bei der Arbeit.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1001851,7 +1001907,8 @@
 		"text": "<b>Todesröcheln:</b> Erhaltet eine Münze auf die Hand.",
 		"flavor": "In der Theorie hört sich Plündern immer so toll an, aber eigentlich findet er ständig nur wertlosen Plunder.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -1004262,7 +1004319,8 @@
 		"text": "Ruft einen Mech (1/2) mit <b>Gottesschild</b> und <b>Spott</b> herbei. Verleiht Euren Dienern +1/+2.",
 		"flavor": "Der Preis ist heiß!",
 		"mechanics": [
-			"GIVES_MINION_ATTACK"
+			"GIVES_MINION_ATTACK",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1025011,7 +1025069,8 @@
 		"text": "<b>Todesröcheln:</b>\nErhaltet eine Münze auf die Hand.",
 		"flavor": "Funktioniert aus irgendeinem Grund auch bei Sandmünzen.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Vlad Botos",
 		"relatedCardDbfIds": [
@@ -1038587,7 +1038646,8 @@
 		"flavor": "„Ich hätte gerne ein Wort mit Eurem Admiral.“",
 		"mechanics": [
 			"COMBO",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATES_SPELL"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"relatedCardDbfIds": [
@@ -1054765,7 +1054825,8 @@
 		"flavor": "Her mit den Mooooneten!",
 		"mechanics": [
 			"TAUNT",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"artist": "Jaemin Kim",
 		"relatedCardDbfIds": [
@@ -1300660,7 +1300721,8 @@
 		"flavor": "Er schöpft sich nur ein bisschen ab. Ist ganz normal.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Milica Celikovic",
 		"assembleHalves": {
@@ -1306406,7 +1306468,8 @@
 		"text": "<b>Kampfschrei:</b> Ermittelt gegen eine Karte in der Hand Eures Gegners. Erhaltet 3 Münzen, wenn er im nächsten Zug eine Karte mit diesem Namen ausspielt.",
 		"flavor": "Seine Lieblingsbücher sind Mord im Gilneas-Express, Tod auf dem Huangtze-Fluss sowie Und dann gab’s keine Karten mehr in meinem Deck.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Mooncolony",
 		"availableAsSignature": true,
@@ -1306450,7 +1306513,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "Erhaltet 3 Münzen, wenn der Verdächtige im nächsten Zug ausgespielt wird."
+		"text": "Erhaltet 3 Münzen, wenn der Verdächtige im nächsten Zug ausgespielt wird.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 126604,
@@ -1370801,6 +1370867,9 @@
 		"faction": "NEUTRAL",
 		"text": "Ruft 2 Mech-Wildtiere (1/1) mit <b>Ansturm</b> herbei.",
 		"flavor": "Sie vertreiben Kultisten in Sekundenschnelle aus Eurem Garten. Einfach aufziehen und loslassen!",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1398002,7 +1398071,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "Erhaltet 3 Münzen, wenn der Verdächtige im nächsten Zug ausgespielt wird."
+		"text": "Erhaltet 3 Münzen, wenn der Verdächtige im nächsten Zug ausgespielt wird.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 132587,
@@ -1429530,7 +1429602,8 @@
 		"health": 1,
 		"text": "<i>(Ratet, dass der Gegner im letzten Kampf keine Diener hatte. Wenn Ihr richtig liegt, erhaltet einen Münzbeutel.)</i>",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATES_SPELL"
 		],
 		"hideStats": true,
 		"relatedCardDbfIds": [

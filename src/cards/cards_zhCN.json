@@ -58095,7 +58095,8 @@
 		"text": "<b>亡语：</b>获取一张\n幸运币。",
 		"flavor": "自从公会解散后，他只能自己单刷了。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -81098,6 +81099,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "随机召唤一个机械。",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -86096,6 +86100,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "随机召唤一个机械。",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -147587,7 +147594,8 @@
 		"text": "每当本随从受到伤害，召唤一个2/3并具有<b>嘲讽</b>的机械。",
 		"flavor": "侦测到危险源。呼叫警卫。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Adam Byrne",
 		"battlegroundsPremiumDbfId": 58392,
@@ -149272,7 +149280,8 @@
 		"text": "<b>战吼：</b>召唤两个1/2并具有<b>嘲讽</b>和<b>圣盾</b>的\n机械。",
 		"flavor": "“我要发明一个金光闪闪的圣骑士！一个总爱向全世界问好的圣骑士！”",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -183185,7 +183194,8 @@
 		"text": "<b>亡语：</b>从你的手牌中召唤一个机械，并触发其<b>亡语</b>。",
 		"flavor": "循环利用，亡语不断！",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -277858,7 +277868,8 @@
 		"health": 12,
 		"text": "每当本随从受到伤害，召唤一个4/6并具有<b>嘲讽</b>的机械。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -305756,7 +305767,8 @@
 		"health": 4,
 		"text": "<b>亡语：</b>随机召唤一个机械。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -390534,7 +390546,8 @@
 		"text": "在本随从受到伤害后，将两张傀儡部件洗入你的牌库。当抽到傀儡部件时，召唤一个2/1的机械。",
 		"flavor": "某人在发明开罐器的时候嗨过了头。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Konstantin Turovec",
 		"relatedCardDbfIds": [
@@ -400437,6 +400450,9 @@
 		"cost": 6,
 		"text": "从你的牌库中召唤一个机械，一个海盗和一条龙。",
 		"flavor": "哇哦，剧本成真了！",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -447526,7 +447542,8 @@
 		"text": "<b>亡语：</b>获取一张\n幸运币。",
 		"flavor": "自从公会解散后，他只能自己单刷了。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -515574,7 +515591,8 @@
 		"flavor": "会诱拐海牛，还会留下藻田怪圈。",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
@@ -626441,6 +626459,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "召唤一个属性值等同于在本局对战中死亡的友方机械数量的机械。（当前0点）",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -626459,6 +626480,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "召唤一个属性值等同于在本局对战中死亡的友方机械数量的机械。（当前0点）",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -760198,6 +760222,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "召唤一个属性值等同于在本局对战中死亡的友方机械数量的机械。（当前0点）",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -772648,7 +772675,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -772958,7 +772986,8 @@
 		"flavor": "会诱拐海牛，还会留下藻田怪圈。",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
@@ -804422,7 +804451,8 @@
 		"text": "在本随从受到伤害后，将两张傀儡部件洗入你的牌库。当抽到傀儡部件时，召唤一个2/1的机械。",
 		"flavor": "某人在发明开罐器的时候嗨过了头。",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -835466,7 +835496,8 @@
 		"health": 3,
 		"text": "<b>战吼：</b>\n获取两张幸运币。\n<i>（每回合都会\n改变。）</i>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Mooncolony",
 		"relatedCardDbfIds": [
@@ -840431,6 +840462,9 @@
 		"rarity": "Free",
 		"cost": 0,
 		"text": "每当一个玩家在有未使用的法力水晶的情况下结束回合，该玩家获取一张幸运币。",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"hideStats": true,
 		"relatedCardDbfIds": [
 			1746
@@ -871954,7 +871988,8 @@
 		"flavor": "过冬之前会搜集坚果和……螺栓。",
 		"mechanics": [
 			"MODULAR",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"enchantmentDbfId": 97110,
 		"artist": "Kleston Marques",
@@ -871998,7 +872033,8 @@
 		"set": "Titans",
 		"text": "每当本随从攻击时，获取一张幸运币。",
 		"mechanics": [
-			"MODULAR"
+			"MODULAR",
+			"GENERATES_SPELL"
 		]
 	},
 	{
@@ -901761,6 +901797,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "召唤一个1/2并具有<b>嘲讽</b>的机械。（切换为点亮舞台）",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -902574,7 +902613,8 @@
 		"text": "<b>战吼：</b>如果你手牌中有其他法力值消耗为2的牌，获取一张\n幸运币。",
 		"flavor": "“放心吧！你还信不过我吗，赏金当然是平分了！这样我拿的两份就一样多了！”",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Vika Yarova",
 		"relatedCardDbfIds": [
@@ -906805,6 +906845,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "获取两张幸运币。",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "Vladimir Kafanov"
 	},
 	{
@@ -909183,6 +909226,9 @@
 		"cost": 2,
 		"text": "随机向敌方随从投掷两枚造成$2点伤害的飞镖。<i>（如果两枚击中同一个随从，获取一张幸运币！）</i>",
 		"flavor": "你知道吗？只有高端的玩家才能两次都扎在同一个目标上。这个就叫做“镖准”！",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "Caroline Gariba",
 		"relatedCardDbfIds": [
 			1746
@@ -929442,7 +929488,8 @@
 		"flavor": "满手的钱，得意的笑，她太贪了。",
 		"mechanics": [
 			"COMBO",
-			"QUICKDRAW"
+			"QUICKDRAW",
+			"GENERATES_SPELL"
 		],
 		"artist": "Matt Dixon",
 		"relatedCardDbfIds": [
@@ -966302,7 +966349,10 @@
 			"NEUTRAL"
 		],
 		"set": "Titans",
-		"text": "如果你在有未使用的法力水晶的情况下结束回合，获取一张幸运币。"
+		"text": "如果你在有未使用的法力水晶的情况下结束回合，获取一张幸运币。",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 103124,
@@ -970568,6 +970618,9 @@
 		"cost": 1,
 		"text": "抽一张随从牌。如果是海盗牌，获取一张幸运币。",
 		"flavor": "“哇！我挖出来一个海盗，太棒啦！”",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "A. J. Nazzaro"
 	},
 	{
@@ -991339,7 +991392,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"battlegroundsPremiumDbfId": 104848,
@@ -991394,7 +991448,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"battlegroundsNormalDbfId": 104847,
@@ -998192,7 +998247,8 @@
 		"text": "<b>亡语：</b>召唤两个1/2并具有<b>嘲讽</b>和<b>圣盾</b>的\n机械。",
 		"flavor": "“嘿嘿嘿，嘻嘻，哈哈哈哈。”——制作玩具时的我",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1001851,7 +1001907,8 @@
 		"text": "<b>亡语：</b>获取一张\n幸运币。",
 		"flavor": "自从公会解散后，他只能自己单刷了。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -1004262,7 +1004319,8 @@
 		"text": "召唤一个1/2并具有<b>圣盾</b>和<b>嘲讽</b>的机械。使你的随从获得+1/+2。",
 		"flavor": "你好……你好……好便宜！",
 		"mechanics": [
-			"GIVES_MINION_ATTACK"
+			"GIVES_MINION_ATTACK",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1025011,7 +1025069,8 @@
 		"text": "<b>亡语：</b>获取一张幸运币。",
 		"flavor": "对沙钱也有反应，奇怪。",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Vlad Botos",
 		"relatedCardDbfIds": [
@@ -1038587,7 +1038646,8 @@
 		"flavor": "“我要找你们的海军上将！”",
 		"mechanics": [
 			"COMBO",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATES_SPELL"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"relatedCardDbfIds": [
@@ -1054765,7 +1054825,8 @@
 		"flavor": "现金牛非常健康！",
 		"mechanics": [
 			"TAUNT",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"artist": "Jaemin Kim",
 		"relatedCardDbfIds": [
@@ -1300660,7 +1300721,8 @@
 		"flavor": "稍稍抽了点水。本能使然。",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Milica Celikovic",
 		"assembleHalves": {
@@ -1306406,7 +1306468,8 @@
 		"text": "<b>战吼：</b>指认敌方手牌中的一张牌。如果对手在下回合使用了同名卡牌，你获取三张幸运币。",
 		"flavor": "他最喜欢的书：《吉尔尼斯快车谋杀案》，《炎子江上的惨案》，还有《无牌剩还》。",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Mooncolony",
 		"availableAsSignature": true,
@@ -1306450,7 +1306513,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "如果嫌犯在下回合被使用，获取三张幸运币。"
+		"text": "如果嫌犯在下回合被使用，获取三张幸运币。",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 126604,
@@ -1370801,6 +1370867,9 @@
 		"faction": "NEUTRAL",
 		"text": "召唤两只1/1并具有<b>冲锋</b>的机械野兽。",
 		"flavor": "即刻清理后院的异教徒：上好发条，轻松搞定！",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1398002,7 +1398071,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "如果嫌犯在下回合被使用，获取三张幸运币。"
+		"text": "如果嫌犯在下回合被使用，获取三张幸运币。",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 132587,
@@ -1429530,7 +1429602,8 @@
 		"health": 1,
 		"text": "<i>（你猜对手在上一场战斗中没有随从。如果猜对，获取一张小袋钱币）</i>",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATES_SPELL"
 		],
 		"hideStats": true,
 		"relatedCardDbfIds": [

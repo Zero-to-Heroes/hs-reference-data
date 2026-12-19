@@ -58095,7 +58095,8 @@
 		"text": "<b>죽음의 메아리:</b> 동전을 얻습니다.",
 		"flavor": "길드가 해체된 후, 같이 묘실을 탐험할 사람이 없어서 비뚤어졌습니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -81098,6 +81099,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "무작위 기계를 소환합니다.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"artist": "Skan Srisuwan",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -86096,6 +86100,9 @@
 		"set": "Kara",
 		"cost": 3,
 		"text": "무작위 기계를 소환합니다.",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -147587,7 +147594,8 @@
 		"text": "이 하수인은 피해를 받을 때마다 <b>도발</b> 능력이 있는 2/3 기계를 소환합니다.",
 		"flavor": "침입자 감지. 안아주기 프로그램을 실행합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Adam Byrne",
 		"battlegroundsPremiumDbfId": 58392,
@@ -149272,7 +149280,8 @@
 		"text": "<b>전투의 함성:</b> <b>도발</b>과 <b>천상의 보호막</b> 능력이 있는 1/2 기계를\n둘 소환합니다.",
 		"flavor": "\"난 거대한 황금 사제를 만들거야! 그리고 온 세상에 '감사합니다!'를 외치게 하겠어!\"",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -183185,7 +183194,8 @@
 		"text": "<b>죽음의 메아리:</b>\n내 손에 있는 기계를 소환하고, 그 하수인의 <b>죽음의 메아리</b>를 발동시킵니다.",
 		"flavor": "죽음의 메아리마저 재활용합니다!",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"artist": "Zoltan Boros",
 		"otherTags": [
@@ -277858,7 +277868,8 @@
 		"health": 12,
 		"text": "이 하수인은 피해를 받을 때마다 <b>도발</b> 능력이 있는 4/6 기계를 소환합니다.",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -305756,7 +305767,8 @@
 		"health": 4,
 		"text": "<b>죽음의 메아리:</b>\n무작위 기계를 소환합니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -390534,7 +390546,8 @@
 		"text": "[x]이 하수인이 피해를 받은 후에,\n골렘 부품 둘을 내 덱에\n섞어 넣습니다. 골렘 부품을\n뽑으면, 2/1 기계를\n소환합니다.",
 		"flavor": "통조림에 손잡이가 없다고요? 그럴 때 이 골렘에게 맡겨주세요!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Konstantin Turovec",
 		"relatedCardDbfIds": [
@@ -400437,6 +400450,9 @@
 		"cost": 6,
 		"text": "내 덱에서 기계, 해적, 용족을 소환합니다.",
 		"flavor": "역시 쟁여놓는 덴 다 이유가 있다니까요!",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -447526,7 +447542,8 @@
 		"text": "<b>죽음의 메아리:</b> 동전을 얻습니다.",
 		"flavor": "길드가 해체된 후, 같이 묘실을 탐험할 사람이 없어서 비뚤어졌습니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -515574,7 +515591,8 @@
 		"flavor": "바다소를 납치하고 미스터리 서클을 남긴다고 알려져 있습니다.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
@@ -626441,6 +626459,9 @@
 		"cost": 3,
 		"faction": "NEUTRAL",
 		"text": "이번 게임에서 죽은 아군 기계의 수와 능력치가 같은 기계를 소환합니다. (현재 0)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -626459,6 +626480,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "이번 게임에서 죽은 아군 기계의 수와 능력치가 같은 기계를 소환합니다. (현재 0)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -760198,6 +760222,9 @@
 		"cost": 1,
 		"faction": "NEUTRAL",
 		"text": "이번 게임에서 죽은 아군 기계의 수와 능력치가 같은 기계를 소환합니다. (현재 0)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -772648,7 +772675,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -772958,7 +772986,8 @@
 		"flavor": "바다소를 납치하고 미스터리 서클을 남긴다고 알려져 있습니다.",
 		"mechanics": [
 			"DEATHRATTLE",
-			"RUSH"
+			"RUSH",
+			"SUMMONS_MECH"
 		],
 		"artist": "Arthur Bozonnet",
 		"counterpartCards": [
@@ -804422,7 +804451,8 @@
 		"text": "[x]이 하수인이 피해를 받은 후에,\n골렘 부품 둘을 내 덱에\n섞어 넣습니다. 골렘 부품을\n뽑으면, 2/1 기계를\n소환합니다.",
 		"flavor": "통조림에 손잡이가 없다고요? 그럴 때 이 골렘에게 맡겨주세요!",
 		"mechanics": [
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"SUMMONS_MECH"
 		],
 		"artist": "Konstantin Turovec",
 		"audio2": {
@@ -835466,7 +835496,8 @@
 		"health": 3,
 		"text": "[x]<b>전투의 함성:</b> 동전을\n2개 얻습니다.\n<i>(매 턴마다 바뀝니다.)</i>",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Mooncolony",
 		"relatedCardDbfIds": [
@@ -840431,6 +840462,9 @@
 		"rarity": "Free",
 		"cost": 0,
 		"text": "플레이어의 턴이 끝날 때 마나가 남아있을 때마다 동전을 얻습니다.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"hideStats": true,
 		"relatedCardDbfIds": [
 			1746
@@ -871954,7 +871988,8 @@
 		"flavor": "겨울나기를 위해 너트와 볼트를 저장합니다.",
 		"mechanics": [
 			"MODULAR",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"enchantmentDbfId": 97110,
 		"artist": "Kleston Marques",
@@ -871998,7 +872033,8 @@
 		"set": "Titans",
 		"text": "이 하수인이 공격할 때마다 동전을 얻음",
 		"mechanics": [
-			"MODULAR"
+			"MODULAR",
+			"GENERATES_SPELL"
 		]
 	},
 	{
@@ -901761,6 +901797,9 @@
 		"cost": 2,
 		"faction": "NEUTRAL",
 		"text": "<b>도발</b> 능력이 있는 1/2 기계를 소환합니다. (무대를 밝혀라로 바뀝니다.)",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"otherTags": [
 			"SUMMONS_MINIONS"
 		]
@@ -902574,7 +902613,8 @@
 		"text": "<b>전투의 함성:</b>\n내 손에 비용이 2인\n다른 카드가 있으면,\n동전을 얻습니다.",
 		"flavor": "\"걱정 마. 현상금은 똑같이 나눌 거니까. 그다음에 똑같이 나눈 금 더미 두 개를 내가 갖고!\"",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Vika Yarova",
 		"relatedCardDbfIds": [
@@ -906805,6 +906845,9 @@
 		"rarity": "Common",
 		"cost": 1,
 		"text": "동전을 2개 얻습니다.",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "Vladimir Kafanov"
 	},
 	{
@@ -909183,6 +909226,9 @@
 		"cost": 2,
 		"text": "무작위 적 하수인에게 피해를 $2 주는 다트 두 개를 던집니다. <i>(같은 하수인을 맞히면 동전을 얻습니다!)</i>",
 		"flavor": "같은 곳을 두 번 맞히는 건 고수에게만 허락된 겁니다. 그게 다트의 진리죠!",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "Caroline Gariba",
 		"relatedCardDbfIds": [
 			1746
@@ -929442,7 +929488,8 @@
 		"flavor": "손에 동전을 쥐며 저런 미소를 띠다니 욕심이 가득한 팔자군요!",
 		"mechanics": [
 			"COMBO",
-			"QUICKDRAW"
+			"QUICKDRAW",
+			"GENERATES_SPELL"
 		],
 		"artist": "Matt Dixon",
 		"relatedCardDbfIds": [
@@ -966302,7 +966349,10 @@
 			"NEUTRAL"
 		],
 		"set": "Titans",
-		"text": "내 턴이 끝날 때 마나가 남아 있으면, 동전을 얻음"
+		"text": "내 턴이 끝날 때 마나가 남아 있으면, 동전을 얻음",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 103124,
@@ -970568,6 +970618,9 @@
 		"cost": 1,
 		"text": "[x]하수인을 뽑습니다.\n그 하수인이 해적이면,\n동전을 얻습니다.",
 		"flavor": "\"아싸! 해적 나왔다!\"",
+		"mechanics": [
+			"GENERATES_SPELL"
+		],
 		"artist": "A. J. Nazzaro"
 	},
 	{
@@ -991339,7 +991392,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"battlegroundsPremiumDbfId": 104848,
@@ -991394,7 +991448,8 @@
 		"mechanics": [
 			"DEATHRATTLE",
 			"DIVINE_SHIELD",
-			"TAUNT"
+			"TAUNT",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"battlegroundsNormalDbfId": 104847,
@@ -998192,7 +998247,8 @@
 		"text": "<b>죽음의 메아리:</b> <b>도발</b>과 <b>천상의 보호막</b> 능력이 있는 1/2 기계를 둘 소환합니다.",
 		"flavor": "\"아하하핳핳핳핳킄킄ㅋ킄ㅋ킄\" -장난감을 만드는 나",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1001851,7 +1001907,8 @@
 		"text": "<b>죽음의 메아리:</b> 동전을 얻습니다.",
 		"flavor": "길드가 해체된 후, 같이 묘실을 탐험할 사람이 없어서 비뚤어졌습니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Dave Allsop",
 		"counterpartCards": [
@@ -1004262,7 +1004319,8 @@
 		"text": "<b>천상의 보호막</b>과 <b>도발</b> 능력이 있는 1/2 기계를 소환합니다. 내 하수인들에게 +1/+2를 부여합니다.",
 		"flavor": "할인한 만큼 경제 보복 한 거야. 경제 보복!",
 		"mechanics": [
-			"GIVES_MINION_ATTACK"
+			"GIVES_MINION_ATTACK",
+			"SUMMONS_MECH"
 		],
 		"artist": "Matt Dixon",
 		"otherTags": [
@@ -1025011,7 +1025069,8 @@
 		"text": "<b>죽음의 메아리:</b> 동전을 얻습니다.",
 		"flavor": "무슨 영문인지 모래 동전도 탐지할 수 있습니다.",
 		"mechanics": [
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Vlad Botos",
 		"relatedCardDbfIds": [
@@ -1038587,7 +1038646,8 @@
 		"flavor": "\"됐고, 너네 제독 데려오라니까!\"",
 		"mechanics": [
 			"COMBO",
-			"DEAL_DAMAGE"
+			"DEAL_DAMAGE",
+			"GENERATES_SPELL"
 		],
 		"artist": "L. Lullabi & K. Turovec",
 		"relatedCardDbfIds": [
@@ -1054765,7 +1054825,8 @@
 		"flavor": "돈을 내놓으십시우!",
 		"mechanics": [
 			"TAUNT",
-			"TRIGGER_VISUAL"
+			"TRIGGER_VISUAL",
+			"GENERATES_SPELL"
 		],
 		"artist": "Jaemin Kim",
 		"relatedCardDbfIds": [
@@ -1300660,7 +1300721,8 @@
 		"flavor": "자기 몫을 슬쩍 챙깁니다. 그냥 본성이 그렇습니다.",
 		"mechanics": [
 			"CRAFTABLE_OUTPUT_POWER",
-			"DEATHRATTLE"
+			"DEATHRATTLE",
+			"GENERATES_SPELL"
 		],
 		"artist": "Milica Celikovic",
 		"assembleHalves": {
@@ -1306406,7 +1306468,8 @@
 		"text": "<b>전투의 함성:</b> 적의 손에 있는 카드를 조사합니다. 적이 다음 턴에 그 이름의 카드를 내면, 동전을 3개 얻습니다.",
 		"flavor": "제일 좋아하는 책은 길니아스 특급 살인, 옌저 강의 죽음, 그리고 내 덱엔 아무 카드도 없었다입니다.",
 		"mechanics": [
-			"BATTLECRY"
+			"BATTLECRY",
+			"GENERATES_SPELL"
 		],
 		"artist": "Mooncolony",
 		"availableAsSignature": true,
@@ -1306450,7 +1306513,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "다음 턴에 용의자가 나오면 동전을 3개 얻음"
+		"text": "다음 턴에 용의자가 나오면 동전을 3개 얻음",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 126604,
@@ -1370801,6 +1370867,9 @@
 		"faction": "NEUTRAL",
 		"text": "<b>돌진</b> 능력이 있는\n1/1 기계 야수를 둘 소환합니다.",
 		"flavor": "뒤뜰에서 이교도들을 몰아내세요. 태엽을 감고 내려놓기만 하면 됩니다!",
+		"mechanics": [
+			"SUMMONS_MECH"
+		],
 		"artist": "Patrik Bjorkstrom",
 		"otherTags": [
 			"SUMMONS_MINIONS"
@@ -1398002,7 +1398071,10 @@
 			"NEUTRAL"
 		],
 		"set": "Violet_hold",
-		"text": "다음 턴에 용의자가 나오면 동전을 3개 얻음"
+		"text": "다음 턴에 용의자가 나오면 동전을 3개 얻음",
+		"mechanics": [
+			"GENERATES_SPELL"
+		]
 	},
 	{
 		"dbfId": 132587,
@@ -1429530,7 +1429602,8 @@
 		"health": 1,
 		"text": "<i>(지난 전투에서 가지고 있었던 하수인이 없었다고 추측합니다. 맞혔다면 동전 주머니를 얻습니다.)</i>",
 		"mechanics": [
-			"HIDE_STATS"
+			"HIDE_STATS",
+			"GENERATES_SPELL"
 		],
 		"hideStats": true,
 		"relatedCardDbfIds": [
