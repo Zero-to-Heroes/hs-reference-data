@@ -1,3 +1,5 @@
+import type { QuestPoolType } from '../enums/quest-pool-type';
+
 export interface QuestsInfo {
 	readonly quests: readonly QuestInfo[];
 	readonly journeyQuests?: readonly JourneyQuestInfo[];
@@ -18,6 +20,7 @@ export interface JourneyQuestGoal {
 
 export interface QuestInfo {
 	readonly id: number;
+	readonly questPoolType?: QuestPoolType;
 	readonly rewardTrackType: number;
 	readonly name: string;
 	readonly description: string;
